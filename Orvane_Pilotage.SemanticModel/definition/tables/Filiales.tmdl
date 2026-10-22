@@ -1,0 +1,91 @@
+/// Les 11 filiales du groupe fictif (une par secteur du CAC 40) + le siège G00.
+table Filiales
+
+	column CodeFiliale
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column NomFiliale
+		dataType: string
+		summarizeBy: none
+		sourceColumn: NomFiliale
+
+	column NomCourt
+		dataType: string
+		summarizeBy: none
+		sourceColumn: NomCourt
+		sortByColumn: Ordre
+
+	column Secteur
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Secteur
+
+	column DirigeantFiliale
+		dataType: string
+		summarizeBy: none
+		sourceColumn: DirigeantFiliale
+
+	column DateCreation
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: DateCreation
+
+	column SiegeVille
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SiegeVille
+
+	column SiegeCodePays
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SiegeCodePays
+
+	column EffectifCible2026
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: EffectifCible2026
+
+	column ObjectifMargeEBITDA
+		dataType: double
+		formatString: 0.0 %;-0.0 %;0.0 %
+		summarizeBy: none
+		sourceColumn: ObjectifMargeEBITDA
+
+	column Ordre
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Ordre
+
+	partition Filiales = m
+		mode: import
+		source =
+				let
+				    Classeur = Excel.Workbook(File.Contents(pRacine & "\01_Referentiel\Referentiel_Groupe.xlsx"), null, true),
+				    Feuille = Classeur{[Item = "Filiales", Kind = "Sheet"]}[Data],
+				    // Le tableau commence en ligne 4 : titre, sous-titre et ligne vide à supprimer
+				    SansTitre = Table.Skip(Feuille, 3),
+				    Entetes = Table.PromoteHeaders(SansTitre, [PromoteAllScalars = true]),
+				    Lignes = Table.SelectRows(Entetes, each [CodeFiliale] <> null and [CodeFiliale] <> ""),
+				    NomsCourts = [
+				        F01 = "Aéro & Industrie", F02 = "Luxe", F03 = "Finance & Assurance", F04 = "Santé",
+				        F05 = "Énergies", F06 = "Matériaux & Chimie", F07 = "Distribution", F08 = "Digital",
+				        F09 = "Construction", F10 = "Mobilité", F11 = "Services & Télécoms", G00 = "Siège & DSI"
+				    ],
+				    AvecNomCourt = Table.AddColumn(Lignes, "NomCourt", each Record.FieldOrDefault(NomsCourts, [CodeFiliale], [NomFiliale]), type text),
+				    AvecOrdre = Table.AddColumn(AvecNomCourt, "Ordre", each List.PositionOf(Record.FieldNames(NomsCourts), [CodeFiliale]) + 1, Int64.Type),
+				    Types = Table.TransformColumnTypes(AvecOrdre, {
+				        {"CodeFiliale", type text}, {"NomFiliale", type text}, {"Secteur", type text}, {"DirigeantFiliale", type text},
+				        {"DateCreation", type date}, {"SiegeVille", type text}, {"SiegeCodePays", type text},
+				        {"EffectifCible2026", Int64.Type}, {"ObjectifMargeEBITDA", type number}}),
+				    Final = Table.SelectColumns(Types, {"CodeFiliale", "NomFiliale", "NomCourt", "Secteur", "DirigeantFiliale", "DateCreation",
+				        "SiegeVille", "SiegeCodePays", "EffectifCible2026", "ObjectifMargeEBITDA", "Ordre"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

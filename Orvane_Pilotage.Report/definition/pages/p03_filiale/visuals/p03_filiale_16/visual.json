@@ -1,0 +1,81 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p03_filiale_16",
+  "position": {
+    "x": 16,
+    "y": 470,
+    "z": 16000,
+    "height": 242,
+    "width": 410,
+    "tabOrder": 16000
+  },
+  "visual": {
+    "visualType": "treemap",
+    "query": {
+      "queryState": {
+        "Group": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Produits"
+                    }
+                  },
+                  "Property": "LibelleProduit"
+                }
+              },
+              "queryRef": "Produits.LibelleProduit",
+              "nativeQueryRef": "LibelleProduit",
+              "displayName": "Gamme",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "CA net (ventes) YTD"
+                }
+              },
+              "queryRef": "_Mesures.CA net (ventes) YTD",
+              "nativeQueryRef": "CA net (ventes) YTD",
+              "displayName": "CA YTD"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'CA YTD par gamme'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,46 @@
+table KPI_Referentiel
+
+	column CodeKPI
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CodeKPI
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column LibelleKPI
+		dataType: string
+		summarizeBy: none
+		sourceColumn: LibelleKPI
+
+	column Unite
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Unite
+
+	column Agregation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Agregation
+
+	column SensFavorable
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SensFavorable
+
+	partition KPI_Referentiel = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pRacine & "\05_Operations\KPI_Referentiel.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Final = Table.TransformColumnTypes(Entetes, {{"CodeKPI", type text}, {"CodeFiliale", type text}, {"LibelleKPI", type text},
+				        {"Unite", type text}, {"Agregation", type text}, {"SensFavorable", type text}})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

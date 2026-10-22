@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p07_controles_12",
+  "position": {
+    "x": 16,
+    "y": 220,
+    "z": 12000,
+    "height": 240,
+    "width": 620,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "Annee"
+                }
+              },
+              "queryRef": "Calendrier.Annee",
+              "nativeQueryRef": "Annee",
+              "displayName": "Année",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "CA net (ventes) (M€)"
+                }
+              },
+              "queryRef": "_Mesures.CA net (ventes) (M€)",
+              "nativeQueryRef": "CA net (ventes) (M€)",
+              "displayName": "CA ventes nettoyées"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "CA réel (M€)"
+                }
+              },
+              "queryRef": "_Mesures.CA réel (M€)",
+              "nativeQueryRef": "CA réel (M€)",
+              "displayName": "CA comptable"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Écart ventes vs comptabilité"
+                }
+              },
+              "queryRef": "_Mesures.Écart ventes vs comptabilité",
+              "nativeQueryRef": "Écart ventes vs comptabilité",
+              "displayName": "Écart"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rapprochement ventes ↔ comptabilité (l''écart doit être ≈ 0 €)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

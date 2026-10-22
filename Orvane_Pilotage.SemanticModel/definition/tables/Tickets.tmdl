@@ -1,0 +1,117 @@
+/// 62 000 tickets du service desk (2022 → août 2026). Deux dates : ouverture (relation active) et résolution (relation inactive).
+table Tickets
+
+	column NumeroTicket
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: NumeroTicket
+
+	column DateOuverture
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: DateOuverture
+
+	column DateResolution
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: DateResolution
+
+	column HeureOuverture
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: HeureOuverture
+
+	column Priorite
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Priorite
+
+	column Categorie
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Categorie
+
+	column CodeFilialeDemandeur
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFilialeDemandeur
+
+	column MatriculeTechnicien
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: MatriculeTechnicien
+
+	column Statut
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Statut
+
+	column Satisfaction
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Satisfaction
+
+	column CanalOuverture
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CanalOuverture
+
+	column SLA_Heures
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: SLA_Heures
+
+	column DelaiHeures
+		dataType: double
+		isHidden
+		formatString: #,0.0" h"
+		summarizeBy: none
+		sourceColumn: DelaiHeures
+
+	column DansSLA
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: DansSLA
+
+	partition Tickets = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pRacine & "\06_DSI\Tickets_DSI.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // Le texte "NULL" et les cases vides deviennent de vraies valeurs nulles AVANT le typage
+				    Nulls = Table.TransformColumns(Entetes, {{"DateHeureResolution", each if _ = "NULL" or _ = "" then null else _},
+				        {"Satisfaction", each if _ = "" then null else _}}),
+				    Types = Table.TransformColumnTypes(Nulls, {{"DateHeureOuverture", type datetime}, {"DateHeureResolution", type datetime},
+				        {"Satisfaction", Int64.Type}}, "en-US"),
+				    DateO = Table.AddColumn(Types, "DateOuverture", each DateTime.Date([DateHeureOuverture]), type date),
+				    DateR = Table.AddColumn(DateO, "DateResolution", each if [DateHeureResolution] = null then null else DateTime.Date([DateHeureResolution]), type date),
+				    Heure = Table.AddColumn(DateR, "HeureOuverture", each Time.Hour(DateTime.Time([DateHeureOuverture])), Int64.Type),
+				    // Colonne conditionnelle : engagement de résolution en heures
+				    SLA = Table.AddColumn(Heure, "SLA_Heures", each
+				        if Text.StartsWith([Priorite], "P1") then 4
+				        else if Text.StartsWith([Priorite], "P2") then 8
+				        else if Text.StartsWith([Priorite], "P3") then 24
+				        else 72, Int64.Type),
+				    Delai = Table.AddColumn(SLA, "DelaiHeures", each
+				        if [DateHeureResolution] = null then null
+				        else Duration.TotalHours([DateHeureResolution] - [DateHeureOuverture]), type number),
+				    DansSLA = Table.AddColumn(Delai, "DansSLA", each if [DelaiHeures] = null then null else if [DelaiHeures] <= [SLA_Heures] then 1 else 0, Int64.Type),
+				    // On supprime les colonnes date/heure complètes (cardinalité énorme)
+				    Final = Table.SelectColumns(DansSLA, {"NumeroTicket", "DateOuverture", "DateResolution", "HeureOuverture", "Priorite", "Categorie",
+				        "CodeFilialeDemandeur", "MatriculeTechnicien", "Statut", "Satisfaction", "CanalOuverture", "SLA_Heures", "DelaiHeures", "DansSLA"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,174 @@
+/// Ventes mensuelles par filiale, pays, produit et canal (5 fichiers CSV combinés et nettoyés). Montants convertis en euros par colonnes calculées.
+table Ventes
+
+	column IdLigne
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: IdLigne
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: Date
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column CodePays
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodePays
+
+	column CodeProduit
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeProduit
+
+	column Canal
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Canal
+
+	column TypeLigne
+		dataType: string
+		summarizeBy: none
+		sourceColumn: TypeLigne
+
+	column Quantite
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Quantite
+
+	column Devise
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Devise
+
+	column Montant_Devise
+		dataType: double
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Montant_Devise
+
+	column Remise_Devise
+		dataType: double
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Remise_Devise
+
+	column Cout_Devise
+		dataType: double
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Cout_Devise
+
+	column Annee
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Annee
+
+	column Taux_Budget = LOOKUPVALUE ( 'Taux_Budget'[Taux_1EUR], 'Taux_Budget'[Annee], 'Ventes'[Annee], 'Taux_Budget'[Devise], 'Ventes'[Devise] )
+		isHidden
+		formatString: 0.0000
+		summarizeBy: none
+
+	column CA_Brut_EUR = DIVIDE ( 'Ventes'[Montant_Devise], 'Ventes'[Taux_Budget] )
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+
+	column Remise_EUR = DIVIDE ( 'Ventes'[Remise_Devise], 'Ventes'[Taux_Budget] )
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+
+	column CA_Net_EUR = 'Ventes'[CA_Brut_EUR] - 'Ventes'[Remise_EUR]
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+
+	column Cout_EUR = DIVIDE ( 'Ventes'[Cout_Devise], 'Ventes'[Taux_Budget] )
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+
+	column Taux_BCE =
+			IF (
+			    'Ventes'[Devise] = "EUR",
+			    1,
+			    LOOKUPVALUE ( 'TauxBCE'[Taux_BCE], 'TauxBCE'[DateMois], 'Ventes'[Date], 'TauxBCE'[Devise], 'Ventes'[Devise] )
+			)
+		isHidden
+		formatString: 0.0000
+		summarizeBy: none
+
+	column CA_Net_EUR_BCE =
+			IF (
+			    ISBLANK ( 'Ventes'[Taux_BCE] ),
+			    BLANK (),
+			    DIVIDE ( 'Ventes'[Montant_Devise] - 'Ventes'[Remise_Devise], 'Ventes'[Taux_BCE] )
+			)
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+
+	partition Ventes = m
+		mode: import
+		source =
+				let
+				    Source = Folder.Files(pRacine & "\02_Ventes"),
+				    Fichiers = Table.SelectRows(Source, each Text.Lower([Extension]) = ".csv" and not Text.StartsWith([Name], "~")),
+				    // Fonction appliquée à chaque fichier AVANT l'empilement
+				    LireFichier = (contenu as binary, nomFichier as text) as table =>
+				        let
+				            Brut = Csv.Document(contenu, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				            Entetes = Table.PromoteHeaders(Brut, [PromoteAllScalars = true]),
+				            // Piège : dans Ventes_2024.csv la colonne s'appelle Montant_Local
+				            Renomme = Table.RenameColumns(Entetes, {{"Montant_Local", "Montant_Devise"}}, MissingField.Ignore),
+				            // Piège : Ventes_2023.csv est daté au format JJ/MM/AAAA
+				            Culture = if Text.Contains(nomFichier, "2023") then "fr-FR" else "en-US",
+				            Dates = Table.TransformColumnTypes(Renomme, {{"Date", type date}}, Culture)
+				        in
+				            Dates,
+				    AvecDonnees = Table.AddColumn(Fichiers, "Donnees", each LireFichier([Content], [Name])),
+				    Combine = Table.Combine(AvecDonnees[Donnees]),
+				    // 1. Doublons exacts (toutes colonnes)
+				    SansDoublons = Table.Distinct(Combine),
+				    // 2. Canal : espaces, casse et synonymes
+				    CanalPropre = Table.TransformColumns(SansDoublons, {{"Canal", each
+				        let t = Text.Lower(Text.Trim(_)) in
+				            if t = "direct" then "Direct"
+				            else if t = "distributeurs" then "Distributeurs"
+				            else if List.Contains({"e-commerce", "ecommerce", "web"}, t) then "E-commerce"
+				            else Text.Proper(t), type text}}),
+				    // 3. Pays vides -> ND
+				    PaysND = Table.TransformColumns(CanalPropre, {{"CodePays", each if _ = null or Text.Trim(_) = "" then "ND" else _, type text}}),
+				    // 4. Typage (culture en-US pour le point décimal)
+				    Types = Table.TransformColumnTypes(PaysND, {
+				        {"IdLigne", Int64.Type}, {"CodeFiliale", type text}, {"CodeProduit", type text}, {"TypeLigne", type text},
+				        {"Quantite", Int64.Type}, {"Devise", type text}, {"Montant_Devise", type number},
+				        {"Remise_Devise", type number}, {"Cout_Devise", type number}}, "en-US"),
+				    // 5. Quantité "N/A" -> erreur au typage -> null (on garde la ligne et son montant)
+				    QuantiteOK = Table.ReplaceErrorValues(Types, {{"Quantite", null}}),
+				    Annee = Table.AddColumn(QuantiteOK, "Annee", each Date.Year([Date]), Int64.Type),
+				    Final = Table.SelectColumns(Annee, {"IdLigne", "Date", "CodeFiliale", "CodePays", "CodeProduit", "Canal", "TypeLigne",
+				        "Quantite", "Devise", "Montant_Devise", "Remise_Devise", "Cout_Devise", "Annee"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

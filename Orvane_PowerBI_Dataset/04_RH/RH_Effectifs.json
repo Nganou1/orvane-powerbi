@@ -1,0 +1,8081 @@
+{
+ "groupe": "Groupe Orvane",
+ "extraction": "2026-09-01",
+ "unite": "personnes (fin de mois)",
+ "filiales": [
+  {
+   "code": "F01",
+   "nom": "Orvane Aerospace & Industries",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 4916,
+      "cdd": 397,
+      "interim_etp": 277.3
+     },
+     "mouvements": {
+      "entrees": 70,
+      "sorties": 50
+     },
+     "absenteisme_jours": 9230
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 4968,
+      "cdd": 310,
+      "interim_etp": 221.5
+     },
+     "mouvements": {
+      "entrees": 68,
+      "sorties": 69
+     },
+     "absenteisme_jours": 8111
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 5101,
+      "cdd": 342,
+      "interim_etp": 300.0
+     },
+     "mouvements": {
+      "entrees": 82,
+      "sorties": 52
+     },
+     "absenteisme_jours": 6501
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 5079,
+      "cdd": 356,
+      "interim_etp": 260.6
+     },
+     "mouvements": {
+      "entrees": 79,
+      "sorties": 46
+     },
+     "absenteisme_jours": 5410
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 5030,
+      "cdd": 377,
+      "interim_etp": 212.4
+     },
+     "mouvements": {
+      "entrees": 72,
+      "sorties": 44
+     },
+     "absenteisme_jours": 5896
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 5183,
+      "cdd": 325,
+      "interim_etp": 380.9
+     },
+     "mouvements": {
+      "entrees": 68,
+      "sorties": 43
+     },
+     "absenteisme_jours": 6064
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 4983,
+      "cdd": 468,
+      "interim_etp": 356.8
+     },
+     "mouvements": {
+      "entrees": 86,
+      "sorties": 71
+     },
+     "absenteisme_jours": 8581
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 5213,
+      "cdd": 422,
+      "interim_etp": 386.2
+     },
+     "mouvements": {
+      "entrees": 63,
+      "sorties": 49
+     },
+     "absenteisme_jours": 7539
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 5106,
+      "cdd": 327,
+      "interim_etp": 398.6
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 75
+     },
+     "absenteisme_jours": 7240
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 5220,
+      "cdd": 424,
+      "interim_etp": 331.9
+     },
+     "mouvements": {
+      "entrees": 71,
+      "sorties": 55
+     },
+     "absenteisme_jours": 7130
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 5227,
+      "cdd": 372,
+      "interim_etp": 312.0
+     },
+     "mouvements": {
+      "entrees": 89,
+      "sorties": 38
+     },
+     "absenteisme_jours": 5527
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 5304,
+      "cdd": 442,
+      "interim_etp": 394.3
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 52
+     },
+     "absenteisme_jours": 7965
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 5184,
+      "cdd": 436,
+      "interim_etp": 297.4
+     },
+     "mouvements": {
+      "entrees": 66,
+      "sorties": 47
+     },
+     "absenteisme_jours": 10221
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 5266,
+      "cdd": 471,
+      "interim_etp": 249.2
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 58
+     },
+     "absenteisme_jours": 9428
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 5195,
+      "cdd": 340,
+      "interim_etp": 229.2
+     },
+     "mouvements": {
+      "entrees": 91,
+      "sorties": 65
+     },
+     "absenteisme_jours": 8408
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 5365,
+      "cdd": 414,
+      "interim_etp": 316.2
+     },
+     "mouvements": {
+      "entrees": 86,
+      "sorties": 60
+     },
+     "absenteisme_jours": 5769
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 5363,
+      "cdd": 416,
+      "interim_etp": 298.2
+     },
+     "mouvements": {
+      "entrees": 74,
+      "sorties": 69
+     },
+     "absenteisme_jours": 9097
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 5409,
+      "cdd": 427,
+      "interim_etp": 509.2
+     },
+     "mouvements": {
+      "entrees": 50,
+      "sorties": 45
+     },
+     "absenteisme_jours": 8622
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 5426,
+      "cdd": 343,
+      "interim_etp": 235.8
+     },
+     "mouvements": {
+      "entrees": 64,
+      "sorties": 77
+     },
+     "absenteisme_jours": 8533
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 5323,
+      "cdd": 427,
+      "interim_etp": 354.1
+     },
+     "mouvements": {
+      "entrees": 90,
+      "sorties": 65
+     },
+     "absenteisme_jours": 8051
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 5385,
+      "cdd": 378,
+      "interim_etp": 366.8
+     },
+     "mouvements": {
+      "entrees": 54,
+      "sorties": 70
+     },
+     "absenteisme_jours": 7407
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 5282,
+      "cdd": 330,
+      "interim_etp": 366.2
+     },
+     "mouvements": {
+      "entrees": 71,
+      "sorties": 62
+     },
+     "absenteisme_jours": 6579
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 5281,
+      "cdd": 412,
+      "interim_etp": 413.0
+     },
+     "mouvements": {
+      "entrees": 78,
+      "sorties": 65
+     },
+     "absenteisme_jours": 7583
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 5444,
+      "cdd": 430,
+      "interim_etp": 490.0
+     },
+     "mouvements": {
+      "entrees": 91,
+      "sorties": 56
+     },
+     "absenteisme_jours": 8341
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 5579,
+      "cdd": 448,
+      "interim_etp": 215.1
+     },
+     "mouvements": {
+      "entrees": 94,
+      "sorties": 78
+     },
+     "absenteisme_jours": 7734
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 5464,
+      "cdd": 453,
+      "interim_etp": 267.8
+     },
+     "mouvements": {
+      "entrees": 68,
+      "sorties": 66
+     },
+     "absenteisme_jours": 8956
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 5493,
+      "cdd": 437,
+      "interim_etp": 283.8
+     },
+     "mouvements": {
+      "entrees": 60,
+      "sorties": 67
+     },
+     "absenteisme_jours": 7440
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 5535,
+      "cdd": 490,
+      "interim_etp": 237.9
+     },
+     "mouvements": {
+      "entrees": 80,
+      "sorties": 40
+     },
+     "absenteisme_jours": 6621
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 5493,
+      "cdd": 487,
+      "interim_etp": 208.9
+     },
+     "mouvements": {
+      "entrees": 69,
+      "sorties": 41
+     },
+     "absenteisme_jours": 8587
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 5651,
+      "cdd": 365,
+      "interim_etp": 318.0
+     },
+     "mouvements": {
+      "entrees": 57,
+      "sorties": 75
+     },
+     "absenteisme_jours": 7501
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 5593,
+      "cdd": 452,
+      "interim_etp": 414.7
+     },
+     "mouvements": {
+      "entrees": 72,
+      "sorties": 62
+     },
+     "absenteisme_jours": 6605
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 5615,
+      "cdd": 520,
+      "interim_etp": 360.9
+     },
+     "mouvements": {
+      "entrees": 84,
+      "sorties": 57
+     },
+     "absenteisme_jours": 8897
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 5695,
+      "cdd": 471,
+      "interim_etp": 367.7
+     },
+     "mouvements": {
+      "entrees": 63,
+      "sorties": 56
+     },
+     "absenteisme_jours": 7550
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 5611,
+      "cdd": 501,
+      "interim_etp": 273.3
+     },
+     "mouvements": {
+      "entrees": 72,
+      "sorties": 47
+     },
+     "absenteisme_jours": 9657
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 5636,
+      "cdd": 361,
+      "interim_etp": 208.7
+     },
+     "mouvements": {
+      "entrees": 76,
+      "sorties": 40
+     },
+     "absenteisme_jours": 6214
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 5650,
+      "cdd": 469,
+      "interim_etp": 501.6
+     },
+     "mouvements": {
+      "entrees": 82,
+      "sorties": 45
+     },
+     "absenteisme_jours": 10267
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 5824,
+      "cdd": 515,
+      "interim_etp": 232.1
+     },
+     "mouvements": {
+      "entrees": 59,
+      "sorties": 79
+     },
+     "absenteisme_jours": 8478
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 5829,
+      "cdd": 532,
+      "interim_etp": 401.4
+     },
+     "mouvements": {
+      "entrees": 74,
+      "sorties": 84
+     },
+     "absenteisme_jours": 7777
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 5808,
+      "cdd": 366,
+      "interim_etp": 278.2
+     },
+     "mouvements": {
+      "entrees": 99,
+      "sorties": 48
+     },
+     "absenteisme_jours": 7105
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 5739,
+      "cdd": 385,
+      "interim_etp": 393.3
+     },
+     "mouvements": {
+      "entrees": 87,
+      "sorties": 63
+     },
+     "absenteisme_jours": 8504
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 5733,
+      "cdd": 365,
+      "interim_etp": 431.6
+     },
+     "mouvements": {
+      "entrees": 72,
+      "sorties": 61
+     },
+     "absenteisme_jours": 7525
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 5911,
+      "cdd": 443,
+      "interim_etp": 601.6
+     },
+     "mouvements": {
+      "entrees": 63,
+      "sorties": 44
+     },
+     "absenteisme_jours": 8488
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 5938,
+      "cdd": 463,
+      "interim_etp": 263.1
+     },
+     "mouvements": {
+      "entrees": 84,
+      "sorties": 77
+     },
+     "absenteisme_jours": 9771
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 5826,
+      "cdd": 523,
+      "interim_etp": 231.4
+     },
+     "mouvements": {
+      "entrees": 68,
+      "sorties": 69
+     },
+     "absenteisme_jours": 6219
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 5791,
+      "cdd": 545,
+      "interim_etp": 217.8
+     },
+     "mouvements": {
+      "entrees": 95,
+      "sorties": 57
+     },
+     "absenteisme_jours": 7464
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 5904,
+      "cdd": 453,
+      "interim_etp": 301.3
+     },
+     "mouvements": {
+      "entrees": 81,
+      "sorties": 69
+     },
+     "absenteisme_jours": 7255
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 5899,
+      "cdd": 404,
+      "interim_etp": 408.4
+     },
+     "mouvements": {
+      "entrees": 67,
+      "sorties": 87
+     },
+     "absenteisme_jours": 9740
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 6009,
+      "cdd": 404,
+      "interim_etp": 459.1
+     },
+     "mouvements": {
+      "entrees": 90,
+      "sorties": 54
+     },
+     "absenteisme_jours": 11833
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 5976,
+      "cdd": 417,
+      "interim_etp": 398.0
+     },
+     "mouvements": {
+      "entrees": 66,
+      "sorties": 53
+     },
+     "absenteisme_jours": 12079
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 5912,
+      "cdd": 360,
+      "interim_etp": 260.3
+     },
+     "mouvements": {
+      "entrees": 76,
+      "sorties": 74
+     },
+     "absenteisme_jours": 10428
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 6053,
+      "cdd": 502,
+      "interim_etp": 364.6
+     },
+     "mouvements": {
+      "entrees": 58,
+      "sorties": 77
+     },
+     "absenteisme_jours": 9814
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 5997,
+      "cdd": 412,
+      "interim_etp": 337.6
+     },
+     "mouvements": {
+      "entrees": 73,
+      "sorties": 60
+     },
+     "absenteisme_jours": 9862
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 6131,
+      "cdd": 511,
+      "interim_etp": 254.1
+     },
+     "mouvements": {
+      "entrees": 82,
+      "sorties": 58
+     },
+     "absenteisme_jours": 8061
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 6138,
+      "cdd": 460,
+      "interim_etp": 309.5
+     },
+     "mouvements": {
+      "entrees": 98,
+      "sorties": 47
+     },
+     "absenteisme_jours": 9744
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 6109,
+      "cdd": 405,
+      "interim_etp": 490.8
+     },
+     "mouvements": {
+      "entrees": 82,
+      "sorties": 76
+     },
+     "absenteisme_jours": 10532
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 6187,
+      "cdd": 399,
+      "interim_etp": 294.9
+     },
+     "mouvements": {
+      "entrees": 95,
+      "sorties": 88
+     },
+     "absenteisme_jours": 6477
+    }
+   ]
+  },
+  {
+   "code": "F02",
+   "nom": "Orvane Maison de Luxe",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 3043,
+      "cdd": 258,
+      "interim_etp": 182.1
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 39
+     },
+     "absenteisme_jours": 5517
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 2977,
+      "cdd": 184,
+      "interim_etp": 212.6
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 33
+     },
+     "absenteisme_jours": 6176
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 3069,
+      "cdd": 231,
+      "interim_etp": 173.3
+     },
+     "mouvements": {
+      "entrees": 50,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4196
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 3002,
+      "cdd": 254,
+      "interim_etp": 171.0
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4412
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 3026,
+      "cdd": 190,
+      "interim_etp": 131.1
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 44
+     },
+     "absenteisme_jours": 3248
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 3088,
+      "cdd": 255,
+      "interim_etp": 124.3
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 44
+     },
+     "absenteisme_jours": 5097
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 3117,
+      "cdd": 221,
+      "interim_etp": 149.5
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 31
+     },
+     "absenteisme_jours": 5015
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 3024,
+      "cdd": 285,
+      "interim_etp": 142.2
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3488
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 3028,
+      "cdd": 225,
+      "interim_etp": 126.4
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 27
+     },
+     "absenteisme_jours": 5209
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 3173,
+      "cdd": 180,
+      "interim_etp": 181.9
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 26
+     },
+     "absenteisme_jours": 3475
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 3038,
+      "cdd": 181,
+      "interim_etp": 234.5
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 22
+     },
+     "absenteisme_jours": 3484
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 3098,
+      "cdd": 229,
+      "interim_etp": 244.1
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 34
+     },
+     "absenteisme_jours": 6753
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 3188,
+      "cdd": 290,
+      "interim_etp": 169.2
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 41
+     },
+     "absenteisme_jours": 5071
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 3081,
+      "cdd": 232,
+      "interim_etp": 219.5
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 32
+     },
+     "absenteisme_jours": 5230
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 3215,
+      "cdd": 283,
+      "interim_etp": 213.2
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3317
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 3149,
+      "cdd": 201,
+      "interim_etp": 222.3
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 41
+     },
+     "absenteisme_jours": 3898
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 3173,
+      "cdd": 243,
+      "interim_etp": 200.0
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 40
+     },
+     "absenteisme_jours": 4133
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 3142,
+      "cdd": 191,
+      "interim_etp": 148.5
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 46
+     },
+     "absenteisme_jours": 5115
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 3190,
+      "cdd": 254,
+      "interim_etp": 201.6
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 36
+     },
+     "absenteisme_jours": 5383
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 3190,
+      "cdd": 202,
+      "interim_etp": 250.2
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4634
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 3136,
+      "cdd": 235,
+      "interim_etp": 248.4
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 22
+     },
+     "absenteisme_jours": 4074
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 3264,
+      "cdd": 195,
+      "interim_etp": 129.4
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 34
+     },
+     "absenteisme_jours": 5255
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 3189,
+      "cdd": 259,
+      "interim_etp": 222.3
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 23
+     },
+     "absenteisme_jours": 5380
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 3145,
+      "cdd": 251,
+      "interim_etp": 300.5
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 32
+     },
+     "absenteisme_jours": 5463
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 3145,
+      "cdd": 265,
+      "interim_etp": 117.3
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 35
+     },
+     "absenteisme_jours": 6143
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 3156,
+      "cdd": 223,
+      "interim_etp": 183.5
+     },
+     "mouvements": {
+      "entrees": 51,
+      "sorties": 28
+     },
+     "absenteisme_jours": 4801
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 3282,
+      "cdd": 209,
+      "interim_etp": 155.6
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 25
+     },
+     "absenteisme_jours": 5560
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 3212,
+      "cdd": 276,
+      "interim_etp": 207.9
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 42
+     },
+     "absenteisme_jours": 5244
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 3193,
+      "cdd": 286,
+      "interim_etp": 183.8
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 42
+     },
+     "absenteisme_jours": 5196
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 3274,
+      "cdd": 230,
+      "interim_etp": 212.1
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 29
+     },
+     "absenteisme_jours": 4468
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 3252,
+      "cdd": 261,
+      "interim_etp": 190.7
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 26
+     },
+     "absenteisme_jours": 5115
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 3312,
+      "cdd": 232,
+      "interim_etp": 149.5
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 26
+     },
+     "absenteisme_jours": 4925
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 3244,
+      "cdd": 205,
+      "interim_etp": 227.0
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 46
+     },
+     "absenteisme_jours": 4594
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 3303,
+      "cdd": 240,
+      "interim_etp": 213.3
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 43
+     },
+     "absenteisme_jours": 3814
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 3264,
+      "cdd": 294,
+      "interim_etp": 171.6
+     },
+     "mouvements": {
+      "entrees": 51,
+      "sorties": 44
+     },
+     "absenteisme_jours": 5398
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 3243,
+      "cdd": 231,
+      "interim_etp": 297.7
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 41
+     },
+     "absenteisme_jours": 4667
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 3261,
+      "cdd": 251,
+      "interim_etp": 175.6
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4912
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 3251,
+      "cdd": 218,
+      "interim_etp": 144.4
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 37
+     },
+     "absenteisme_jours": 6285
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 3285,
+      "cdd": 218,
+      "interim_etp": 147.4
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4879
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 3379,
+      "cdd": 217,
+      "interim_etp": 269.5
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 30
+     },
+     "absenteisme_jours": 5249
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 3324,
+      "cdd": 247,
+      "interim_etp": 240.2
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 27
+     },
+     "absenteisme_jours": 5233
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 3330,
+      "cdd": 207,
+      "interim_etp": 207.1
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 33
+     },
+     "absenteisme_jours": 4528
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 3333,
+      "cdd": 303,
+      "interim_etp": 206.9
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 46
+     },
+     "absenteisme_jours": 4836
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 3306,
+      "cdd": 219,
+      "interim_etp": 178.0
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 33
+     },
+     "absenteisme_jours": 4561
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 3420,
+      "cdd": 293,
+      "interim_etp": 200.7
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 37
+     },
+     "absenteisme_jours": 4541
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 3398,
+      "cdd": 303,
+      "interim_etp": 190.9
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4030
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 3369,
+      "cdd": 221,
+      "interim_etp": 335.8
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 34
+     },
+     "absenteisme_jours": 5429
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 3361,
+      "cdd": 200,
+      "interim_etp": 263.7
+     },
+     "mouvements": {
+      "entrees": 51,
+      "sorties": 30
+     },
+     "absenteisme_jours": 7386
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 3341,
+      "cdd": 213,
+      "interim_etp": 247.6
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 36
+     },
+     "absenteisme_jours": 6802
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 3473,
+      "cdd": 296,
+      "interim_etp": 276.1
+     },
+     "mouvements": {
+      "entrees": 51,
+      "sorties": 36
+     },
+     "absenteisme_jours": 6134
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 3465,
+      "cdd": 292,
+      "interim_etp": 211.8
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 46
+     },
+     "absenteisme_jours": 4719
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 3451,
+      "cdd": 228,
+      "interim_etp": 179.5
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 28
+     },
+     "absenteisme_jours": 5021
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 3500,
+      "cdd": 232,
+      "interim_etp": 238.6
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 31
+     },
+     "absenteisme_jours": 5305
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 3408,
+      "cdd": 316,
+      "interim_etp": 125.6
+     },
+     "mouvements": {
+      "entrees": 59,
+      "sorties": 32
+     },
+     "absenteisme_jours": 3616
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 3545,
+      "cdd": 260,
+      "interim_etp": 183.4
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 35
+     },
+     "absenteisme_jours": 3744
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 3396,
+      "cdd": 220,
+      "interim_etp": 172.1
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 45
+     },
+     "absenteisme_jours": 5314
+    }
+   ]
+  },
+  {
+   "code": "F03",
+   "nom": "Orvane Finance & Assurance",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 2537,
+      "cdd": 200,
+      "interim_etp": 194.5
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 21
+     },
+     "absenteisme_jours": 4824
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 2501,
+      "cdd": 209,
+      "interim_etp": 182.6
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 32
+     },
+     "absenteisme_jours": 3960
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 2515,
+      "cdd": 208,
+      "interim_etp": 94.2
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3961
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 2536,
+      "cdd": 226,
+      "interim_etp": 144.0
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 24
+     },
+     "absenteisme_jours": 4047
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 2545,
+      "cdd": 228,
+      "interim_etp": 105.1
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3406
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 2595,
+      "cdd": 192,
+      "interim_etp": 162.9
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 26
+     },
+     "absenteisme_jours": 2688
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 2617,
+      "cdd": 223,
+      "interim_etp": 100.7
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 25
+     },
+     "absenteisme_jours": 3504
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 2584,
+      "cdd": 160,
+      "interim_etp": 206.8
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 18
+     },
+     "absenteisme_jours": 3334
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 2536,
+      "cdd": 160,
+      "interim_etp": 100.0
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3212
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 2621,
+      "cdd": 158,
+      "interim_etp": 102.9
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 33
+     },
+     "absenteisme_jours": 2741
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 2641,
+      "cdd": 232,
+      "interim_etp": 112.3
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 35
+     },
+     "absenteisme_jours": 4200
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 2579,
+      "cdd": 152,
+      "interim_etp": 141.6
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 32
+     },
+     "absenteisme_jours": 3412
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 2635,
+      "cdd": 209,
+      "interim_etp": 179.9
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 30
+     },
+     "absenteisme_jours": 4681
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 2556,
+      "cdd": 164,
+      "interim_etp": 157.3
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 22
+     },
+     "absenteisme_jours": 5008
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 2615,
+      "cdd": 204,
+      "interim_etp": 117.9
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 29
+     },
+     "absenteisme_jours": 4436
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 2619,
+      "cdd": 169,
+      "interim_etp": 201.8
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3187
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 2600,
+      "cdd": 168,
+      "interim_etp": 165.5
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 27
+     },
+     "absenteisme_jours": 4082
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 2619,
+      "cdd": 177,
+      "interim_etp": 167.1
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 19
+     },
+     "absenteisme_jours": 4358
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 2618,
+      "cdd": 229,
+      "interim_etp": 183.1
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4033
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 2675,
+      "cdd": 225,
+      "interim_etp": 102.1
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3882
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 2625,
+      "cdd": 203,
+      "interim_etp": 133.6
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 27
+     },
+     "absenteisme_jours": 4014
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 2640,
+      "cdd": 181,
+      "interim_etp": 147.6
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 22
+     },
+     "absenteisme_jours": 4581
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 2665,
+      "cdd": 177,
+      "interim_etp": 105.3
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 32
+     },
+     "absenteisme_jours": 3276
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 2626,
+      "cdd": 178,
+      "interim_etp": 96.1
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 30
+     },
+     "absenteisme_jours": 5632
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 2693,
+      "cdd": 173,
+      "interim_etp": 179.6
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 23
+     },
+     "absenteisme_jours": 4570
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 2618,
+      "cdd": 184,
+      "interim_etp": 100.9
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 30
+     },
+     "absenteisme_jours": 3764
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 2674,
+      "cdd": 200,
+      "interim_etp": 212.9
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 24
+     },
+     "absenteisme_jours": 4054
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 2636,
+      "cdd": 246,
+      "interim_etp": 102.1
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4364
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 2664,
+      "cdd": 157,
+      "interim_etp": 132.0
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 38
+     },
+     "absenteisme_jours": 3326
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 2729,
+      "cdd": 223,
+      "interim_etp": 162.1
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 29
+     },
+     "absenteisme_jours": 4009
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 2747,
+      "cdd": 248,
+      "interim_etp": 213.1
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 31
+     },
+     "absenteisme_jours": 3830
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 2693,
+      "cdd": 220,
+      "interim_etp": 163.7
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 21
+     },
+     "absenteisme_jours": 3990
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 2779,
+      "cdd": 180,
+      "interim_etp": 128.1
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4146
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 2739,
+      "cdd": 224,
+      "interim_etp": 134.7
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 24
+     },
+     "absenteisme_jours": 4677
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 2713,
+      "cdd": 233,
+      "interim_etp": 146.9
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 21
+     },
+     "absenteisme_jours": 2913
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 2740,
+      "cdd": 215,
+      "interim_etp": 168.7
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4968
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 2762,
+      "cdd": 190,
+      "interim_etp": 142.0
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 37
+     },
+     "absenteisme_jours": 5318
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 2705,
+      "cdd": 209,
+      "interim_etp": 151.4
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 36
+     },
+     "absenteisme_jours": 4348
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 2699,
+      "cdd": 164,
+      "interim_etp": 220.4
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 25
+     },
+     "absenteisme_jours": 3474
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 2717,
+      "cdd": 173,
+      "interim_etp": 150.7
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 36
+     },
+     "absenteisme_jours": 3868
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 2780,
+      "cdd": 187,
+      "interim_etp": 204.0
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3743
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 2703,
+      "cdd": 171,
+      "interim_etp": 188.7
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4327
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 2717,
+      "cdd": 192,
+      "interim_etp": 99.4
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4741
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 2750,
+      "cdd": 207,
+      "interim_etp": 186.3
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4764
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 2780,
+      "cdd": 171,
+      "interim_etp": 156.9
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 39
+     },
+     "absenteisme_jours": 3972
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 2782,
+      "cdd": 223,
+      "interim_etp": 139.3
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 37
+     },
+     "absenteisme_jours": 4054
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 2768,
+      "cdd": 233,
+      "interim_etp": 120.2
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 31
+     },
+     "absenteisme_jours": 3344
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 2818,
+      "cdd": 241,
+      "interim_etp": 179.2
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 22
+     },
+     "absenteisme_jours": 5453
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 2845,
+      "cdd": 232,
+      "interim_etp": 152.7
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 31
+     },
+     "absenteisme_jours": 5832
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 2807,
+      "cdd": 214,
+      "interim_etp": 176.6
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 39
+     },
+     "absenteisme_jours": 5788
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 2750,
+      "cdd": 173,
+      "interim_etp": 142.4
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 24
+     },
+     "absenteisme_jours": 2977
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 2842,
+      "cdd": 176,
+      "interim_etp": 170.6
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 37
+     },
+     "absenteisme_jours": 4253
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 2768,
+      "cdd": 170,
+      "interim_etp": 195.6
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3126
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 2870,
+      "cdd": 258,
+      "interim_etp": 124.7
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3054
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 2794,
+      "cdd": 231,
+      "interim_etp": 117.1
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3567
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 2872,
+      "cdd": 169,
+      "interim_etp": 136.9
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3987
+    }
+   ]
+  },
+  {
+   "code": "F04",
+   "nom": "Orvane Santé",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 2697,
+      "cdd": 173,
+      "interim_etp": 151.6
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 33
+     },
+     "absenteisme_jours": 4543
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 2746,
+      "cdd": 201,
+      "interim_etp": 189.4
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 29
+     },
+     "absenteisme_jours": 5911
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 2786,
+      "cdd": 234,
+      "interim_etp": 221.9
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 41
+     },
+     "absenteisme_jours": 4695
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 2779,
+      "cdd": 246,
+      "interim_etp": 103.6
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 27
+     },
+     "absenteisme_jours": 4375
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 2752,
+      "cdd": 237,
+      "interim_etp": 194.7
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 22
+     },
+     "absenteisme_jours": 4096
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 2833,
+      "cdd": 178,
+      "interim_etp": 119.1
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 36
+     },
+     "absenteisme_jours": 3039
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 2741,
+      "cdd": 183,
+      "interim_etp": 193.7
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 29
+     },
+     "absenteisme_jours": 3682
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 2784,
+      "cdd": 250,
+      "interim_etp": 109.2
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4739
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 2802,
+      "cdd": 229,
+      "interim_etp": 176.6
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3065
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 2831,
+      "cdd": 253,
+      "interim_etp": 187.5
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 40
+     },
+     "absenteisme_jours": 3926
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 2862,
+      "cdd": 215,
+      "interim_etp": 216.8
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 30
+     },
+     "absenteisme_jours": 3368
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 2835,
+      "cdd": 224,
+      "interim_etp": 211.5
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 21
+     },
+     "absenteisme_jours": 4355
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 2832,
+      "cdd": 200,
+      "interim_etp": 122.7
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4526
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 2855,
+      "cdd": 227,
+      "interim_etp": 149.5
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 40
+     },
+     "absenteisme_jours": 6137
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 2879,
+      "cdd": 217,
+      "interim_etp": 109.3
+     },
+     "mouvements": {
+      "entrees": 48,
+      "sorties": 21
+     },
+     "absenteisme_jours": 4104
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 2912,
+      "cdd": 255,
+      "interim_etp": 151.7
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 22
+     },
+     "absenteisme_jours": 3059
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 2870,
+      "cdd": 258,
+      "interim_etp": 158.9
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 37
+     },
+     "absenteisme_jours": 3156
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 2888,
+      "cdd": 223,
+      "interim_etp": 209.3
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4553
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 2961,
+      "cdd": 225,
+      "interim_etp": 127.5
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3242
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 2862,
+      "cdd": 172,
+      "interim_etp": 223.2
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3601
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 2922,
+      "cdd": 265,
+      "interim_etp": 130.1
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 25
+     },
+     "absenteisme_jours": 3842
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 2888,
+      "cdd": 185,
+      "interim_etp": 218.5
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 22
+     },
+     "absenteisme_jours": 3910
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 2978,
+      "cdd": 230,
+      "interim_etp": 141.8
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3624
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 2940,
+      "cdd": 174,
+      "interim_etp": 120.2
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 31
+     },
+     "absenteisme_jours": 4735
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 2929,
+      "cdd": 223,
+      "interim_etp": 135.1
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 44
+     },
+     "absenteisme_jours": 5751
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 2927,
+      "cdd": 261,
+      "interim_etp": 131.4
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4821
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 2909,
+      "cdd": 173,
+      "interim_etp": 172.9
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4336
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 2958,
+      "cdd": 269,
+      "interim_etp": 168.0
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 22
+     },
+     "absenteisme_jours": 5113
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 2998,
+      "cdd": 253,
+      "interim_etp": 183.5
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 21
+     },
+     "absenteisme_jours": 3756
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 3020,
+      "cdd": 240,
+      "interim_etp": 170.3
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 31
+     },
+     "absenteisme_jours": 4258
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 2927,
+      "cdd": 228,
+      "interim_etp": 222.8
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 38
+     },
+     "absenteisme_jours": 3698
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 3052,
+      "cdd": 228,
+      "interim_etp": 179.8
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3473
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 3073,
+      "cdd": 244,
+      "interim_etp": 134.7
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 22
+     },
+     "absenteisme_jours": 4304
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 3057,
+      "cdd": 196,
+      "interim_etp": 108.3
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 39
+     },
+     "absenteisme_jours": 3563
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 2987,
+      "cdd": 205,
+      "interim_etp": 162.6
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 29
+     },
+     "absenteisme_jours": 4394
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 3053,
+      "cdd": 244,
+      "interim_etp": 119.2
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 36
+     },
+     "absenteisme_jours": 6065
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 3080,
+      "cdd": 262,
+      "interim_etp": 218.7
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 42
+     },
+     "absenteisme_jours": 4294
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 3097,
+      "cdd": 280,
+      "interim_etp": 116.4
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 34
+     },
+     "absenteisme_jours": 5508
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 3017,
+      "cdd": 248,
+      "interim_etp": 229.1
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 31
+     },
+     "absenteisme_jours": 5211
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 3080,
+      "cdd": 206,
+      "interim_etp": 139.2
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 41
+     },
+     "absenteisme_jours": 4839
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 3015,
+      "cdd": 213,
+      "interim_etp": 135.9
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 39
+     },
+     "absenteisme_jours": 4013
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 3065,
+      "cdd": 216,
+      "interim_etp": 130.9
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4644
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 3049,
+      "cdd": 195,
+      "interim_etp": 192.9
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 33
+     },
+     "absenteisme_jours": 4307
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 3134,
+      "cdd": 239,
+      "interim_etp": 158.3
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 43
+     },
+     "absenteisme_jours": 4357
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 3177,
+      "cdd": 207,
+      "interim_etp": 121.1
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 31
+     },
+     "absenteisme_jours": 4979
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 3085,
+      "cdd": 269,
+      "interim_etp": 189.0
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 40
+     },
+     "absenteisme_jours": 5300
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 3109,
+      "cdd": 208,
+      "interim_etp": 174.7
+     },
+     "mouvements": {
+      "entrees": 50,
+      "sorties": 35
+     },
+     "absenteisme_jours": 3576
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 3220,
+      "cdd": 235,
+      "interim_etp": 238.2
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 24
+     },
+     "absenteisme_jours": 5045
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 3099,
+      "cdd": 220,
+      "interim_etp": 196.2
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 26
+     },
+     "absenteisme_jours": 5329
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 3161,
+      "cdd": 240,
+      "interim_etp": 151.5
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 42
+     },
+     "absenteisme_jours": 4804
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 3201,
+      "cdd": 270,
+      "interim_etp": 137.1
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 43
+     },
+     "absenteisme_jours": 4836
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 3161,
+      "cdd": 232,
+      "interim_etp": 119.9
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 30
+     },
+     "absenteisme_jours": 5214
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 3256,
+      "cdd": 260,
+      "interim_etp": 156.5
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4605
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 3248,
+      "cdd": 219,
+      "interim_etp": 206.8
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 26
+     },
+     "absenteisme_jours": 5065
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 3168,
+      "cdd": 265,
+      "interim_etp": 201.3
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 40
+     },
+     "absenteisme_jours": 5311
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 3253,
+      "cdd": 279,
+      "interim_etp": 252.9
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 44
+     },
+     "absenteisme_jours": 3483
+    }
+   ]
+  },
+  {
+   "code": "F05",
+   "nom": "Orvane Énergies",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 2561,
+      "cdd": 183,
+      "interim_etp": 199.3
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3956
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 2445,
+      "cdd": 176,
+      "interim_etp": 149.2
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 23
+     },
+     "absenteisme_jours": 5177
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 2558,
+      "cdd": 209,
+      "interim_etp": 260.6
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 31
+     },
+     "absenteisme_jours": 3802
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 2556,
+      "cdd": 199,
+      "interim_etp": 97.1
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3707
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 2531,
+      "cdd": 158,
+      "interim_etp": 143.5
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 22
+     },
+     "absenteisme_jours": 2660
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 2543,
+      "cdd": 169,
+      "interim_etp": 91.0
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 33
+     },
+     "absenteisme_jours": 2946
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 2574,
+      "cdd": 171,
+      "interim_etp": 167.6
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 27
+     },
+     "absenteisme_jours": 2804
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 2534,
+      "cdd": 151,
+      "interim_etp": 154.0
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 27
+     },
+     "absenteisme_jours": 2910
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 2549,
+      "cdd": 213,
+      "interim_etp": 96.1
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 29
+     },
+     "absenteisme_jours": 2986
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 2595,
+      "cdd": 183,
+      "interim_etp": 131.7
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 30
+     },
+     "absenteisme_jours": 3478
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 2497,
+      "cdd": 205,
+      "interim_etp": 163.6
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 26
+     },
+     "absenteisme_jours": 4130
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 2537,
+      "cdd": 231,
+      "interim_etp": 166.8
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 36
+     },
+     "absenteisme_jours": 4109
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 2492,
+      "cdd": 185,
+      "interim_etp": 193.3
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 20
+     },
+     "absenteisme_jours": 4183
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 2608,
+      "cdd": 204,
+      "interim_etp": 224.5
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3460
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 2612,
+      "cdd": 217,
+      "interim_etp": 169.4
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3362
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 2608,
+      "cdd": 162,
+      "interim_etp": 181.9
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3057
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 2597,
+      "cdd": 221,
+      "interim_etp": 145.9
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 33
+     },
+     "absenteisme_jours": 3406
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 2568,
+      "cdd": 209,
+      "interim_etp": 144.1
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 33
+     },
+     "absenteisme_jours": 4164
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 2555,
+      "cdd": 226,
+      "interim_etp": 101.3
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 31
+     },
+     "absenteisme_jours": 2799
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 2607,
+      "cdd": 164,
+      "interim_etp": 159.5
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 37
+     },
+     "absenteisme_jours": 3936
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 2597,
+      "cdd": 209,
+      "interim_etp": 136.2
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 21
+     },
+     "absenteisme_jours": 3703
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 2631,
+      "cdd": 193,
+      "interim_etp": 110.7
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 25
+     },
+     "absenteisme_jours": 3018
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 2624,
+      "cdd": 213,
+      "interim_etp": 138.3
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 30
+     },
+     "absenteisme_jours": 3452
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 2611,
+      "cdd": 227,
+      "interim_etp": 237.8
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 28
+     },
+     "absenteisme_jours": 5688
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 2534,
+      "cdd": 208,
+      "interim_etp": 175.1
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4264
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 2535,
+      "cdd": 180,
+      "interim_etp": 201.9
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 23
+     },
+     "absenteisme_jours": 5424
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 2599,
+      "cdd": 209,
+      "interim_etp": 159.1
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 25
+     },
+     "absenteisme_jours": 2744
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 2595,
+      "cdd": 196,
+      "interim_etp": 94.8
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 19
+     },
+     "absenteisme_jours": 4404
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 2623,
+      "cdd": 177,
+      "interim_etp": 158.3
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 19
+     },
+     "absenteisme_jours": 2976
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 2585,
+      "cdd": 225,
+      "interim_etp": 162.4
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 27
+     },
+     "absenteisme_jours": 4111
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 2635,
+      "cdd": 164,
+      "interim_etp": 107.6
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 33
+     },
+     "absenteisme_jours": 3776
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 2586,
+      "cdd": 231,
+      "interim_etp": 161.6
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 37
+     },
+     "absenteisme_jours": 2747
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 2586,
+      "cdd": 217,
+      "interim_etp": 125.5
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 28
+     },
+     "absenteisme_jours": 2967
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 2585,
+      "cdd": 173,
+      "interim_etp": 130.9
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 22
+     },
+     "absenteisme_jours": 2873
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 2649,
+      "cdd": 205,
+      "interim_etp": 160.8
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 31
+     },
+     "absenteisme_jours": 3261
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 2671,
+      "cdd": 185,
+      "interim_etp": 144.7
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 38
+     },
+     "absenteisme_jours": 3661
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 2679,
+      "cdd": 179,
+      "interim_etp": 265.6
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 30
+     },
+     "absenteisme_jours": 4714
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 2689,
+      "cdd": 224,
+      "interim_etp": 200.8
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 29
+     },
+     "absenteisme_jours": 5772
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 2592,
+      "cdd": 159,
+      "interim_etp": 150.5
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 31
+     },
+     "absenteisme_jours": 4608
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 2677,
+      "cdd": 169,
+      "interim_etp": 129.6
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 38
+     },
+     "absenteisme_jours": 3154
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 2725,
+      "cdd": 198,
+      "interim_etp": 129.9
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 38
+     },
+     "absenteisme_jours": 3598
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 2702,
+      "cdd": 197,
+      "interim_etp": 120.1
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 33
+     },
+     "absenteisme_jours": 4336
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 2665,
+      "cdd": 195,
+      "interim_etp": 187.5
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 29
+     },
+     "absenteisme_jours": 3488
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 2708,
+      "cdd": 245,
+      "interim_etp": 124.2
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 26
+     },
+     "absenteisme_jours": 3119
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 2617,
+      "cdd": 177,
+      "interim_etp": 178.8
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 27
+     },
+     "absenteisme_jours": 4592
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 2635,
+      "cdd": 210,
+      "interim_etp": 189.3
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 34
+     },
+     "absenteisme_jours": 3920
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 2678,
+      "cdd": 241,
+      "interim_etp": 260.2
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 33
+     },
+     "absenteisme_jours": 3992
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 2611,
+      "cdd": 217,
+      "interim_etp": 244.7
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 35
+     },
+     "absenteisme_jours": 5638
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 2697,
+      "cdd": 217,
+      "interim_etp": 267.1
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4208
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 2730,
+      "cdd": 160,
+      "interim_etp": 121.9
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4691
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 2705,
+      "cdd": 222,
+      "interim_etp": 140.8
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4203
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 2673,
+      "cdd": 190,
+      "interim_etp": 152.7
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 25
+     },
+     "absenteisme_jours": 3180
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 2680,
+      "cdd": 233,
+      "interim_etp": 190.7
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3220
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 2738,
+      "cdd": 212,
+      "interim_etp": 107.3
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4154
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 2722,
+      "cdd": 192,
+      "interim_etp": 97.1
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4178
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 2707,
+      "cdd": 205,
+      "interim_etp": 153.7
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 35
+     },
+     "absenteisme_jours": 2970
+    }
+   ]
+  },
+  {
+   "code": "F06",
+   "nom": "Orvane Matériaux & Chimie",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 2778,
+      "cdd": 198,
+      "interim_etp": 184.3
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 39
+     },
+     "absenteisme_jours": 5320
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 2702,
+      "cdd": 207,
+      "interim_etp": 98.2
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 37
+     },
+     "absenteisme_jours": 3925
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 2677,
+      "cdd": 223,
+      "interim_etp": 110.3
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 26
+     },
+     "absenteisme_jours": 4060
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 2751,
+      "cdd": 248,
+      "interim_etp": 129.6
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4357
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 2722,
+      "cdd": 245,
+      "interim_etp": 107.0
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4031
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 2732,
+      "cdd": 170,
+      "interim_etp": 199.2
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3620
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 2730,
+      "cdd": 236,
+      "interim_etp": 145.7
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3959
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 2677,
+      "cdd": 210,
+      "interim_etp": 184.6
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 32
+     },
+     "absenteisme_jours": 2863
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 2698,
+      "cdd": 194,
+      "interim_etp": 154.2
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4275
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 2755,
+      "cdd": 228,
+      "interim_etp": 188.1
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 19
+     },
+     "absenteisme_jours": 4417
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 2749,
+      "cdd": 216,
+      "interim_etp": 162.3
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 34
+     },
+     "absenteisme_jours": 3696
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 2746,
+      "cdd": 244,
+      "interim_etp": 191.8
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 31
+     },
+     "absenteisme_jours": 5916
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 2805,
+      "cdd": 192,
+      "interim_etp": 111.7
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 24
+     },
+     "absenteisme_jours": 5072
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 2785,
+      "cdd": 203,
+      "interim_etp": 100.7
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 24
+     },
+     "absenteisme_jours": 5545
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 2822,
+      "cdd": 186,
+      "interim_etp": 194.0
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 33
+     },
+     "absenteisme_jours": 3887
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 2796,
+      "cdd": 210,
+      "interim_etp": 158.7
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3354
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 2725,
+      "cdd": 177,
+      "interim_etp": 158.6
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 28
+     },
+     "absenteisme_jours": 4468
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 2784,
+      "cdd": 184,
+      "interim_etp": 115.6
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4679
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 2707,
+      "cdd": 232,
+      "interim_etp": 136.2
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 35
+     },
+     "absenteisme_jours": 3822
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 2730,
+      "cdd": 246,
+      "interim_etp": 209.5
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 40
+     },
+     "absenteisme_jours": 4739
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 2729,
+      "cdd": 196,
+      "interim_etp": 180.2
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 19
+     },
+     "absenteisme_jours": 3253
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 2799,
+      "cdd": 210,
+      "interim_etp": 133.5
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 38
+     },
+     "absenteisme_jours": 3084
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 2702,
+      "cdd": 186,
+      "interim_etp": 150.7
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 22
+     },
+     "absenteisme_jours": 3208
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 2753,
+      "cdd": 245,
+      "interim_etp": 185.0
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 19
+     },
+     "absenteisme_jours": 5552
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 2744,
+      "cdd": 190,
+      "interim_etp": 225.9
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 34
+     },
+     "absenteisme_jours": 5086
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 2794,
+      "cdd": 205,
+      "interim_etp": 126.8
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 26
+     },
+     "absenteisme_jours": 6118
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 2750,
+      "cdd": 179,
+      "interim_etp": 197.9
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 24
+     },
+     "absenteisme_jours": 4413
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 2736,
+      "cdd": 210,
+      "interim_etp": 191.6
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 20
+     },
+     "absenteisme_jours": 4281
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 2831,
+      "cdd": 184,
+      "interim_etp": 151.9
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 37
+     },
+     "absenteisme_jours": 3067
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 2758,
+      "cdd": 244,
+      "interim_etp": 185.5
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 30
+     },
+     "absenteisme_jours": 4668
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 2839,
+      "cdd": 164,
+      "interim_etp": 192.4
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 35
+     },
+     "absenteisme_jours": 3736
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 2830,
+      "cdd": 179,
+      "interim_etp": 213.3
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 39
+     },
+     "absenteisme_jours": 4622
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 2796,
+      "cdd": 216,
+      "interim_etp": 225.8
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4142
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 2822,
+      "cdd": 252,
+      "interim_etp": 139.5
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 35
+     },
+     "absenteisme_jours": 4036
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 2763,
+      "cdd": 254,
+      "interim_etp": 202.5
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 40
+     },
+     "absenteisme_jours": 4106
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 2849,
+      "cdd": 182,
+      "interim_etp": 214.2
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 41
+     },
+     "absenteisme_jours": 6089
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 2789,
+      "cdd": 226,
+      "interim_etp": 198.2
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 42
+     },
+     "absenteisme_jours": 4855
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 2779,
+      "cdd": 253,
+      "interim_etp": 204.2
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 24
+     },
+     "absenteisme_jours": 4500
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 2827,
+      "cdd": 207,
+      "interim_etp": 170.3
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 21
+     },
+     "absenteisme_jours": 4709
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 2827,
+      "cdd": 180,
+      "interim_etp": 198.3
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4205
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 2817,
+      "cdd": 191,
+      "interim_etp": 160.4
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 35
+     },
+     "absenteisme_jours": 4307
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 2819,
+      "cdd": 204,
+      "interim_etp": 150.2
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 32
+     },
+     "absenteisme_jours": 3578
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 2866,
+      "cdd": 260,
+      "interim_etp": 101.3
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 20
+     },
+     "absenteisme_jours": 4559
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 2830,
+      "cdd": 184,
+      "interim_etp": 162.4
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 30
+     },
+     "absenteisme_jours": 3945
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 2843,
+      "cdd": 259,
+      "interim_etp": 116.7
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 28
+     },
+     "absenteisme_jours": 4723
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 2880,
+      "cdd": 253,
+      "interim_etp": 186.6
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 41
+     },
+     "absenteisme_jours": 4408
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 2876,
+      "cdd": 255,
+      "interim_etp": 157.7
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 42
+     },
+     "absenteisme_jours": 3436
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 2794,
+      "cdd": 195,
+      "interim_etp": 135.7
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 37
+     },
+     "absenteisme_jours": 5338
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 2899,
+      "cdd": 246,
+      "interim_etp": 171.7
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 27
+     },
+     "absenteisme_jours": 4080
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 2853,
+      "cdd": 246,
+      "interim_etp": 229.5
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 24
+     },
+     "absenteisme_jours": 5920
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 2888,
+      "cdd": 191,
+      "interim_etp": 227.9
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 33
+     },
+     "absenteisme_jours": 3554
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 2823,
+      "cdd": 231,
+      "interim_etp": 194.7
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 37
+     },
+     "absenteisme_jours": 4931
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 2914,
+      "cdd": 174,
+      "interim_etp": 108.4
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 30
+     },
+     "absenteisme_jours": 4615
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 2802,
+      "cdd": 177,
+      "interim_etp": 219.6
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 35
+     },
+     "absenteisme_jours": 4859
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 2946,
+      "cdd": 254,
+      "interim_etp": 129.9
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 28
+     },
+     "absenteisme_jours": 4553
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 2878,
+      "cdd": 206,
+      "interim_etp": 114.6
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3451
+    }
+   ]
+  },
+  {
+   "code": "F07",
+   "nom": "Orvane Distribution",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 6094,
+      "cdd": 509,
+      "interim_etp": 484.3
+     },
+     "mouvements": {
+      "entrees": 87,
+      "sorties": 82
+     },
+     "absenteisme_jours": 8895
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 6150,
+      "cdd": 509,
+      "interim_etp": 351.7
+     },
+     "mouvements": {
+      "entrees": 103,
+      "sorties": 84
+     },
+     "absenteisme_jours": 10802
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 5916,
+      "cdd": 491,
+      "interim_etp": 441.6
+     },
+     "mouvements": {
+      "entrees": 87,
+      "sorties": 55
+     },
+     "absenteisme_jours": 9141
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 6046,
+      "cdd": 393,
+      "interim_etp": 467.4
+     },
+     "mouvements": {
+      "entrees": 98,
+      "sorties": 59
+     },
+     "absenteisme_jours": 10069
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 5953,
+      "cdd": 460,
+      "interim_etp": 316.0
+     },
+     "mouvements": {
+      "entrees": 79,
+      "sorties": 86
+     },
+     "absenteisme_jours": 7792
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 6219,
+      "cdd": 432,
+      "interim_etp": 229.6
+     },
+     "mouvements": {
+      "entrees": 82,
+      "sorties": 77
+     },
+     "absenteisme_jours": 9871
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 6100,
+      "cdd": 550,
+      "interim_etp": 471.1
+     },
+     "mouvements": {
+      "entrees": 77,
+      "sorties": 47
+     },
+     "absenteisme_jours": 8188
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 5998,
+      "cdd": 493,
+      "interim_etp": 263.7
+     },
+     "mouvements": {
+      "entrees": 99,
+      "sorties": 72
+     },
+     "absenteisme_jours": 7887
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 6259,
+      "cdd": 469,
+      "interim_etp": 252.7
+     },
+     "mouvements": {
+      "entrees": 73,
+      "sorties": 54
+     },
+     "absenteisme_jours": 9117
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 6217,
+      "cdd": 544,
+      "interim_etp": 218.8
+     },
+     "mouvements": {
+      "entrees": 94,
+      "sorties": 55
+     },
+     "absenteisme_jours": 10026
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 6143,
+      "cdd": 414,
+      "interim_etp": 349.4
+     },
+     "mouvements": {
+      "entrees": 92,
+      "sorties": 82
+     },
+     "absenteisme_jours": 6485
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 5964,
+      "cdd": 545,
+      "interim_etp": 410.2
+     },
+     "mouvements": {
+      "entrees": 65,
+      "sorties": 74
+     },
+     "absenteisme_jours": 10123
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 6044,
+      "cdd": 517,
+      "interim_etp": 372.1
+     },
+     "mouvements": {
+      "entrees": 99,
+      "sorties": 68
+     },
+     "absenteisme_jours": 8874
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 6270,
+      "cdd": 495,
+      "interim_etp": 426.8
+     },
+     "mouvements": {
+      "entrees": 100,
+      "sorties": 83
+     },
+     "absenteisme_jours": 12923
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 6133,
+      "cdd": 431,
+      "interim_etp": 262.2
+     },
+     "mouvements": {
+      "entrees": 81,
+      "sorties": 53
+     },
+     "absenteisme_jours": 10435
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 6194,
+      "cdd": 566,
+      "interim_etp": 456.0
+     },
+     "mouvements": {
+      "entrees": 67,
+      "sorties": 50
+     },
+     "absenteisme_jours": 7248
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 6045,
+      "cdd": 504,
+      "interim_etp": 414.3
+     },
+     "mouvements": {
+      "entrees": 84,
+      "sorties": 62
+     },
+     "absenteisme_jours": 6863
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 6203,
+      "cdd": 566,
+      "interim_etp": 449.9
+     },
+     "mouvements": {
+      "entrees": 70,
+      "sorties": 84
+     },
+     "absenteisme_jours": 8117
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 6147,
+      "cdd": 400,
+      "interim_etp": 411.2
+     },
+     "mouvements": {
+      "entrees": 104,
+      "sorties": 83
+     },
+     "absenteisme_jours": 7979
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 6290,
+      "cdd": 477,
+      "interim_etp": 302.3
+     },
+     "mouvements": {
+      "entrees": 104,
+      "sorties": 58
+     },
+     "absenteisme_jours": 10105
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 6257,
+      "cdd": 491,
+      "interim_etp": 321.3
+     },
+     "mouvements": {
+      "entrees": 101,
+      "sorties": 62
+     },
+     "absenteisme_jours": 10082
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 6124,
+      "cdd": 520,
+      "interim_etp": 470.9
+     },
+     "mouvements": {
+      "entrees": 90,
+      "sorties": 82
+     },
+     "absenteisme_jours": 8025
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 6206,
+      "cdd": 560,
+      "interim_etp": 269.8
+     },
+     "mouvements": {
+      "entrees": 101,
+      "sorties": 63
+     },
+     "absenteisme_jours": 10692
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 6212,
+      "cdd": 440,
+      "interim_etp": 618.9
+     },
+     "mouvements": {
+      "entrees": 100,
+      "sorties": 82
+     },
+     "absenteisme_jours": 10498
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 6212,
+      "cdd": 369,
+      "interim_etp": 357.5
+     },
+     "mouvements": {
+      "entrees": 69,
+      "sorties": 85
+     },
+     "absenteisme_jours": 10774
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 6093,
+      "cdd": 514,
+      "interim_etp": 312.7
+     },
+     "mouvements": {
+      "entrees": 102,
+      "sorties": 79
+     },
+     "absenteisme_jours": 9811
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 6131,
+      "cdd": 454,
+      "interim_etp": 378.1
+     },
+     "mouvements": {
+      "entrees": 83,
+      "sorties": 91
+     },
+     "absenteisme_jours": 7931
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 6289,
+      "cdd": 571,
+      "interim_etp": 260.9
+     },
+     "mouvements": {
+      "entrees": 104,
+      "sorties": 49
+     },
+     "absenteisme_jours": 7085
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 6284,
+      "cdd": 391,
+      "interim_etp": 458.4
+     },
+     "mouvements": {
+      "entrees": 65,
+      "sorties": 57
+     },
+     "absenteisme_jours": 9065
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 6377,
+      "cdd": 498,
+      "interim_etp": 366.0
+     },
+     "mouvements": {
+      "entrees": 74,
+      "sorties": 79
+     },
+     "absenteisme_jours": 7170
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 6221,
+      "cdd": 442,
+      "interim_etp": 360.5
+     },
+     "mouvements": {
+      "entrees": 85,
+      "sorties": 55
+     },
+     "absenteisme_jours": 9374
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 6389,
+      "cdd": 529,
+      "interim_etp": 509.7
+     },
+     "mouvements": {
+      "entrees": 63,
+      "sorties": 58
+     },
+     "absenteisme_jours": 8408
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 6178,
+      "cdd": 399,
+      "interim_etp": 219.0
+     },
+     "mouvements": {
+      "entrees": 107,
+      "sorties": 69
+     },
+     "absenteisme_jours": 9303
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 6434,
+      "cdd": 453,
+      "interim_etp": 338.2
+     },
+     "mouvements": {
+      "entrees": 62,
+      "sorties": 74
+     },
+     "absenteisme_jours": 7569
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 6315,
+      "cdd": 421,
+      "interim_etp": 224.3
+     },
+     "mouvements": {
+      "entrees": 83,
+      "sorties": 48
+     },
+     "absenteisme_jours": 8003
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 6230,
+      "cdd": 387,
+      "interim_etp": 527.8
+     },
+     "mouvements": {
+      "entrees": 83,
+      "sorties": 50
+     },
+     "absenteisme_jours": 12407
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 6325,
+      "cdd": 410,
+      "interim_etp": 391.7
+     },
+     "mouvements": {
+      "entrees": 84,
+      "sorties": 47
+     },
+     "absenteisme_jours": 11561
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 6359,
+      "cdd": 536,
+      "interim_etp": 469.2
+     },
+     "mouvements": {
+      "entrees": 90,
+      "sorties": 65
+     },
+     "absenteisme_jours": 12898
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 6458,
+      "cdd": 572,
+      "interim_etp": 374.4
+     },
+     "mouvements": {
+      "entrees": 71,
+      "sorties": 70
+     },
+     "absenteisme_jours": 8870
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 6338,
+      "cdd": 451,
+      "interim_etp": 224.3
+     },
+     "mouvements": {
+      "entrees": 60,
+      "sorties": 76
+     },
+     "absenteisme_jours": 7758
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 6324,
+      "cdd": 457,
+      "interim_etp": 428.1
+     },
+     "mouvements": {
+      "entrees": 102,
+      "sorties": 93
+     },
+     "absenteisme_jours": 9501
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 6447,
+      "cdd": 547,
+      "interim_etp": 350.8
+     },
+     "mouvements": {
+      "entrees": 108,
+      "sorties": 70
+     },
+     "absenteisme_jours": 8343
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 6362,
+      "cdd": 464,
+      "interim_etp": 419.1
+     },
+     "mouvements": {
+      "entrees": 107,
+      "sorties": 67
+     },
+     "absenteisme_jours": 10381
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 6536,
+      "cdd": 381,
+      "interim_etp": 431.6
+     },
+     "mouvements": {
+      "entrees": 108,
+      "sorties": 91
+     },
+     "absenteisme_jours": 7874
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 6384,
+      "cdd": 421,
+      "interim_etp": 282.5
+     },
+     "mouvements": {
+      "entrees": 74,
+      "sorties": 57
+     },
+     "absenteisme_jours": 8824
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 6507,
+      "cdd": 501,
+      "interim_etp": 302.2
+     },
+     "mouvements": {
+      "entrees": 107,
+      "sorties": 60
+     },
+     "absenteisme_jours": 6739
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 6278,
+      "cdd": 580,
+      "interim_etp": 438.8
+     },
+     "mouvements": {
+      "entrees": 102,
+      "sorties": 69
+     },
+     "absenteisme_jours": 11003
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 6345,
+      "cdd": 518,
+      "interim_etp": 583.4
+     },
+     "mouvements": {
+      "entrees": 87,
+      "sorties": 53
+     },
+     "absenteisme_jours": 12064
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 6485,
+      "cdd": 409,
+      "interim_etp": 266.1
+     },
+     "mouvements": {
+      "entrees": 76,
+      "sorties": 61
+     },
+     "absenteisme_jours": 13248
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 6507,
+      "cdd": 459,
+      "interim_etp": 371.3
+     },
+     "mouvements": {
+      "entrees": 69,
+      "sorties": 67
+     },
+     "absenteisme_jours": 12349
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 6513,
+      "cdd": 593,
+      "interim_etp": 353.3
+     },
+     "mouvements": {
+      "entrees": 107,
+      "sorties": 45
+     },
+     "absenteisme_jours": 9715
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 6281,
+      "cdd": 558,
+      "interim_etp": 271.3
+     },
+     "mouvements": {
+      "entrees": 107,
+      "sorties": 89
+     },
+     "absenteisme_jours": 6949
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 6497,
+      "cdd": 505,
+      "interim_etp": 337.7
+     },
+     "mouvements": {
+      "entrees": 85,
+      "sorties": 59
+     },
+     "absenteisme_jours": 10805
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 6549,
+      "cdd": 536,
+      "interim_etp": 311.3
+     },
+     "mouvements": {
+      "entrees": 71,
+      "sorties": 76
+     },
+     "absenteisme_jours": 9843
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 6585,
+      "cdd": 589,
+      "interim_etp": 371.0
+     },
+     "mouvements": {
+      "entrees": 94,
+      "sorties": 54
+     },
+     "absenteisme_jours": 7133
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 6535,
+      "cdd": 428,
+      "interim_etp": 280.1
+     },
+     "mouvements": {
+      "entrees": 113,
+      "sorties": 53
+     },
+     "absenteisme_jours": 7523
+    }
+   ]
+  },
+  {
+   "code": "F08",
+   "nom": "Orvane Digital",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 1788,
+      "cdd": 110,
+      "interim_etp": 85.8
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 15
+     },
+     "absenteisme_jours": 2928
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 1842,
+      "cdd": 112,
+      "interim_etp": 135.8
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 22
+     },
+     "absenteisme_jours": 3749
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 1878,
+      "cdd": 151,
+      "interim_etp": 66.5
+     },
+     "mouvements": {
+      "entrees": 22,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3206
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 1883,
+      "cdd": 118,
+      "interim_etp": 70.7
+     },
+     "mouvements": {
+      "entrees": 17,
+      "sorties": 24
+     },
+     "absenteisme_jours": 2253
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 1828,
+      "cdd": 139,
+      "interim_etp": 150.3
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 17
+     },
+     "absenteisme_jours": 2501
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 1874,
+      "cdd": 126,
+      "interim_etp": 88.8
+     },
+     "mouvements": {
+      "entrees": 18,
+      "sorties": 24
+     },
+     "absenteisme_jours": 2179
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 1853,
+      "cdd": 134,
+      "interim_etp": 146.4
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 15
+     },
+     "absenteisme_jours": 2701
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 1865,
+      "cdd": 138,
+      "interim_etp": 101.4
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 14
+     },
+     "absenteisme_jours": 2693
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 1860,
+      "cdd": 129,
+      "interim_etp": 135.7
+     },
+     "mouvements": {
+      "entrees": 22,
+      "sorties": 22
+     },
+     "absenteisme_jours": 2294
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 1923,
+      "cdd": 140,
+      "interim_etp": 94.6
+     },
+     "mouvements": {
+      "entrees": 21,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3285
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 1901,
+      "cdd": 142,
+      "interim_etp": 121.6
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 25
+     },
+     "absenteisme_jours": 2245
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 1921,
+      "cdd": 130,
+      "interim_etp": 136.8
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3324
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 1940,
+      "cdd": 150,
+      "interim_etp": 97.2
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3255
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 1997,
+      "cdd": 169,
+      "interim_etp": 71.2
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 15
+     },
+     "absenteisme_jours": 4136
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 1937,
+      "cdd": 132,
+      "interim_etp": 148.0
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 21
+     },
+     "absenteisme_jours": 2584
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 1959,
+      "cdd": 138,
+      "interim_etp": 109.1
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3213
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 1990,
+      "cdd": 124,
+      "interim_etp": 121.7
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 14
+     },
+     "absenteisme_jours": 2585
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 2024,
+      "cdd": 143,
+      "interim_etp": 160.4
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 21
+     },
+     "absenteisme_jours": 2697
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 1971,
+      "cdd": 132,
+      "interim_etp": 103.5
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 17
+     },
+     "absenteisme_jours": 2464
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 1971,
+      "cdd": 117,
+      "interim_etp": 103.9
+     },
+     "mouvements": {
+      "entrees": 18,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3459
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 1977,
+      "cdd": 123,
+      "interim_etp": 80.1
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 22
+     },
+     "absenteisme_jours": 2706
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 2020,
+      "cdd": 182,
+      "interim_etp": 146.8
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3015
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 1972,
+      "cdd": 151,
+      "interim_etp": 163.0
+     },
+     "mouvements": {
+      "entrees": 23,
+      "sorties": 16
+     },
+     "absenteisme_jours": 2745
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 2059,
+      "cdd": 180,
+      "interim_etp": 133.5
+     },
+     "mouvements": {
+      "entrees": 22,
+      "sorties": 16
+     },
+     "absenteisme_jours": 3687
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 2038,
+      "cdd": 162,
+      "interim_etp": 75.2
+     },
+     "mouvements": {
+      "entrees": 20,
+      "sorties": 26
+     },
+     "absenteisme_jours": 4289
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 2072,
+      "cdd": 126,
+      "interim_etp": 109.6
+     },
+     "mouvements": {
+      "entrees": 20,
+      "sorties": 18
+     },
+     "absenteisme_jours": 3065
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 2042,
+      "cdd": 137,
+      "interim_etp": 100.3
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 22
+     },
+     "absenteisme_jours": 2597
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 2037,
+      "cdd": 168,
+      "interim_etp": 131.3
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 16
+     },
+     "absenteisme_jours": 2956
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 2102,
+      "cdd": 186,
+      "interim_etp": 82.5
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 22
+     },
+     "absenteisme_jours": 3134
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 2136,
+      "cdd": 195,
+      "interim_etp": 90.7
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 16
+     },
+     "absenteisme_jours": 3036
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 2097,
+      "cdd": 151,
+      "interim_etp": 92.9
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 29
+     },
+     "absenteisme_jours": 2933
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 2153,
+      "cdd": 168,
+      "interim_etp": 74.1
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 18
+     },
+     "absenteisme_jours": 2703
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 2174,
+      "cdd": 181,
+      "interim_etp": 165.6
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 20
+     },
+     "absenteisme_jours": 2662
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 2146,
+      "cdd": 165,
+      "interim_etp": 157.8
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 18
+     },
+     "absenteisme_jours": 2687
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 2199,
+      "cdd": 161,
+      "interim_etp": 115.5
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 28
+     },
+     "absenteisme_jours": 2441
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 2196,
+      "cdd": 169,
+      "interim_etp": 174.8
+     },
+     "mouvements": {
+      "entrees": 27,
+      "sorties": 15
+     },
+     "absenteisme_jours": 3135
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 2192,
+      "cdd": 168,
+      "interim_etp": 158.3
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 32
+     },
+     "absenteisme_jours": 2902
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 2176,
+      "cdd": 195,
+      "interim_etp": 145.3
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 29
+     },
+     "absenteisme_jours": 4005
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 2235,
+      "cdd": 135,
+      "interim_etp": 114.9
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3091
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 2232,
+      "cdd": 164,
+      "interim_etp": 159.4
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 18
+     },
+     "absenteisme_jours": 2644
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 2188,
+      "cdd": 157,
+      "interim_etp": 179.5
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 15
+     },
+     "absenteisme_jours": 2668
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 2190,
+      "cdd": 170,
+      "interim_etp": 118.4
+     },
+     "mouvements": {
+      "entrees": 22,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3147
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 2237,
+      "cdd": 146,
+      "interim_etp": 82.4
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3391
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 2231,
+      "cdd": 177,
+      "interim_etp": 96.3
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3414
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 2265,
+      "cdd": 188,
+      "interim_etp": 134.2
+     },
+     "mouvements": {
+      "entrees": 21,
+      "sorties": 30
+     },
+     "absenteisme_jours": 3569
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 2237,
+      "cdd": 154,
+      "interim_etp": 155.6
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 17
+     },
+     "absenteisme_jours": 3482
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 2306,
+      "cdd": 209,
+      "interim_etp": 146.7
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 29
+     },
+     "absenteisme_jours": 2688
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 2341,
+      "cdd": 167,
+      "interim_etp": 171.6
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 33
+     },
+     "absenteisme_jours": 4673
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 2314,
+      "cdd": 161,
+      "interim_etp": 116.4
+     },
+     "mouvements": {
+      "entrees": 21,
+      "sorties": 23
+     },
+     "absenteisme_jours": 4888
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 2298,
+      "cdd": 159,
+      "interim_etp": 180.3
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4582
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 2365,
+      "cdd": 153,
+      "interim_etp": 90.7
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 19
+     },
+     "absenteisme_jours": 2662
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 2385,
+      "cdd": 164,
+      "interim_etp": 87.9
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 17
+     },
+     "absenteisme_jours": 3521
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 2397,
+      "cdd": 210,
+      "interim_etp": 108.1
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 22
+     },
+     "absenteisme_jours": 2708
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 2404,
+      "cdd": 199,
+      "interim_etp": 128.3
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 32
+     },
+     "absenteisme_jours": 2950
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 2363,
+      "cdd": 140,
+      "interim_etp": 176.4
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3047
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 2419,
+      "cdd": 183,
+      "interim_etp": 167.8
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 32
+     },
+     "absenteisme_jours": 3002
+    }
+   ]
+  },
+  {
+   "code": "F09",
+   "nom": "Orvane Construction & Concessions",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 4108,
+      "cdd": 304,
+      "interim_etp": 301.2
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 33
+     },
+     "absenteisme_jours": 7723
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 4086,
+      "cdd": 339,
+      "interim_etp": 260.8
+     },
+     "mouvements": {
+      "entrees": 56,
+      "sorties": 38
+     },
+     "absenteisme_jours": 7019
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 4108,
+      "cdd": 274,
+      "interim_etp": 189.7
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 36
+     },
+     "absenteisme_jours": 6760
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 4082,
+      "cdd": 274,
+      "interim_etp": 163.6
+     },
+     "mouvements": {
+      "entrees": 59,
+      "sorties": 46
+     },
+     "absenteisme_jours": 5815
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 4144,
+      "cdd": 326,
+      "interim_etp": 207.0
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 42
+     },
+     "absenteisme_jours": 4636
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 4168,
+      "cdd": 364,
+      "interim_etp": 270.5
+     },
+     "mouvements": {
+      "entrees": 64,
+      "sorties": 58
+     },
+     "absenteisme_jours": 6090
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 4120,
+      "cdd": 287,
+      "interim_etp": 326.6
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 44
+     },
+     "absenteisme_jours": 5872
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 4083,
+      "cdd": 370,
+      "interim_etp": 145.9
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 60
+     },
+     "absenteisme_jours": 5738
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 4100,
+      "cdd": 288,
+      "interim_etp": 285.0
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 40
+     },
+     "absenteisme_jours": 4978
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 4233,
+      "cdd": 378,
+      "interim_etp": 221.6
+     },
+     "mouvements": {
+      "entrees": 63,
+      "sorties": 43
+     },
+     "absenteisme_jours": 4750
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 4089,
+      "cdd": 341,
+      "interim_etp": 313.8
+     },
+     "mouvements": {
+      "entrees": 62,
+      "sorties": 35
+     },
+     "absenteisme_jours": 5894
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 4258,
+      "cdd": 385,
+      "interim_etp": 179.5
+     },
+     "mouvements": {
+      "entrees": 71,
+      "sorties": 51
+     },
+     "absenteisme_jours": 6704
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 4153,
+      "cdd": 298,
+      "interim_etp": 332.3
+     },
+     "mouvements": {
+      "entrees": 71,
+      "sorties": 42
+     },
+     "absenteisme_jours": 8008
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 4213,
+      "cdd": 297,
+      "interim_etp": 327.2
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 58
+     },
+     "absenteisme_jours": 7968
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 4197,
+      "cdd": 317,
+      "interim_etp": 322.6
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 44
+     },
+     "absenteisme_jours": 6629
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 4276,
+      "cdd": 385,
+      "interim_etp": 316.1
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 61
+     },
+     "absenteisme_jours": 6627
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 4257,
+      "cdd": 310,
+      "interim_etp": 254.9
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 52
+     },
+     "absenteisme_jours": 4547
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 4170,
+      "cdd": 288,
+      "interim_etp": 234.4
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 37
+     },
+     "absenteisme_jours": 4459
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 4338,
+      "cdd": 324,
+      "interim_etp": 254.4
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 45
+     },
+     "absenteisme_jours": 5565
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 4200,
+      "cdd": 332,
+      "interim_etp": 183.1
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 59
+     },
+     "absenteisme_jours": 7403
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 4205,
+      "cdd": 371,
+      "interim_etp": 198.3
+     },
+     "mouvements": {
+      "entrees": 65,
+      "sorties": 62
+     },
+     "absenteisme_jours": 6025
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 4299,
+      "cdd": 344,
+      "interim_etp": 194.5
+     },
+     "mouvements": {
+      "entrees": 60,
+      "sorties": 34
+     },
+     "absenteisme_jours": 5198
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 4323,
+      "cdd": 333,
+      "interim_etp": 159.5
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 55
+     },
+     "absenteisme_jours": 7050
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 4248,
+      "cdd": 346,
+      "interim_etp": 254.7
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 44
+     },
+     "absenteisme_jours": 8897
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 4249,
+      "cdd": 341,
+      "interim_etp": 312.1
+     },
+     "mouvements": {
+      "entrees": 72,
+      "sorties": 60
+     },
+     "absenteisme_jours": 6793
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 4309,
+      "cdd": 253,
+      "interim_etp": 203.7
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 50
+     },
+     "absenteisme_jours": 6125
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 4445,
+      "cdd": 388,
+      "interim_etp": 275.7
+     },
+     "mouvements": {
+      "entrees": 74,
+      "sorties": 53
+     },
+     "absenteisme_jours": 6044
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 4375,
+      "cdd": 347,
+      "interim_etp": 162.3
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 43
+     },
+     "absenteisme_jours": 4814
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 4283,
+      "cdd": 386,
+      "interim_etp": 308.0
+     },
+     "mouvements": {
+      "entrees": 73,
+      "sorties": 50
+     },
+     "absenteisme_jours": 5618
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 4311,
+      "cdd": 308,
+      "interim_etp": 257.4
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 37
+     },
+     "absenteisme_jours": 7173
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 4413,
+      "cdd": 268,
+      "interim_etp": 218.6
+     },
+     "mouvements": {
+      "entrees": 66,
+      "sorties": 61
+     },
+     "absenteisme_jours": 5143
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 4348,
+      "cdd": 324,
+      "interim_etp": 353.5
+     },
+     "mouvements": {
+      "entrees": 75,
+      "sorties": 34
+     },
+     "absenteisme_jours": 7207
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 4404,
+      "cdd": 318,
+      "interim_etp": 270.9
+     },
+     "mouvements": {
+      "entrees": 60,
+      "sorties": 52
+     },
+     "absenteisme_jours": 5467
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 4342,
+      "cdd": 403,
+      "interim_etp": 344.9
+     },
+     "mouvements": {
+      "entrees": 54,
+      "sorties": 41
+     },
+     "absenteisme_jours": 5099
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 4325,
+      "cdd": 269,
+      "interim_etp": 279.8
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 48
+     },
+     "absenteisme_jours": 6853
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 4380,
+      "cdd": 371,
+      "interim_etp": 257.0
+     },
+     "mouvements": {
+      "entrees": 58,
+      "sorties": 53
+     },
+     "absenteisme_jours": 8949
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 4509,
+      "cdd": 399,
+      "interim_etp": 218.4
+     },
+     "mouvements": {
+      "entrees": 66,
+      "sorties": 36
+     },
+     "absenteisme_jours": 8655
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 4548,
+      "cdd": 405,
+      "interim_etp": 184.3
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 63
+     },
+     "absenteisme_jours": 6362
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 4453,
+      "cdd": 325,
+      "interim_etp": 174.3
+     },
+     "mouvements": {
+      "entrees": 49,
+      "sorties": 51
+     },
+     "absenteisme_jours": 7581
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 4388,
+      "cdd": 277,
+      "interim_etp": 227.6
+     },
+     "mouvements": {
+      "entrees": 50,
+      "sorties": 36
+     },
+     "absenteisme_jours": 6456
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 4341,
+      "cdd": 311,
+      "interim_etp": 285.8
+     },
+     "mouvements": {
+      "entrees": 58,
+      "sorties": 55
+     },
+     "absenteisme_jours": 7039
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 4494,
+      "cdd": 405,
+      "interim_etp": 220.2
+     },
+     "mouvements": {
+      "entrees": 54,
+      "sorties": 38
+     },
+     "absenteisme_jours": 6290
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 4535,
+      "cdd": 391,
+      "interim_etp": 249.5
+     },
+     "mouvements": {
+      "entrees": 69,
+      "sorties": 64
+     },
+     "absenteisme_jours": 5223
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 4554,
+      "cdd": 414,
+      "interim_etp": 226.5
+     },
+     "mouvements": {
+      "entrees": 74,
+      "sorties": 41
+     },
+     "absenteisme_jours": 6845
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 4431,
+      "cdd": 357,
+      "interim_etp": 297.3
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 48
+     },
+     "absenteisme_jours": 7245
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 4445,
+      "cdd": 271,
+      "interim_etp": 289.8
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 47
+     },
+     "absenteisme_jours": 6342
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 4629,
+      "cdd": 414,
+      "interim_etp": 250.9
+     },
+     "mouvements": {
+      "entrees": 54,
+      "sorties": 38
+     },
+     "absenteisme_jours": 6544
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 4585,
+      "cdd": 314,
+      "interim_etp": 235.6
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 52
+     },
+     "absenteisme_jours": 8074
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 4560,
+      "cdd": 368,
+      "interim_etp": 258.8
+     },
+     "mouvements": {
+      "entrees": 51,
+      "sorties": 41
+     },
+     "absenteisme_jours": 8647
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 4441,
+      "cdd": 358,
+      "interim_etp": 169.8
+     },
+     "mouvements": {
+      "entrees": 63,
+      "sorties": 57
+     },
+     "absenteisme_jours": 8339
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 4485,
+      "cdd": 367,
+      "interim_etp": 339.0
+     },
+     "mouvements": {
+      "entrees": 66,
+      "sorties": 33
+     },
+     "absenteisme_jours": 6716
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 4518,
+      "cdd": 415,
+      "interim_etp": 289.2
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 56
+     },
+     "absenteisme_jours": 6114
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 4481,
+      "cdd": 374,
+      "interim_etp": 181.3
+     },
+     "mouvements": {
+      "entrees": 77,
+      "sorties": 44
+     },
+     "absenteisme_jours": 6509
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 4577,
+      "cdd": 384,
+      "interim_etp": 376.1
+     },
+     "mouvements": {
+      "entrees": 43,
+      "sorties": 34
+     },
+     "absenteisme_jours": 4933
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 4589,
+      "cdd": 392,
+      "interim_etp": 347.8
+     },
+     "mouvements": {
+      "entrees": 75,
+      "sorties": 49
+     },
+     "absenteisme_jours": 6520
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 4674,
+      "cdd": 310,
+      "interim_etp": 193.2
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 53
+     },
+     "absenteisme_jours": 7739
+    }
+   ]
+  },
+  {
+   "code": "F10",
+   "nom": "Orvane Mobilité",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 3485,
+      "cdd": 284,
+      "interim_etp": 259.1
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 46
+     },
+     "absenteisme_jours": 6923
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 3449,
+      "cdd": 205,
+      "interim_etp": 207.3
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 39
+     },
+     "absenteisme_jours": 6172
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 3344,
+      "cdd": 202,
+      "interim_etp": 175.9
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 35
+     },
+     "absenteisme_jours": 5958
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 3425,
+      "cdd": 226,
+      "interim_etp": 237.7
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 48
+     },
+     "absenteisme_jours": 5235
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 3408,
+      "cdd": 221,
+      "interim_etp": 180.1
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 30
+     },
+     "absenteisme_jours": 4556
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 3487,
+      "cdd": 315,
+      "interim_etp": 128.7
+     },
+     "mouvements": {
+      "entrees": 56,
+      "sorties": 36
+     },
+     "absenteisme_jours": 4272
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 3402,
+      "cdd": 253,
+      "interim_etp": 155.2
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 50
+     },
+     "absenteisme_jours": 4634
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 3440,
+      "cdd": 305,
+      "interim_etp": 132.0
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 37
+     },
+     "absenteisme_jours": 4655
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 3417,
+      "cdd": 299,
+      "interim_etp": 217.2
+     },
+     "mouvements": {
+      "entrees": 54,
+      "sorties": 50
+     },
+     "absenteisme_jours": 3841
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 3416,
+      "cdd": 228,
+      "interim_etp": 132.1
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 25
+     },
+     "absenteisme_jours": 3823
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 3347,
+      "cdd": 295,
+      "interim_etp": 235.0
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 42
+     },
+     "absenteisme_jours": 4820
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 3313,
+      "cdd": 229,
+      "interim_etp": 178.3
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 45
+     },
+     "absenteisme_jours": 6590
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 3458,
+      "cdd": 303,
+      "interim_etp": 137.8
+     },
+     "mouvements": {
+      "entrees": 38,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4878
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 3353,
+      "cdd": 230,
+      "interim_etp": 246.4
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 33
+     },
+     "absenteisme_jours": 5971
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 3326,
+      "cdd": 314,
+      "interim_etp": 343.2
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4227
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 3450,
+      "cdd": 314,
+      "interim_etp": 121.5
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 24
+     },
+     "absenteisme_jours": 4043
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 3403,
+      "cdd": 276,
+      "interim_etp": 260.9
+     },
+     "mouvements": {
+      "entrees": 51,
+      "sorties": 31
+     },
+     "absenteisme_jours": 3865
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 3448,
+      "cdd": 230,
+      "interim_etp": 277.3
+     },
+     "mouvements": {
+      "entrees": 41,
+      "sorties": 39
+     },
+     "absenteisme_jours": 5739
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 3395,
+      "cdd": 199,
+      "interim_etp": 130.5
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 28
+     },
+     "absenteisme_jours": 4903
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 3344,
+      "cdd": 234,
+      "interim_etp": 251.5
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 49
+     },
+     "absenteisme_jours": 4267
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 3443,
+      "cdd": 274,
+      "interim_etp": 178.4
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 51
+     },
+     "absenteisme_jours": 3576
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 3403,
+      "cdd": 281,
+      "interim_etp": 268.3
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 25
+     },
+     "absenteisme_jours": 4428
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 3334,
+      "cdd": 232,
+      "interim_etp": 189.3
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 50
+     },
+     "absenteisme_jours": 4400
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 3448,
+      "cdd": 280,
+      "interim_etp": 286.8
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 34
+     },
+     "absenteisme_jours": 6620
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 3453,
+      "cdd": 207,
+      "interim_etp": 253.5
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 25
+     },
+     "absenteisme_jours": 7402
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 3359,
+      "cdd": 299,
+      "interim_etp": 149.1
+     },
+     "mouvements": {
+      "entrees": 42,
+      "sorties": 48
+     },
+     "absenteisme_jours": 5686
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 3318,
+      "cdd": 263,
+      "interim_etp": 254.6
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 25
+     },
+     "absenteisme_jours": 3752
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 3335,
+      "cdd": 222,
+      "interim_etp": 195.5
+     },
+     "mouvements": {
+      "entrees": 39,
+      "sorties": 33
+     },
+     "absenteisme_jours": 5175
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 3289,
+      "cdd": 236,
+      "interim_etp": 231.3
+     },
+     "mouvements": {
+      "entrees": 50,
+      "sorties": 40
+     },
+     "absenteisme_jours": 5590
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 3346,
+      "cdd": 229,
+      "interim_etp": 250.0
+     },
+     "mouvements": {
+      "entrees": 40,
+      "sorties": 35
+     },
+     "absenteisme_jours": 4016
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 3353,
+      "cdd": 289,
+      "interim_etp": 244.1
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 29
+     },
+     "absenteisme_jours": 4122
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 3394,
+      "cdd": 224,
+      "interim_etp": 178.4
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 30
+     },
+     "absenteisme_jours": 4333
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 3337,
+      "cdd": 269,
+      "interim_etp": 144.1
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 39
+     },
+     "absenteisme_jours": 4435
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 3367,
+      "cdd": 285,
+      "interim_etp": 222.3
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 26
+     },
+     "absenteisme_jours": 5478
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 3427,
+      "cdd": 271,
+      "interim_etp": 167.5
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 48
+     },
+     "absenteisme_jours": 3974
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 3369,
+      "cdd": 197,
+      "interim_etp": 153.9
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 42
+     },
+     "absenteisme_jours": 7277
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 3356,
+      "cdd": 238,
+      "interim_etp": 217.1
+     },
+     "mouvements": {
+      "entrees": 44,
+      "sorties": 33
+     },
+     "absenteisme_jours": 5713
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 3334,
+      "cdd": 303,
+      "interim_etp": 258.8
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 38
+     },
+     "absenteisme_jours": 4689
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 3399,
+      "cdd": 301,
+      "interim_etp": 202.5
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 30
+     },
+     "absenteisme_jours": 4146
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 3370,
+      "cdd": 230,
+      "interim_etp": 254.5
+     },
+     "mouvements": {
+      "entrees": 54,
+      "sorties": 36
+     },
+     "absenteisme_jours": 5053
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 3374,
+      "cdd": 214,
+      "interim_etp": 197.1
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 42
+     },
+     "absenteisme_jours": 3692
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 3296,
+      "cdd": 269,
+      "interim_etp": 159.3
+     },
+     "mouvements": {
+      "entrees": 51,
+      "sorties": 44
+     },
+     "absenteisme_jours": 5018
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 3332,
+      "cdd": 279,
+      "interim_etp": 202.4
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 41
+     },
+     "absenteisme_jours": 4010
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 3328,
+      "cdd": 251,
+      "interim_etp": 174.2
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 36
+     },
+     "absenteisme_jours": 5482
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 3425,
+      "cdd": 267,
+      "interim_etp": 159.2
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 29
+     },
+     "absenteisme_jours": 5235
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 3367,
+      "cdd": 249,
+      "interim_etp": 246.3
+     },
+     "mouvements": {
+      "entrees": 54,
+      "sorties": 41
+     },
+     "absenteisme_jours": 5542
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 3353,
+      "cdd": 206,
+      "interim_etp": 227.7
+     },
+     "mouvements": {
+      "entrees": 46,
+      "sorties": 43
+     },
+     "absenteisme_jours": 3867
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 3270,
+      "cdd": 200,
+      "interim_etp": 317.7
+     },
+     "mouvements": {
+      "entrees": 47,
+      "sorties": 40
+     },
+     "absenteisme_jours": 5848
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 3280,
+      "cdd": 203,
+      "interim_etp": 232.6
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 49
+     },
+     "absenteisme_jours": 5361
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 3313,
+      "cdd": 293,
+      "interim_etp": 209.3
+     },
+     "mouvements": {
+      "entrees": 45,
+      "sorties": 35
+     },
+     "absenteisme_jours": 6778
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 3286,
+      "cdd": 276,
+      "interim_etp": 191.9
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 33
+     },
+     "absenteisme_jours": 3703
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 3385,
+      "cdd": 281,
+      "interim_etp": 239.6
+     },
+     "mouvements": {
+      "entrees": 52,
+      "sorties": 23
+     },
+     "absenteisme_jours": 5737
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 3299,
+      "cdd": 278,
+      "interim_etp": 229.4
+     },
+     "mouvements": {
+      "entrees": 53,
+      "sorties": 33
+     },
+     "absenteisme_jours": 3643
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 3321,
+      "cdd": 265,
+      "interim_etp": 269.7
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 46
+     },
+     "absenteisme_jours": 5589
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 3293,
+      "cdd": 279,
+      "interim_etp": 224.3
+     },
+     "mouvements": {
+      "entrees": 55,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4247
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 3294,
+      "cdd": 262,
+      "interim_etp": 155.9
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 31
+     },
+     "absenteisme_jours": 3514
+    }
+   ]
+  },
+  {
+   "code": "F11",
+   "nom": "Orvane Services, Télécoms & Immobilier",
+   "historique": [
+    {
+     "mois": "2022-01",
+     "effectifs": {
+      "cdi": 1969,
+      "cdd": 158,
+      "interim_etp": 162.7
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 27
+     },
+     "absenteisme_jours": 2713
+    },
+    {
+     "mois": "2022-02",
+     "effectifs": {
+      "cdi": 2061,
+      "cdd": 131,
+      "interim_etp": 141.0
+     },
+     "mouvements": {
+      "entrees": 20,
+      "sorties": 22
+     },
+     "absenteisme_jours": 2738
+    },
+    {
+     "mois": "2022-03",
+     "effectifs": {
+      "cdi": 2029,
+      "cdd": 150,
+      "interim_etp": 154.9
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3022
+    },
+    {
+     "mois": "2022-04",
+     "effectifs": {
+      "cdi": 2037,
+      "cdd": 161,
+      "interim_etp": 155.6
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 21
+     },
+     "absenteisme_jours": 2947
+    },
+    {
+     "mois": "2022-05",
+     "effectifs": {
+      "cdi": 2028,
+      "cdd": 134,
+      "interim_etp": 127.4
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 15
+     },
+     "absenteisme_jours": 3294
+    },
+    {
+     "mois": "2022-06",
+     "effectifs": {
+      "cdi": 2024,
+      "cdd": 152,
+      "interim_etp": 86.7
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3110
+    },
+    {
+     "mois": "2022-07",
+     "effectifs": {
+      "cdi": 2015,
+      "cdd": 147,
+      "interim_etp": 98.8
+     },
+     "mouvements": {
+      "entrees": 21,
+      "sorties": 18
+     },
+     "absenteisme_jours": 3530
+    },
+    {
+     "mois": "2022-08",
+     "effectifs": {
+      "cdi": 2057,
+      "cdd": 149,
+      "interim_etp": 120.8
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3357
+    },
+    {
+     "mois": "2022-09",
+     "effectifs": {
+      "cdi": 2009,
+      "cdd": 176,
+      "interim_etp": 120.0
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 18
+     },
+     "absenteisme_jours": 3235
+    },
+    {
+     "mois": "2022-10",
+     "effectifs": {
+      "cdi": 2070,
+      "cdd": 143,
+      "interim_etp": 73.3
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 23
+     },
+     "absenteisme_jours": 2379
+    },
+    {
+     "mois": "2022-11",
+     "effectifs": {
+      "cdi": 2035,
+      "cdd": 161,
+      "interim_etp": 97.0
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3063
+    },
+    {
+     "mois": "2022-12",
+     "effectifs": {
+      "cdi": 2051,
+      "cdd": 180,
+      "interim_etp": 113.6
+     },
+     "mouvements": {
+      "entrees": 24,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3484
+    },
+    {
+     "mois": "2023-01",
+     "effectifs": {
+      "cdi": 2086,
+      "cdd": 182,
+      "interim_etp": 136.4
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 15
+     },
+     "absenteisme_jours": 3988
+    },
+    {
+     "mois": "2023-02",
+     "effectifs": {
+      "cdi": 2027,
+      "cdd": 123,
+      "interim_etp": 79.2
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 15
+     },
+     "absenteisme_jours": 3546
+    },
+    {
+     "mois": "2023-03",
+     "effectifs": {
+      "cdi": 2063,
+      "cdd": 150,
+      "interim_etp": 165.5
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 26
+     },
+     "absenteisme_jours": 2519
+    },
+    {
+     "mois": "2023-04",
+     "effectifs": {
+      "cdi": 2071,
+      "cdd": 149,
+      "interim_etp": 158.5
+     },
+     "mouvements": {
+      "entrees": 22,
+      "sorties": 14
+     },
+     "absenteisme_jours": 2709
+    },
+    {
+     "mois": "2023-05",
+     "effectifs": {
+      "cdi": 2036,
+      "cdd": 151,
+      "interim_etp": 80.9
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 20
+     },
+     "absenteisme_jours": 2561
+    },
+    {
+     "mois": "2023-06",
+     "effectifs": {
+      "cdi": 2119,
+      "cdd": 131,
+      "interim_etp": 160.9
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 14
+     },
+     "absenteisme_jours": 2483
+    },
+    {
+     "mois": "2023-07",
+     "effectifs": {
+      "cdi": 2084,
+      "cdd": 143,
+      "interim_etp": 164.0
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 23
+     },
+     "absenteisme_jours": 2951
+    },
+    {
+     "mois": "2023-08",
+     "effectifs": {
+      "cdi": 2062,
+      "cdd": 159,
+      "interim_etp": 130.0
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 15
+     },
+     "absenteisme_jours": 2949
+    },
+    {
+     "mois": "2023-09",
+     "effectifs": {
+      "cdi": 2052,
+      "cdd": 123,
+      "interim_etp": 138.0
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 23
+     },
+     "absenteisme_jours": 2457
+    },
+    {
+     "mois": "2023-10",
+     "effectifs": {
+      "cdi": 2128,
+      "cdd": 179,
+      "interim_etp": 104.3
+     },
+     "mouvements": {
+      "entrees": 30,
+      "sorties": 31
+     },
+     "absenteisme_jours": 2354
+    },
+    {
+     "mois": "2023-11",
+     "effectifs": {
+      "cdi": 2097,
+      "cdd": 132,
+      "interim_etp": 166.3
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 29
+     },
+     "absenteisme_jours": 2239
+    },
+    {
+     "mois": "2023-12",
+     "effectifs": {
+      "cdi": 2077,
+      "cdd": 181,
+      "interim_etp": 121.7
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 22
+     },
+     "absenteisme_jours": 3699
+    },
+    {
+     "mois": "2024-01",
+     "effectifs": {
+      "cdi": 2100,
+      "cdd": 152,
+      "interim_etp": 89.3
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 20
+     },
+     "absenteisme_jours": 4310
+    },
+    {
+     "mois": "2024-02",
+     "effectifs": {
+      "cdi": 2108,
+      "cdd": 166,
+      "interim_etp": 98.3
+     },
+     "mouvements": {
+      "entrees": 22,
+      "sorties": 17
+     },
+     "absenteisme_jours": 3260
+    },
+    {
+     "mois": "2024-03",
+     "effectifs": {
+      "cdi": 2073,
+      "cdd": 193,
+      "interim_etp": 81.1
+     },
+     "mouvements": {
+      "entrees": 21,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3510
+    },
+    {
+     "mois": "2024-04",
+     "effectifs": {
+      "cdi": 2116,
+      "cdd": 133,
+      "interim_etp": 170.4
+     },
+     "mouvements": {
+      "entrees": 19,
+      "sorties": 14
+     },
+     "absenteisme_jours": 2640
+    },
+    {
+     "mois": "2024-05",
+     "effectifs": {
+      "cdi": 2099,
+      "cdd": 142,
+      "interim_etp": 89.4
+     },
+     "mouvements": {
+      "entrees": 22,
+      "sorties": 29
+     },
+     "absenteisme_jours": 2572
+    },
+    {
+     "mois": "2024-06",
+     "effectifs": {
+      "cdi": 2140,
+      "cdd": 170,
+      "interim_etp": 118.9
+     },
+     "mouvements": {
+      "entrees": 33,
+      "sorties": 18
+     },
+     "absenteisme_jours": 2422
+    },
+    {
+     "mois": "2024-07",
+     "effectifs": {
+      "cdi": 2127,
+      "cdd": 179,
+      "interim_etp": 110.4
+     },
+     "mouvements": {
+      "entrees": 26,
+      "sorties": 21
+     },
+     "absenteisme_jours": 2959
+    },
+    {
+     "mois": "2024-08",
+     "effectifs": {
+      "cdi": 2077,
+      "cdd": 171,
+      "interim_etp": 170.4
+     },
+     "mouvements": {
+      "entrees": 20,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3416
+    },
+    {
+     "mois": "2024-09",
+     "effectifs": {
+      "cdi": 2126,
+      "cdd": 163,
+      "interim_etp": 150.8
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 31
+     },
+     "absenteisme_jours": 2803
+    },
+    {
+     "mois": "2024-10",
+     "effectifs": {
+      "cdi": 2077,
+      "cdd": 181,
+      "interim_etp": 122.2
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 19
+     },
+     "absenteisme_jours": 2724
+    },
+    {
+     "mois": "2024-11",
+     "effectifs": {
+      "cdi": 2189,
+      "cdd": 146,
+      "interim_etp": 104.5
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 21
+     },
+     "absenteisme_jours": 3603
+    },
+    {
+     "mois": "2024-12",
+     "effectifs": {
+      "cdi": 2113,
+      "cdd": 180,
+      "interim_etp": 76.9
+     },
+     "mouvements": {
+      "entrees": 20,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3565
+    },
+    {
+     "mois": "2025-01",
+     "effectifs": {
+      "cdi": 2163,
+      "cdd": 136,
+      "interim_etp": 76.0
+     },
+     "mouvements": {
+      "entrees": 29,
+      "sorties": 17
+     },
+     "absenteisme_jours": 4522
+    },
+    {
+     "mois": "2025-02",
+     "effectifs": {
+      "cdi": 2158,
+      "cdd": 149,
+      "interim_etp": 146.2
+     },
+     "mouvements": {
+      "entrees": 25,
+      "sorties": 27
+     },
+     "absenteisme_jours": 3195
+    },
+    {
+     "mois": "2025-03",
+     "effectifs": {
+      "cdi": 2143,
+      "cdd": 127,
+      "interim_etp": 95.4
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 26
+     },
+     "absenteisme_jours": 3313
+    },
+    {
+     "mois": "2025-04",
+     "effectifs": {
+      "cdi": 2184,
+      "cdd": 188,
+      "interim_etp": 100.1
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 23
+     },
+     "absenteisme_jours": 3614
+    },
+    {
+     "mois": "2025-05",
+     "effectifs": {
+      "cdi": 2144,
+      "cdd": 160,
+      "interim_etp": 88.1
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 28
+     },
+     "absenteisme_jours": 2383
+    },
+    {
+     "mois": "2025-06",
+     "effectifs": {
+      "cdi": 2172,
+      "cdd": 197,
+      "interim_etp": 151.3
+     },
+     "mouvements": {
+      "entrees": 34,
+      "sorties": 18
+     },
+     "absenteisme_jours": 2861
+    },
+    {
+     "mois": "2025-07",
+     "effectifs": {
+      "cdi": 2184,
+      "cdd": 164,
+      "interim_etp": 79.6
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 24
+     },
+     "absenteisme_jours": 3149
+    },
+    {
+     "mois": "2025-08",
+     "effectifs": {
+      "cdi": 2180,
+      "cdd": 153,
+      "interim_etp": 126.0
+     },
+     "mouvements": {
+      "entrees": 21,
+      "sorties": 32
+     },
+     "absenteisme_jours": 2410
+    },
+    {
+     "mois": "2025-09",
+     "effectifs": {
+      "cdi": 2166,
+      "cdd": 142,
+      "interim_etp": 95.8
+     },
+     "mouvements": {
+      "entrees": 31,
+      "sorties": 21
+     },
+     "absenteisme_jours": 3049
+    },
+    {
+     "mois": "2025-10",
+     "effectifs": {
+      "cdi": 2139,
+      "cdd": 181,
+      "interim_etp": 173.8
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 17
+     },
+     "absenteisme_jours": 2412
+    },
+    {
+     "mois": "2025-11",
+     "effectifs": {
+      "cdi": 2158,
+      "cdd": 144,
+      "interim_etp": 164.9
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 23
+     },
+     "absenteisme_jours": 2966
+    },
+    {
+     "mois": "2025-12",
+     "effectifs": {
+      "cdi": 2205,
+      "cdd": 133,
+      "interim_etp": 135.6
+     },
+     "mouvements": {
+      "entrees": 37,
+      "sorties": 25
+     },
+     "absenteisme_jours": 2871
+    },
+    {
+     "mois": "2026-01",
+     "effectifs": {
+      "cdi": 2153,
+      "cdd": 164,
+      "interim_etp": 136.2
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 32
+     },
+     "absenteisme_jours": 4014
+    },
+    {
+     "mois": "2026-02",
+     "effectifs": {
+      "cdi": 2151,
+      "cdd": 174,
+      "interim_etp": 173.3
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 20
+     },
+     "absenteisme_jours": 4437
+    },
+    {
+     "mois": "2026-03",
+     "effectifs": {
+      "cdi": 2144,
+      "cdd": 162,
+      "interim_etp": 168.5
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 21
+     },
+     "absenteisme_jours": 3262
+    },
+    {
+     "mois": "2026-04",
+     "effectifs": {
+      "cdi": 2230,
+      "cdd": 184,
+      "interim_etp": 98.9
+     },
+     "mouvements": {
+      "entrees": 36,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3157
+    },
+    {
+     "mois": "2026-05",
+     "effectifs": {
+      "cdi": 2166,
+      "cdd": 156,
+      "interim_etp": 85.8
+     },
+     "mouvements": {
+      "entrees": 28,
+      "sorties": 20
+     },
+     "absenteisme_jours": 3666
+    },
+    {
+     "mois": "2026-06",
+     "effectifs": {
+      "cdi": 2208,
+      "cdd": 202,
+      "interim_etp": 85.4
+     },
+     "mouvements": {
+      "entrees": 23,
+      "sorties": 19
+     },
+     "absenteisme_jours": 3637
+    },
+    {
+     "mois": "2026-07",
+     "effectifs": {
+      "cdi": 2160,
+      "cdd": 154,
+      "interim_etp": 114.3
+     },
+     "mouvements": {
+      "entrees": 32,
+      "sorties": 32
+     },
+     "absenteisme_jours": 3586
+    },
+    {
+     "mois": "2026-08",
+     "effectifs": {
+      "cdi": 2175,
+      "cdd": 163,
+      "interim_etp": 82.4
+     },
+     "mouvements": {
+      "entrees": 35,
+      "sorties": 28
+     },
+     "absenteisme_jours": 3675
+    }
+   ]
+  }
+ ]
+}

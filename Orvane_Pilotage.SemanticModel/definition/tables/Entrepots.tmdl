@@ -1,0 +1,32 @@
+table Entrepots
+
+	column CodeEntrepot
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CodeEntrepot
+
+	column NomEntrepot
+		dataType: string
+		summarizeBy: none
+		sourceColumn: NomEntrepot
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	partition Entrepots = m
+		mode: import
+		source =
+				let
+				    Classeur = Excel.Workbook(File.Contents(pRacine & "\01_Referentiel\Referentiel_Groupe.xlsx"), null, true),
+				    Feuille = Classeur{[Item = "Entrepots", Kind = "Sheet"]}[Data],
+				    Entetes = Table.PromoteHeaders(Feuille, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"CodeEntrepot", type text}, {"NomEntrepot", type text}, {"CodeFiliale", type text}}),
+				    Final = Table.SelectColumns(Types, {"CodeEntrepot", "NomEntrepot", "CodeFiliale"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

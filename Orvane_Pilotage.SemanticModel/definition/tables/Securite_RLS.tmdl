@@ -1,0 +1,36 @@
+/// Table de sécurité de la RLS dynamique : remplacer VOTRE-TENANT par vos comptes de test.
+table Securite_RLS
+	isHidden
+
+	column EmailUtilisateur
+		dataType: string
+		summarizeBy: none
+		sourceColumn: EmailUtilisateur
+
+	column NomAffiche
+		dataType: string
+		summarizeBy: none
+		sourceColumn: NomAffiche
+
+	column Role
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Role
+
+	column CodeFiliale
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	partition Securite_RLS = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pRacine & "\09_Securite\Securite_RLS.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Final = Table.TransformColumnTypes(Entetes, {{"EmailUtilisateur", type text}, {"NomAffiche", type text}, {"Role", type text}, {"CodeFiliale", type text}})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

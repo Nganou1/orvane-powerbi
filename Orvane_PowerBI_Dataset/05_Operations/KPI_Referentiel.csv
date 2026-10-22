@@ -1,0 +1,34 @@
+﻿CodeKPI,CodeFiliale,LibelleKPI,Unite,Agregation,SensFavorable
+K01A,F01,Carnet de commandes,M€,Dernière valeur,Hausse
+K01B,F01,Livraisons d'aérostructures,unités,Somme,Hausse
+K01C,F01,Taux de rebut production,%,Moyenne,Baisse
+K02A,F02,Part des ventes en boutiques propres,%,Moyenne,Hausse
+K02B,F02,Panier moyen boutique,€,Moyenne,Hausse
+K02C,F02,Nombre de boutiques,boutiques,Dernière valeur,Hausse
+K03A,F03,Ratio combiné IARD,%,Moyenne,Baisse
+K03B,F03,Encours gérés,Md€,Dernière valeur,Hausse
+K03C,F03,Nouveaux contrats,contrats,Somme,Hausse
+K04A,F04,Tests de diagnostic réalisés,milliers,Somme,Hausse
+K04B,F04,Molécules en pipeline R&D,molécules,Dernière valeur,Hausse
+K04C,F04,Taux de conformité qualité,%,Moyenne,Hausse
+K05A,F05,Production électrique,GWh,Somme,Hausse
+K05B,F05,Part renouvelable de la production,%,Moyenne,Hausse
+K05C,F05,Clients raccordés,milliers,Dernière valeur,Hausse
+K06A,F06,Volumes produits,kt,Somme,Hausse
+K06B,F06,Taux d'utilisation des capacités,%,Moyenne,Hausse
+K06C,F06,Émissions de CO2 scope 1,kt,Somme,Baisse
+K07A,F07,Croissance à surface comparable,%,Moyenne,Hausse
+K07B,F07,Nombre de magasins,magasins,Dernière valeur,Hausse
+K07C,F07,Taux de démarque,%,Moyenne,Baisse
+K08A,F08,TJM moyen consultants,€,Moyenne,Hausse
+K08B,F08,Taux d'utilisation consultants,%,Moyenne,Hausse
+K08C,F08,Revenu récurrent annuel SaaS (ARR),M€,Dernière valeur,Hausse
+K09A,F09,Carnet de commandes,M€,Dernière valeur,Hausse
+K09B,F09,Trafic autoroutier,M km,Somme,Hausse
+K09C,F09,Taux de fréquence des accidents du travail,TF,Moyenne,Baisse
+K10A,F10,Véhicules livrés,milliers,Somme,Hausse
+K10B,F10,Part des véhicules électriques,%,Moyenne,Hausse
+K10C,F10,Coût de garantie,M€,Somme,Baisse
+K11A,F11,Abonnés mobiles et fixe,milliers,Dernière valeur,Hausse
+K11B,F11,Churn mensuel,%,Moyenne,Baisse
+K11C,F11,Taux d'occupation des actifs immobiliers,%,Moyenne,Hausse

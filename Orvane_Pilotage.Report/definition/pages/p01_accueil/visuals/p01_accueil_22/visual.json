@@ -1,0 +1,188 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p01_accueil_22",
+  "position": {
+    "x": 424,
+    "y": 470,
+    "z": 22000,
+    "height": 242,
+    "width": 840,
+    "tabOrder": 22000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Filiales"
+                    }
+                  },
+                  "Property": "NomCourt"
+                }
+              },
+              "queryRef": "Filiales.NomCourt",
+              "nativeQueryRef": "NomCourt",
+              "displayName": "Filiale",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "CA YTD (M€)"
+                }
+              },
+              "queryRef": "_Mesures.CA YTD (M€)",
+              "nativeQueryRef": "CA YTD (M€)",
+              "displayName": "CA YTD"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Variation CA YTD %"
+                }
+              },
+              "queryRef": "_Mesures.Variation CA YTD %",
+              "nativeQueryRef": "Variation CA YTD %",
+              "displayName": "vs N-1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Écart CA YTD vs budget %"
+                }
+              },
+              "queryRef": "_Mesures.Écart CA YTD vs budget %",
+              "nativeQueryRef": "Écart CA YTD vs budget %",
+              "displayName": "vs budget"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Marge EBITDA YTD"
+                }
+              },
+              "queryRef": "_Mesures.Marge EBITDA YTD",
+              "nativeQueryRef": "Marge EBITDA YTD",
+              "displayName": "Marge EBITDA"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Objectif marge"
+                }
+              },
+              "queryRef": "_Mesures.Objectif marge",
+              "nativeQueryRef": "Objectif marge",
+              "displayName": "Objectif"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Statut marge"
+                }
+              },
+              "queryRef": "_Mesures.Statut marge",
+              "nativeQueryRef": "Statut marge",
+              "displayName": "Statut"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Effectif fin de période"
+                }
+              },
+              "queryRef": "_Mesures.Effectif fin de période",
+              "nativeQueryRef": "Effectif fin de période",
+              "displayName": "Effectif"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Mesures"
+                  }
+                },
+                "Property": "CA YTD (M€)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tableau de bord des filiales'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

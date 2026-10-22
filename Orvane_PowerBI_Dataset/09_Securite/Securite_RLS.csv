@@ -1,0 +1,17 @@
+﻿EmailUtilisateur,NomAffiche,Role,CodeFiliale
+dg.groupe@VOTRE-TENANT.onmicrosoft.com,DG Groupe,Direction Groupe,*
+dir.f01@VOTRE-TENANT.onmicrosoft.com,Claire Marchetti,Directeur Filiale,F01
+dir.f02@VOTRE-TENANT.onmicrosoft.com,Olivier Brunel,Directeur Filiale,F02
+dir.f03@VOTRE-TENANT.onmicrosoft.com,Sophie Lemaire,Directeur Filiale,F03
+dir.f04@VOTRE-TENANT.onmicrosoft.com,Karim Benali,Directeur Filiale,F04
+dir.f05@VOTRE-TENANT.onmicrosoft.com,Anne-Laure Perrin,Directeur Filiale,F05
+dir.f06@VOTRE-TENANT.onmicrosoft.com,Thomas Giraud,Directeur Filiale,F06
+dir.f07@VOTRE-TENANT.onmicrosoft.com,Nadia Ouedraogo,Directeur Filiale,F07
+dir.f08@VOTRE-TENANT.onmicrosoft.com,Julien Faure,Directeur Filiale,F08
+dir.f09@VOTRE-TENANT.onmicrosoft.com,Isabelle Roux,Directeur Filiale,F09
+dir.f10@VOTRE-TENANT.onmicrosoft.com,Marc Delaunay,Directeur Filiale,F10
+dir.f11@VOTRE-TENANT.onmicrosoft.com,Élodie Vasseur,Directeur Filiale,F11
+dsi@VOTRE-TENANT.onmicrosoft.com,Direction DSI,DSI,G00
+cdg.industrie@VOTRE-TENANT.onmicrosoft.com,Contrôle de gestion pôle industriel,Contrôleur de gestion,F01
+cdg.industrie@VOTRE-TENANT.onmicrosoft.com,Contrôle de gestion pôle industriel,Contrôleur de gestion,F06
+cdg.industrie@VOTRE-TENANT.onmicrosoft.com,Contrôle de gestion pôle industriel,Contrôleur de gestion,F10

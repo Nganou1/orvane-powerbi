@@ -1,0 +1,28 @@
+table Competences_DSI
+
+	column Matricule
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Matricule
+
+	column Competence
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Competence
+
+	partition Competences_DSI = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pRacine & "\04_RH\DSI_Collaborateurs.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Liste = Table.AddColumn(Entetes, "Competence", each try Json.Document([Competences]) otherwise {}),
+				    // Développer la liste en lignes : une ligne par couple collaborateur x compétence (table de pont)
+				    EnLignes = Table.ExpandListColumn(Liste, "Competence"),
+				    Final = Table.TransformColumnTypes(Table.SelectColumns(EnLignes, {"Matricule", "Competence"}), {{"Matricule", type text}, {"Competence", type text}})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,191 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p05_dsi_18",
+  "position": {
+    "x": 16,
+    "y": 470,
+    "z": 18000,
+    "height": 242,
+    "width": 620,
+    "tabOrder": 18000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "Code"
+                }
+              },
+              "queryRef": "Projets_DSI.Code",
+              "nativeQueryRef": "Code",
+              "displayName": "Code",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "Projet"
+                }
+              },
+              "queryRef": "Projets_DSI.Projet",
+              "nativeQueryRef": "Projet",
+              "displayName": "Projet",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "PoleDSI"
+                }
+              },
+              "queryRef": "Projets_DSI.PoleDSI",
+              "nativeQueryRef": "PoleDSI",
+              "displayName": "Pôle",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "Budget_kEUR"
+                }
+              },
+              "queryRef": "Projets_DSI.Budget_kEUR",
+              "nativeQueryRef": "Budget_kEUR",
+              "displayName": "Budget k€",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "Consomme_kEUR"
+                }
+              },
+              "queryRef": "Projets_DSI.Consomme_kEUR",
+              "nativeQueryRef": "Consomme_kEUR",
+              "displayName": "Consommé k€",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "Avancement"
+                }
+              },
+              "queryRef": "Projets_DSI.Avancement",
+              "nativeQueryRef": "Avancement",
+              "displayName": "Avanc.",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "Derive"
+                }
+              },
+              "queryRef": "Projets_DSI.Derive",
+              "nativeQueryRef": "Derive",
+              "displayName": "Dérive",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Projets_DSI"
+                    }
+                  },
+                  "Property": "Meteo"
+                }
+              },
+              "queryRef": "Projets_DSI.Meteo",
+              "nativeQueryRef": "Meteo",
+              "displayName": "Météo",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Projets_DSI"
+                  }
+                },
+                "Property": "Derive"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Portefeuille projets (source : PDF du comité de pilotage)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

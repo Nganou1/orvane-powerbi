@@ -1,0 +1,14 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p01_accueil",
+    "p02_finance",
+    "p03_filiale",
+    "p04_rh",
+    "p05_dsi",
+    "p06_ecommerce",
+    "p07_controles",
+    "p08_infobulle"
+  ],
+  "activePageName": "p01_accueil"
+}

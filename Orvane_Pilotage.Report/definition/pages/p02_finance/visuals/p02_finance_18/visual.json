@@ -1,0 +1,175 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p02_finance_18",
+  "position": {
+    "x": 16,
+    "y": 470,
+    "z": 18000,
+    "height": 242,
+    "width": 620,
+    "tabOrder": 18000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Filiales"
+                    }
+                  },
+                  "Property": "NomCourt"
+                }
+              },
+              "queryRef": "Filiales.NomCourt",
+              "nativeQueryRef": "NomCourt",
+              "displayName": "Filiale",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "CA YTD (M€)"
+                }
+              },
+              "queryRef": "_Mesures.CA YTD (M€)",
+              "nativeQueryRef": "CA YTD (M€)",
+              "displayName": "CA"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "EBITDA YTD (M€)"
+                }
+              },
+              "queryRef": "_Mesures.EBITDA YTD (M€)",
+              "nativeQueryRef": "EBITDA YTD (M€)",
+              "displayName": "EBITDA"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Marge EBITDA YTD"
+                }
+              },
+              "queryRef": "_Mesures.Marge EBITDA YTD",
+              "nativeQueryRef": "Marge EBITDA YTD",
+              "displayName": "Marge"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Écart marge vs objectif (pb)"
+                }
+              },
+              "queryRef": "_Mesures.Écart marge vs objectif (pb)",
+              "nativeQueryRef": "Écart marge vs objectif (pb)",
+              "displayName": "vs objectif"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Résultat net YTD (M€)"
+                }
+              },
+              "queryRef": "_Mesures.Résultat net YTD (M€)",
+              "nativeQueryRef": "Résultat net YTD (M€)",
+              "displayName": "Résultat net"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "_Mesures"
+                        }
+                      },
+                      "Property": "Couleur objectif marge"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "_Mesures.Écart marge vs objectif (pb)"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Compte de résultat YTD par filiale'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

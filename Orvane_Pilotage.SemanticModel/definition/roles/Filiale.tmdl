@@ -1,0 +1,6 @@
+/// RLS dynamique : chaque utilisateur ne voit que la ou les filiales qui lui sont attribuées dans Securite_RLS.
+role Filiale
+	modelPermission: read
+
+	tablePermission Securite_RLS = 'Securite_RLS'[EmailUtilisateur] = USERPRINCIPALNAME ()
+

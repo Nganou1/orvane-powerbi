@@ -1,0 +1,75 @@
+/// Compte de résultat mensuel réel (2022 → août 2026) et budget (2025-2026) par filiale, en k€. Produits positifs, charges négatives.
+table Finance
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column Poste
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Poste
+		sortByColumn: OrdrePoste
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Scenario
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Scenario
+
+	column Montant_kEUR
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: Montant_kEUR
+
+	column OrdrePoste
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: OrdrePoste
+
+	partition Finance = m
+		mode: import
+		source =
+				let
+				    Classeur = Excel.Workbook(File.Contents(pRacine & "\03_Finance\Finance_Filiales.xlsx"), null, true),
+				    Feuilles = Table.SelectRows(Classeur, each [Kind] = "Sheet" and (Text.StartsWith([Name], "Reel_") or Text.StartsWith([Name], "Budget_"))),
+				    Mois = {"Janv", "Févr", "Mars", "Avr", "Mai", "Juin", "Juil", "Août", "Sept", "Oct", "Nov", "Déc"},
+				    Postes = {"Chiffre d'affaires", "Achats consommés", "Charges de personnel", "Autres charges externes",
+				        "Dotations aux amortissements", "Résultat financier", "Impôt sur les sociétés"},
+				    // Fonction personnalisée : une feuille au format large -> table longue
+				    ChargerFeuille = (donnees as table, nomFeuille as text) as table =>
+				        let
+				            SansTitre = Table.Skip(donnees, 3),
+				            Entetes = Table.PromoteHeaders(SansTitre, [PromoteAllScalars = true]),
+				            // La colonne Total doit disparaître AVANT le dépivotage (sinon CA x2)
+				            SansTotal = Table.RemoveColumns(Entetes, {"Total"}, MissingField.Ignore),
+				            Lignes = Table.SelectRows(SansTotal, each [CodeFiliale] <> null and [CodeFiliale] <> ""),
+				            Depivot = Table.UnpivotOtherColumns(Lignes, {"CodeFiliale", "Filiale", "Poste"}, "Mois", "Montant_kEUR"),
+				            Annee = Number.From(Text.AfterDelimiter(nomFeuille, "_")),
+				            Scenario = if Text.StartsWith(nomFeuille, "Reel") then "Réel" else "Budget",
+				            AvecDate = Table.AddColumn(Depivot, "Date", each #date(Annee, List.PositionOf(Mois, [Mois]) + 1, 1), type date),
+				            AvecScenario = Table.AddColumn(AvecDate, "Scenario", each Scenario, type text)
+				        in
+				            Table.SelectColumns(AvecScenario, {"CodeFiliale", "Poste", "Date", "Scenario", "Montant_kEUR"}),
+				    AvecTables = Table.AddColumn(Feuilles, "T", each ChargerFeuille([Data], [Name])),
+				    Combine = Table.Combine(AvecTables[T]),
+				    // Les mois non clôturés (sept. à déc. 2026) sont vides : on les écarte
+				    SansVides = Table.SelectRows(Combine, each [Montant_kEUR] <> null and [Montant_kEUR] <> ""),
+				    Types = Table.TransformColumnTypes(SansVides, {{"CodeFiliale", type text}, {"Poste", type text}, {"Montant_kEUR", type number}}, "en-US"),
+				    Ordre = Table.AddColumn(Types, "OrdrePoste", each List.PositionOf(Postes, [Poste]) + 1, Int64.Type)
+				in
+				    Ordre
+
+	annotation PBI_ResultType = Table
+

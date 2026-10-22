@@ -1,0 +1,41 @@
+table KPI_Metiers
+
+	column DateMois
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: DateMois
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column CodeKPI
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeKPI
+
+	column Valeur
+		dataType: double
+		isHidden
+		formatString: #,0.####
+		summarizeBy: none
+		sourceColumn: Valeur
+
+	partition KPI_Metiers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pRacine & "\05_Operations\KPI_Metiers.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // Format long conservé ; les 25 mois manquants restent absents (jamais remplacés par 0)
+				    Final = Table.TransformColumnTypes(Entetes, {{"DateMois", type date}, {"CodeFiliale", type text}, {"CodeKPI", type text}, {"Valeur", type number}}, "en-US")
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

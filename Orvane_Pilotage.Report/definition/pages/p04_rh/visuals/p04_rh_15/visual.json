@@ -1,0 +1,203 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p04_rh_15",
+  "position": {
+    "x": 16,
+    "y": 470,
+    "z": 15000,
+    "height": 242,
+    "width": 1248,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Filiales"
+                    }
+                  },
+                  "Property": "NomCourt"
+                }
+              },
+              "queryRef": "Filiales.NomCourt",
+              "nativeQueryRef": "NomCourt",
+              "displayName": "Filiale",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Effectif fin de période"
+                }
+              },
+              "queryRef": "_Mesures.Effectif fin de période",
+              "nativeQueryRef": "Effectif fin de période",
+              "displayName": "Effectif"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Variation effectif %"
+                }
+              },
+              "queryRef": "_Mesures.Variation effectif %",
+              "nativeQueryRef": "Variation effectif %",
+              "displayName": "vs N-1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Part de CDI"
+                }
+              },
+              "queryRef": "_Mesures.Part de CDI",
+              "nativeQueryRef": "Part de CDI",
+              "displayName": "% CDI"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Intérim ETP fin de période"
+                }
+              },
+              "queryRef": "_Mesures.Intérim ETP fin de période",
+              "nativeQueryRef": "Intérim ETP fin de période",
+              "displayName": "Intérim ETP"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Entrées YTD"
+                }
+              },
+              "queryRef": "_Mesures.Entrées YTD",
+              "nativeQueryRef": "Entrées YTD",
+              "displayName": "Entrées YTD"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Sorties YTD"
+                }
+              },
+              "queryRef": "_Mesures.Sorties YTD",
+              "nativeQueryRef": "Sorties YTD",
+              "displayName": "Sorties YTD"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Turnover annualisé"
+                }
+              },
+              "queryRef": "_Mesures.Turnover annualisé",
+              "nativeQueryRef": "Turnover annualisé",
+              "displayName": "Turnover annualisé"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Absentéisme (j/salarié/an)"
+                }
+              },
+              "queryRef": "_Mesures.Absentéisme (j/salarié/an)",
+              "nativeQueryRef": "Absentéisme (j/salarié/an)",
+              "displayName": "Absentéisme j/sal."
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Mesures"
+                  }
+                },
+                "Property": "Effectif fin de période"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Tableau de bord RH par filiale'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

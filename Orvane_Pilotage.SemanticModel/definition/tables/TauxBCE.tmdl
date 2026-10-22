@@ -1,0 +1,48 @@
+/// Taux de change de référence BCE (moyenne mensuelle, 1 EUR = x devise), via l'API Frankfurter.
+table TauxBCE
+
+	column DateMois
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: DateMois
+
+	column Devise
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Devise
+
+	column Taux_BCE
+		dataType: double
+		formatString: 0.0000
+		summarizeBy: none
+		sourceColumn: Taux_BCE
+
+	partition TauxBCE = m
+		mode: import
+		source =
+				let
+				    Vide = #table(type table [DateMois = date, Devise = text, Taux_BCE = number], {}),
+				    Charger = () =>
+				        let
+				            // API REST publique (BCE via Frankfurter) : racine fixe + RelativePath/Query => actualisable dans le Service
+				            Reponse = Json.Document(Web.Contents("https://api.frankfurter.dev", [
+				                RelativePath = "v1/2022-01-01..2026-08-31",
+				                Query = [symbols = "USD,GBP,CHF,PLN,CAD,MXN,BRL,CNY,JPY,SGD,INR,AUD"]])),
+				            Taux = Reponse[rates],
+				            EnTable = Record.ToTable(Taux),
+				            Devises = Record.FieldNames(EnTable{0}[Value]),
+				            Developpe = Table.ExpandRecordColumn(EnTable, "Value", Devises),
+				            Depivot = Table.UnpivotOtherColumns(Developpe, {"Name"}, "Devise", "Taux"),
+				            Typage = Table.TransformColumnTypes(Depivot, {{"Name", type date}, {"Devise", type text}, {"Taux", type number}}, "en-US"),
+				            Mois = Table.AddColumn(Typage, "DateMois", each Date.StartOfMonth([Name]), type date),
+				            Moyenne = Table.Group(Mois, {"DateMois", "Devise"}, {{"Taux_BCE", each List.Average([Taux]), type number}})
+				        in
+				            Table.Buffer(Moyenne),
+				    Resultat = try Charger() otherwise Vide
+				in
+				    Resultat
+
+	annotation PBI_ResultType = Table
+

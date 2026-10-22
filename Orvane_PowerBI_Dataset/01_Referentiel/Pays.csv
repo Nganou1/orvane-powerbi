@@ -1,0 +1,19 @@
+﻿CodePays,Pays,Region,Continent,Devise,Latitude,Longitude,Capitale
+FR,France,Europe de l'Ouest,Europe,EUR,46.6,1.89,Paris
+DE,Allemagne,Europe de l'Ouest,Europe,EUR,51.17,10.45,Berlin
+IT,Italie,Europe du Sud,Europe,EUR,41.87,12.57,Rome
+ES,Espagne,Europe du Sud,Europe,EUR,40.46,-3.75,Madrid
+BE,Belgique,Europe de l'Ouest,Europe,EUR,50.5,4.47,Bruxelles
+NL,Pays-Bas,Europe de l'Ouest,Europe,EUR,52.13,5.29,Amsterdam
+GB,Royaume-Uni,Europe du Nord,Europe,GBP,55.38,-3.44,Londres
+CH,Suisse,Europe de l'Ouest,Europe,CHF,46.82,8.23,Berne
+PL,Pologne,Europe de l'Est,Europe,PLN,51.92,19.15,Varsovie
+US,États-Unis,Amérique du Nord,Amériques,USD,37.09,-95.71,Washington
+CA,Canada,Amérique du Nord,Amériques,CAD,56.13,-106.35,Ottawa
+MX,Mexique,Amérique latine,Amériques,MXN,23.63,-102.55,Mexico
+BR,Brésil,Amérique latine,Amériques,BRL,-14.24,-51.93,Brasilia
+CN,Chine,Asie de l'Est,Asie-Pacifique,CNY,35.86,104.2,Pékin
+JP,Japon,Asie de l'Est,Asie-Pacifique,JPY,36.2,138.25,Tokyo
+SG,Singapour,Asie du Sud-Est,Asie-Pacifique,SGD,1.35,103.82,Singapour
+IN,Inde,Asie du Sud,Asie-Pacifique,INR,20.59,78.96,New Delhi
+AU,Australie,Océanie,Asie-Pacifique,AUD,-25.27,133.78,Canberra

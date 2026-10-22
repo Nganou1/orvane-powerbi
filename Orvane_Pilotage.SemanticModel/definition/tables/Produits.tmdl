@@ -1,0 +1,74 @@
+table Produits
+
+	column CodeProduit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CodeProduit
+
+	column LibelleProduit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: LibelleProduit
+
+	column Categorie
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Categorie
+
+	column SousCategorie
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SousCategorie
+
+	column CycleVie
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CycleVie
+
+	column Tags
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Tags
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column PrixUnitaireEUR
+		dataType: double
+		formatString: #,0" €"
+		summarizeBy: none
+		sourceColumn: PrixUnitaireEUR
+
+	column TauxCoutStandard
+		dataType: double
+		formatString: 0.0 %;-0.0 %;0.0 %
+		summarizeBy: none
+		sourceColumn: TauxCoutStandard
+
+	partition Produits = m
+		mode: import
+		source =
+				let
+				    Classeur = Excel.Workbook(File.Contents(pRacine & "\01_Referentiel\Referentiel_Groupe.xlsx"), null, true),
+				    Feuille = Classeur{[Item = "Produits", Kind = "Sheet"]}[Data],
+				    Entetes = Table.PromoteHeaders(Feuille, [PromoteAllScalars = true]),
+				    // La colonne Attributs contient du JSON sous forme de texte
+				    Parse = Table.AddColumn(Entetes, "Attr", each Json.Document([Attributs])),
+				    Developpe = Table.ExpandRecordColumn(Parse, "Attr", {"categorie", "sous_categorie", "cycle_vie", "tags"},
+				        {"Categorie", "SousCategorie", "CycleVie", "Tags"}),
+				    TagsTexte = Table.TransformColumns(Developpe, {{"Tags", each Text.Combine(List.Transform(_, Text.From), ", "), type text}}),
+				    // Code filiale = tout ce qui précède le premier tiret (pas d'index de caractère en dur)
+				    CodeFil = Table.AddColumn(TagsTexte, "CodeFiliale", each Text.BeforeDelimiter([CodeProduit], "-"), type text),
+				    Types = Table.TransformColumnTypes(CodeFil, {{"CodeProduit", type text}, {"LibelleProduit", type text},
+				        {"Categorie", type text}, {"SousCategorie", type text}, {"CycleVie", type text},
+				        {"PrixUnitaireEUR", type number}, {"TauxCoutStandard", type number}}),
+				    Final = Table.SelectColumns(Types, {"CodeProduit", "LibelleProduit", "Categorie", "SousCategorie", "CycleVie", "Tags",
+				        "CodeFiliale", "PrixUnitaireEUR", "TauxCoutStandard"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

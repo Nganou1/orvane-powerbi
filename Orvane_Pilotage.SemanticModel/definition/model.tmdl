@@ -1,0 +1,43 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["pRacine", "Filiales", "Produits", "Entrepots", "Pays", "CAC40", "Taux_Budget", "Ventes", "Finance", "RH", "DSI_Collaborateurs", "Competences_DSI", "KPI_Referentiel", "KPI_Metiers", "Stocks", "Tickets", "Projets_DSI", "Budget_IT", "Transactions", "TauxBCE", "JoursFeries", "Securite_RLS", "Cours_CAC40_Python", "Composition_CAC40_Web", "Transactions_BigQuery"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBIDesktopVersion = 2.139.0.0
+
+ref table Filiales
+ref table Produits
+ref table Entrepots
+ref table Pays
+ref table CAC40
+ref table Taux_Budget
+ref table Ventes
+ref table Finance
+ref table RH
+ref table DSI_Collaborateurs
+ref table Competences_DSI
+ref table KPI_Referentiel
+ref table KPI_Metiers
+ref table Stocks
+ref table Tickets
+ref table Projets_DSI
+ref table Budget_IT
+ref table Transactions
+ref table TauxBCE
+ref table JoursFeries
+ref table Securite_RLS
+ref table Calendrier
+ref table _Mesures
+ref table 'Analyse temporelle'
+
+ref role Filiale
+ref role 'Direction Groupe'
+

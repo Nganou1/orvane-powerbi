@@ -1,0 +1,31 @@
+/// Dossier racine du jeu de données. À modifier si vous déplacez le dossier (Transformer les données > Modifier les paramètres).
+expression pRacine = "C:\Users\nankeng\Documents\Orvane_PowerBI\Orvane_PowerBI_Dataset" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+
+/// Optionnel (étape 1.11) : cours réels via Python/yfinance. Non chargé par défaut.
+expression Cours_CAC40_Python =
+		let
+		    // Nécessite Python + pandas + yfinance, et une passerelle personnelle pour l'actualisation dans le Service
+		    Script = Text.FromBinary(File.Contents(pRacine & "\07_API_Python\cours_cac40.py"), TextEncoding.Utf8),
+		    Source = Python.Execute(Script),
+		    Cours = Source{[Name = "cours"]}[Value]
+		in
+		    Cours
+
+/// Optionnel (étape 1.10) : contrôle de la composition du CAC 40 depuis Wikipédia. Non chargé.
+expression Composition_CAC40_Web =
+		let
+		    Source = Web.BrowserContents("https://fr.wikipedia.org/wiki/CAC_40"),
+		    Table0 = Html.Table(Source, {{"Societe", "table.wikitable tbody tr td:nth-child(1)"}}, [RowSelector = "table.wikitable tbody tr"])
+		in
+		    Table0
+
+/// Optionnel (étape 1.12) : remplacer VOTRE_PROJET puis passer en DirectQuery. Non chargé.
+expression Transactions_BigQuery =
+		let
+		    Source = GoogleBigQuery.Database([BillingProject = "VOTRE_PROJET"]),
+		    Projet = Source{[Name = "VOTRE_PROJET"]}[Data],
+		    Dataset = Projet{[Name = "orvane_ecommerce", Kind = "Schema"]}[Data],
+		    Transactions = Dataset{[Name = "transactions", Kind = "Table"]}[Data]
+		in
+		    Transactions
+

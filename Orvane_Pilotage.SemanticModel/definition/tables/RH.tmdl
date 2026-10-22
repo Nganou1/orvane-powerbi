@@ -1,0 +1,88 @@
+/// Effectifs de fin de mois par filiale (photos : mesure semi-additive), mouvements et absentéisme.
+table RH
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: Date
+
+	column CDI
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: CDI
+
+	column CDD
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: CDD
+
+	column Interim_ETP
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: Interim_ETP
+
+	column Entrees
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Entrees
+
+	column Sorties
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Sorties
+
+	column Absences_Jours
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Absences_Jours
+
+	column Effectif
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Effectif
+
+	partition RH = m
+		mode: import
+		source =
+				let
+				    Source = Json.Document(File.Contents(pRacine & "\04_RH\RH_Effectifs.json")),
+				    Filiales = Table.FromRecords(Source[filiales]),
+				    // Liste -> lignes ; enregistrement -> colonnes
+				    Historique = Table.ExpandListColumn(Filiales, "historique"),
+				    Dev1 = Table.ExpandRecordColumn(Historique, "historique", {"mois", "effectifs", "mouvements", "absenteisme_jours"}),
+				    Dev2 = Table.ExpandRecordColumn(Dev1, "effectifs", {"cdi", "cdd", "interim_etp"}),
+				    Dev3 = Table.ExpandRecordColumn(Dev2, "mouvements", {"entrees", "sorties"}),
+				    AvecDate = Table.AddColumn(Dev3, "Date", each Date.FromText([mois] & "-01", "en-US"), type date),
+				    Renomme = Table.RenameColumns(AvecDate, {{"code", "CodeFiliale"}, {"cdi", "CDI"}, {"cdd", "CDD"}, {"interim_etp", "Interim_ETP"},
+				        {"entrees", "Entrees"}, {"sorties", "Sorties"}, {"absenteisme_jours", "Absences_Jours"}}),
+				    Types = Table.TransformColumnTypes(Renomme, {{"CodeFiliale", type text}, {"CDI", Int64.Type}, {"CDD", Int64.Type},
+				        {"Interim_ETP", type number}, {"Entrees", Int64.Type}, {"Sorties", Int64.Type}, {"Absences_Jours", Int64.Type}}),
+				    Effectif = Table.AddColumn(Types, "Effectif", each [CDI] + [CDD], Int64.Type),
+				    Final = Table.SelectColumns(Effectif, {"CodeFiliale", "Date", "CDI", "CDD", "Interim_ETP", "Entrees", "Sorties", "Absences_Jours", "Effectif"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

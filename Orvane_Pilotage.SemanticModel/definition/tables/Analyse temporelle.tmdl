@@ -1,0 +1,34 @@
+/// Groupe de calcul : applique Période / N-1 / Écart / Cumul annuel à n'importe quelle mesure.
+table 'Analyse temporelle'
+
+	calculationGroup
+		precedence: 1
+
+		calculationItem Période = SELECTEDMEASURE ()
+
+		calculationItem N-1 = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Calendrier'[Date] ) )
+
+		calculationItem 'Écart N-1' =
+				VAR _n1 = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Calendrier'[Date] ) )
+				RETURN IF ( NOT ISBLANK ( _n1 ), SELECTEDMEASURE () - _n1 )
+
+		calculationItem 'Écart N-1 %' =
+				VAR _n1 = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Calendrier'[Date] ) )
+				RETURN DIVIDE ( SELECTEDMEASURE () - _n1, _n1 )
+
+			formatStringDefinition = "+0.0 %;-0.0 %;0.0 %"
+
+		calculationItem 'Cumul annuel' = TOTALYTD ( SELECTEDMEASURE (), 'Calendrier'[Date] )
+
+	column Calcul
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Name
+		sortByColumn: Ordre
+
+	column Ordre
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Ordinal
+

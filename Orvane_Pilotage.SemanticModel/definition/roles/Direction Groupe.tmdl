@@ -1,0 +1,4 @@
+/// Comité exécutif : aucun filtre, toutes les filiales.
+role 'Direction Groupe'
+	modelPermission: read
+

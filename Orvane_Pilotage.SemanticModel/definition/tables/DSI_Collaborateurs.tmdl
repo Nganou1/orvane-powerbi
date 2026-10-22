@@ -1,0 +1,127 @@
+/// Collaborateurs de la DSI (500 actifs + anciens). Hiérarchie via PATH().
+table DSI_Collaborateurs
+
+	column Matricule
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Matricule
+
+	column NomComplet
+		dataType: string
+		summarizeBy: none
+		sourceColumn: NomComplet
+
+	column Nom
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Nom
+
+	column Prenom
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Prenom
+
+	column Email
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Email
+
+	column Pole
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Pole
+
+	column Poste
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Poste
+
+	column Niveau
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Niveau
+
+	column Site
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Site
+
+	column MatriculeManager
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: MatriculeManager
+
+	column DateEntree
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: DateEntree
+
+	column DateSortie
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: DateSortie
+
+	column Contrat
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Contrat
+
+	column SalaireBrutAnnuel
+		dataType: int64
+		isHidden
+		formatString: #,0" €"
+		summarizeBy: none
+		sourceColumn: SalaireBrutAnnuel
+
+	column JoursTeletravail
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: JoursTeletravail
+
+	column Competences
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Competences
+
+	column EstActif
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: EstActif
+
+	column Chemin = PATH ( 'DSI_Collaborateurs'[Matricule], 'DSI_Collaborateurs'[MatriculeManager] )
+		isHidden
+		summarizeBy: none
+
+	column NiveauHierarchique = PATHLENGTH ( 'DSI_Collaborateurs'[Chemin] )
+		summarizeBy: none
+
+	column Manager = LOOKUPVALUE ( 'DSI_Collaborateurs'[NomComplet], 'DSI_Collaborateurs'[Matricule], 'DSI_Collaborateurs'[MatriculeManager] )
+		summarizeBy: none
+
+	partition DSI_Collaborateurs = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pRacine & "\04_RH\DSI_Collaborateurs.csv"), [Delimiter = ";", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // Champs vides -> null (indispensable pour PATH et pour les dates)
+				    Vides = Table.TransformColumns(Entetes, {{"MatriculeManager", each if _ = "" then null else _}, {"DateSortie", each if _ = "" then null else _}}),
+				    // NOM Prénom : on coupe au PREMIER espace (« DA SILVA Marc » reste correct)
+				    Nom = Table.AddColumn(Vides, "Nom", each Text.Proper(Text.BeforeDelimiter([NomComplet], " ", {0, RelativePosition.FromStart})), type text),
+				    Prenom = Table.AddColumn(Nom, "Prenom", each Text.AfterDelimiter([NomComplet], " ", {0, RelativePosition.FromStart}), type text),
+				    // Liste JSON -> texte lisible
+				    Comp = Table.TransformColumns(Prenom, {{"Competences", each try Text.Combine(Json.Document(_), ", ") otherwise _, type text}}),
+				    Types = Table.TransformColumnTypes(Comp, {{"DateEntree", type date}, {"DateSortie", type date},
+				        {"SalaireBrutAnnuel", Int64.Type}, {"JoursTeletravail", Int64.Type}}, "en-US"),
+				    Actif = Table.AddColumn(Types, "EstActif", each [DateSortie] = null, type logical),
+				    Final = Table.SelectColumns(Actif, {"Matricule", "NomComplet", "Nom", "Prenom", "Email", "Pole", "Poste", "Niveau", "Site",
+				        "MatriculeManager", "DateEntree", "DateSortie", "Contrat", "SalaireBrutAnnuel", "JoursTeletravail", "Competences", "EstActif"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

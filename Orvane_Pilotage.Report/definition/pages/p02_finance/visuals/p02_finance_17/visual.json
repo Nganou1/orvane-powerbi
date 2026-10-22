@@ -1,0 +1,134 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p02_finance_17",
+  "position": {
+    "x": 644,
+    "y": 220,
+    "z": 17000,
+    "height": 240,
+    "width": 620,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Filiales"
+                    }
+                  },
+                  "Property": "NomCourt"
+                }
+              },
+              "queryRef": "Filiales.NomCourt",
+              "nativeQueryRef": "NomCourt",
+              "displayName": "Filiale",
+              "active": true
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Variation CA YTD %"
+                }
+              },
+              "queryRef": "_Mesures.Variation CA YTD %",
+              "nativeQueryRef": "Variation CA YTD %",
+              "displayName": "Croissance du CA"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Marge EBITDA YTD"
+                }
+              },
+              "queryRef": "_Mesures.Marge EBITDA YTD",
+              "nativeQueryRef": "Marge EBITDA YTD",
+              "displayName": "Marge EBITDA"
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "CA YTD"
+                }
+              },
+              "queryRef": "_Mesures.CA YTD",
+              "nativeQueryRef": "CA YTD",
+              "displayName": "CA YTD"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "categoryLabels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Croissance vs rentabilité (taille = CA) — Analyser > Recherche automatique de clusters'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p06_ecommerce_13",
+  "position": {
+    "x": 16,
+    "y": 220,
+    "z": 13000,
+    "height": 240,
+    "width": 1248,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Calendrier"
+                    }
+                  },
+                  "Property": "DebutMois"
+                }
+              },
+              "queryRef": "Calendrier.DebutMois",
+              "nativeQueryRef": "DebutMois",
+              "displayName": "Mois",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Filiales"
+                    }
+                  },
+                  "Property": "NomCourt"
+                }
+              },
+              "queryRef": "Filiales.NomCourt",
+              "nativeQueryRef": "NomCourt",
+              "displayName": "Filiale",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "CA e-commerce livré"
+                }
+              },
+              "queryRef": "_Mesures.CA e-commerce livré",
+              "nativeQueryRef": "CA e-commerce livré",
+              "displayName": "CA livré"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'CA e-commerce livré par mois et par filiale'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

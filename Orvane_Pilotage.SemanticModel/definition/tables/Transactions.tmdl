@@ -1,0 +1,95 @@
+/// 320 000 transactions e-commerce (2024 → août 2026) de 5 filiales.
+table Transactions
+
+	column IdTransaction
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: IdTransaction
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Heure
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Heure
+
+	column CodeFiliale
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFiliale
+
+	column CodePays
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodePays
+
+	column CodeProduit
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeProduit
+
+	column Quantite
+		dataType: int64
+		isHidden
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Quantite
+
+	column MontantEUR
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: MontantEUR
+
+	column IdClient
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: IdClient
+
+	column Appareil
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Appareil
+
+	column SourceTrafic
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SourceTrafic
+
+	column Statut
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Statut
+
+	partition Transactions = m
+		mode: import
+		source =
+				let
+				    // Version Import du fichier chargé dans BigQuery (voir la requête Transactions_BigQuery pour la version DirectQuery)
+				    Fichier = Binary.Decompress(File.Contents(pRacine & "\08_BigQuery\transactions_ecommerce.csv.gz"), Compression.GZip),
+				    Source = Csv.Document(Fichier, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"horodatage", type datetime}, {"quantite", Int64.Type}, {"montant_eur", type number}}, "en-US"),
+				    DateCol = Table.AddColumn(Types, "Date", each DateTime.Date([horodatage]), type date),
+				    Heure = Table.AddColumn(DateCol, "Heure", each Time.Hour(DateTime.Time([horodatage])), Int64.Type),
+				    Renomme = Table.RenameColumns(Heure, {{"transaction_id", "IdTransaction"}, {"code_filiale", "CodeFiliale"}, {"code_pays", "CodePays"},
+				        {"code_produit", "CodeProduit"}, {"quantite", "Quantite"}, {"montant_eur", "MontantEUR"}, {"client_id", "IdClient"},
+				        {"appareil", "Appareil"}, {"source_trafic", "SourceTrafic"}, {"statut", "Statut"}}),
+				    Final = Table.SelectColumns(Renomme, {"IdTransaction", "Date", "Heure", "CodeFiliale", "CodePays", "CodeProduit", "Quantite",
+				        "MontantEUR", "IdClient", "Appareil", "SourceTrafic", "Statut"})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

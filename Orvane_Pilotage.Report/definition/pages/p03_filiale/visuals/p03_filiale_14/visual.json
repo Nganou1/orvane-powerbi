@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p03_filiale_14",
+  "position": {
+    "x": 16,
+    "y": 220,
+    "z": 14000,
+    "height": 240,
+    "width": 620,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "KPI_Referentiel"
+                    }
+                  },
+                  "Property": "LibelleKPI"
+                }
+              },
+              "queryRef": "KPI_Referentiel.LibelleKPI",
+              "nativeQueryRef": "LibelleKPI",
+              "displayName": "Indicateur métier",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "KPI YTD (texte)"
+                }
+              },
+              "queryRef": "_Mesures.KPI YTD (texte)",
+              "nativeQueryRef": "KPI YTD (texte)",
+              "displayName": "YTD"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "KPI N-1 (texte)"
+                }
+              },
+              "queryRef": "_Mesures.KPI N-1 (texte)",
+              "nativeQueryRef": "KPI N-1 (texte)",
+              "displayName": "N-1"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Mesures"
+                    }
+                  },
+                  "Property": "Évolution KPI (texte)"
+                }
+              },
+              "queryRef": "_Mesures.Évolution KPI (texte)",
+              "nativeQueryRef": "Évolution KPI (texte)",
+              "displayName": "Évolution"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'KPI métier du secteur (règle d''agrégation propre à chaque indicateur)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

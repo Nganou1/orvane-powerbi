@@ -1,0 +1,41 @@
+﻿Societe,TickerYahoo,CodeFilialeBenchmark,SecteurProjet
+Airbus,AIR.PA,F01,"Industrie, Aéronautique & Ingénierie"
+Safran,SAF.PA,F01,"Industrie, Aéronautique & Ingénierie"
+Thales,HO.PA,F01,"Industrie, Aéronautique & Ingénierie"
+Schneider Electric,SU.PA,F01,"Industrie, Aéronautique & Ingénierie"
+Legrand,LR.PA,F01,"Industrie, Aéronautique & Ingénierie"
+LVMH,MC.PA,F02,"Luxe, Cosmétiques & Biens de consommation"
+Hermès,RMS.PA,F02,"Luxe, Cosmétiques & Biens de consommation"
+Kering,KER.PA,F02,"Luxe, Cosmétiques & Biens de consommation"
+L'Oréal,OR.PA,F02,"Luxe, Cosmétiques & Biens de consommation"
+Pernod Ricard,RI.PA,F02,"Luxe, Cosmétiques & Biens de consommation"
+AXA,CS.PA,F03,Services Financiers & Assurance
+BNP Paribas,BNP.PA,F03,Services Financiers & Assurance
+Crédit Agricole,ACA.PA,F03,Services Financiers & Assurance
+Société Générale,GLE.PA,F03,Services Financiers & Assurance
+Euronext,ENX.PA,F03,Services Financiers & Assurance
+Sanofi,SAN.PA,F04,Santé & Pharmacie
+EssilorLuxottica,EL.PA,F04,Santé & Pharmacie
+Eurofins Scientific,ERF.PA,F04,Santé & Pharmacie
+TotalEnergies,TTE.PA,F05,Énergie & Services aux collectivités
+Engie,ENGI.PA,F05,Énergie & Services aux collectivités
+Veolia,VIE.PA,F05,Énergie & Services aux collectivités
+Air Liquide,AI.PA,F06,Matériaux de base & Chimie
+ArcelorMittal,MT.AS,F06,Matériaux de base & Chimie
+Saint-Gobain,SGO.PA,F06,Matériaux de base & Chimie
+Carrefour,CA.PA,F07,Consommation courante & Grande distribution
+Danone,BN.PA,F07,Consommation courante & Grande distribution
+Capgemini,CAP.PA,F08,Technologies de l'information
+Dassault Systèmes,DSY.PA,F08,Technologies de l'information
+STMicroelectronics,STMPA.PA,F08,Technologies de l'information
+Vinci,DG.PA,F09,"BTP, Construction & Concessions"
+Bouygues,EN.PA,F09,"BTP, Construction & Concessions"
+Eiffage,FGR.PA,F09,"BTP, Construction & Concessions"
+Renault,RNO.PA,F10,Automobile & Équipementiers
+Stellantis,STLAP.PA,F10,Automobile & Équipementiers
+Michelin,ML.PA,F10,Automobile & Équipementiers
+Orange,ORA.PA,F11,"Services, Télécoms & Immobilier"
+Publicis,PUB.PA,F11,"Services, Télécoms & Immobilier"
+Accor,AC.PA,F11,"Services, Télécoms & Immobilier"
+Unibail-Rodamco-Westfield,URW.PA,F11,"Services, Télécoms & Immobilier"
+Bureau Veritas,BVI.PA,F11,"Services, Télécoms & Immobilier"

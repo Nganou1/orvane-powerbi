@@ -1,0 +1,89 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p07_controles_15",
+  "position": {
+    "x": 644,
+    "y": 470,
+    "z": 15000,
+    "height": 242,
+    "width": 620,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Anomalies corrigées dans Power Query\n",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "11pt",
+                      "color": "#13294B",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "• 408 doublons exacts supprimés (Table.Distinct)\n• 5 variantes du canal harmonisées (« WEB », « Ecommerce », « direct »…)\n• Dates du fichier 2023 lues au format français (JJ/MM/AAAA)\n• Colonne Montant_Local du fichier 2024 renommée avant la combinaison\n• Quantités « N/A » : erreurs remplacées par null, la ligne et son montant sont conservés\n• Colonne Total du compte de résultat supprimée avant le dépivotage\n• Texte « NULL » des tickets converti en valeur nulle avant typage\n• Sources fragiles (PDF, API) protégées par try … otherwise",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "9pt",
+                      "color": "#475569"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

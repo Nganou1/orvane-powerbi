@@ -1,0 +1,36 @@
+/// Composition du CAC 40 au 20/03/2026 et rattachement de chaque société à la filiale qu'elle sert de benchmark.
+table CAC40
+
+	column Societe
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Societe
+
+	column TickerYahoo
+		dataType: string
+		summarizeBy: none
+		sourceColumn: TickerYahoo
+
+	column CodeFilialeBenchmark
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: CodeFilialeBenchmark
+
+	column SecteurProjet
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SecteurProjet
+
+	partition CAC40 = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(pRacine & "\01_Referentiel\CAC40_Societes_Benchmark.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Final = Table.TransformColumnTypes(Entetes, {{"Societe", type text}, {"TickerYahoo", type text}, {"CodeFilialeBenchmark", type text}, {"SecteurProjet", type text}})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,97 @@
+/// Table de dates en DAX, marquée comme table de dates.
+table Calendrier
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: Short Date
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Annee
+		formatString: 0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Annee]
+
+	column NumMois
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [NumMois]
+
+	column Mois
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mois]
+		sortByColumn: NumMois
+
+	column MoisAnnee
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [MoisAnnee]
+		sortByColumn: AnneeMois
+
+	column AnneeMois
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [AnneeMois]
+
+	column Trimestre
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Trimestre]
+
+	column NumJourSemaine
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [NumJourSemaine]
+
+	column JourSemaine
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [JourSemaine]
+		sortByColumn: NumJourSemaine
+
+	column DebutMois
+		formatString: MMM yyyy
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [DebutMois]
+
+	column EstWeekend
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [EstWeekend]
+
+	column EstFerie = CONTAINS ( 'JoursFeries', 'JoursFeries'[Date], 'Calendrier'[Date] )
+		summarizeBy: none
+
+	column EstOuvre = NOT 'Calendrier'[EstWeekend] && NOT 'Calendrier'[EstFerie]
+		summarizeBy: none
+
+	partition Calendrier = calculated
+		mode: import
+		source =
+				VAR _Base = CALENDAR ( DATE ( 2022, 1, 1 ), DATE ( 2026, 12, 31 ) )
+				RETURN
+				    ADDCOLUMNS (
+				        _Base,
+				        "Annee", YEAR ( [Date] ),
+				        "NumMois", MONTH ( [Date] ),
+				        "Mois", FORMAT ( [Date], "mmm", "fr-FR" ),
+				        "MoisAnnee", FORMAT ( [Date], "mmm yyyy", "fr-FR" ),
+				        "AnneeMois", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+				        "Trimestre", "T" & QUARTER ( [Date] ),
+				        "NumJourSemaine", WEEKDAY ( [Date], 2 ),
+				        "JourSemaine", FORMAT ( [Date], "dddd", "fr-FR" ),
+				        "DebutMois", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+				        "EstWeekend", WEEKDAY ( [Date], 2 ) > 5
+				    )
+

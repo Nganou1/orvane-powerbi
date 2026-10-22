@@ -1,0 +1,33 @@
+table JoursFeries
+	isHidden
+
+	column Date
+		dataType: dateTime
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Libelle
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Libelle
+
+	partition JoursFeries = m
+		mode: import
+		source =
+				let
+				    Vide = #table(type table [Date = date, Libelle = text], {}),
+				    Charger = () =>
+				        let
+				            Reponse = Json.Document(Web.Contents("https://calendrier.api.gouv.fr", [RelativePath = "jours-feries/metropole.json"])),
+				            EnTable = Record.ToTable(Reponse),
+				            Renomme = Table.RenameColumns(EnTable, {{"Name", "Date"}, {"Value", "Libelle"}}),
+				            Types = Table.TransformColumnTypes(Renomme, {{"Date", type date}, {"Libelle", type text}}, "en-US")
+				        in
+				            Table.Buffer(Types),
+				    Resultat = try Charger() otherwise Vide
+				in
+				    Resultat
+
+	annotation PBI_ResultType = Table
+

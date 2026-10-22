@@ -1,0 +1,64 @@
+table Budget_IT
+
+	column Annee
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Annee
+
+	column Mois
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Mois
+
+	column Pole
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Pole
+
+	column Nature
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Nature
+
+	column Budget_kEUR
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: Budget_kEUR
+
+	column Reel_kEUR
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		summarizeBy: none
+		sourceColumn: Reel_kEUR
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		summarizeBy: none
+		sourceColumn: Date
+
+	partition Budget_IT = m
+		mode: import
+		source =
+				let
+				    // Dans le cahier des charges, ce fichier est déposé sur SharePoint (connecteur SharePoint).
+				    // Ici il est lu en local pour que le rapport s'actualise sans configuration.
+				    Classeur = Excel.Workbook(File.Contents(pRacine & "\06_DSI\Budget_IT_DSI.xlsx"), null, true),
+				    Feuille = Classeur{[Item = "Budget_IT", Kind = "Sheet"]}[Data],
+				    Entetes = Table.PromoteHeaders(Feuille, [PromoteAllScalars = true]),
+				    Colonnes = Table.SelectColumns(Entetes, {"Annee", "Mois", "Pole", "Nature", "Budget_kEUR", "Reel_kEUR"}),
+				    Lignes = Table.SelectRows(Colonnes, each [Annee] <> null),
+				    Types = Table.TransformColumnTypes(Lignes, {{"Annee", Int64.Type}, {"Mois", Int64.Type}, {"Pole", type text}, {"Nature", type text},
+				        {"Budget_kEUR", type number}, {"Reel_kEUR", type number}}),
+				    AvecDate = Table.AddColumn(Types, "Date", each #date([Annee], [Mois], 1), type date)
+				in
+				    AvecDate
+
+	annotation PBI_ResultType = Table
+

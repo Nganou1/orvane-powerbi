@@ -1,0 +1,1110 @@
+/// Table de mesures (aucune donnée).
+table _Mesures
+
+	/// Dernier jour du dernier mois clôturé compris dans la sélection (31/08/2026 par défaut).
+	measure 'Date de référence' =
+			VAR _derniere = CALCULATE ( MAX ( 'Finance'[Date] ), REMOVEFILTERS ( 'Calendrier' ), 'Finance'[Scenario] = "Réel" )
+			VAR _fin = EOMONTH ( _derniere, 0 )
+			VAR _maxCal = MAX ( 'Calendrier'[Date] )
+			VAR _minCal = MIN ( 'Calendrier'[Date] )
+			RETURN
+			    IF ( NOT ISBLANK ( _derniere ) && _minCal <= _fin, MIN ( _maxCal, _fin ) )
+		formatString: Short Date
+		displayFolder: 0. Pilotage
+
+	measure 'Année de référence' = YEAR ( CALCULATE ( [Date de référence], ALLSELECTED ( 'Calendrier' ) ) )
+		formatString: 0
+		displayFolder: 0. Pilotage
+
+	measure 'Libellé période' =
+			VAR _ref = [Date de référence]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        "Cumul janvier → " & FORMAT ( _ref, "mmmm yyyy", "fr-FR" ) & " · comparaison avec la même période N-1 · montants en euros"
+			    )
+		displayFolder: 0. Pilotage
+
+	measure 'Titre filiale' = SELECTEDVALUE ( 'Filiales'[NomFiliale], "Toutes les filiales" )
+		displayFolder: 0. Pilotage
+
+	measure 'Sous-titre filiale' =
+			IF (
+			    HASONEVALUE ( 'Filiales'[CodeFiliale] ),
+			    SELECTEDVALUE ( 'Filiales'[CodeFiliale] ) & " · " & SELECTEDVALUE ( 'Filiales'[Secteur] )
+			        & " · dirigeant(e) : " & SELECTEDVALUE ( 'Filiales'[DirigeantFiliale] )
+			        & " · siège : " & SELECTEDVALUE ( 'Filiales'[SiegeVille] )
+			)
+		displayFolder: 0. Pilotage
+
+	measure 'Pairs CAC 40' = CONCATENATEX ( VALUES ( 'CAC40'[Societe] ), 'CAC40'[Societe], " · ", 'CAC40'[Societe], ASC )
+		displayFolder: 0. Pilotage
+
+	measure 'CA réel' = CALCULATE ( SUM ( 'Finance'[Montant_kEUR] ), 'Finance'[Poste] = "Chiffre d'affaires", 'Finance'[Scenario] = "Réel" ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'CA budget' = CALCULATE ( SUM ( 'Finance'[Montant_kEUR] ), 'Finance'[Poste] = "Chiffre d'affaires", 'Finance'[Scenario] = "Budget" ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	/// EBITDA = CA + achats + personnel + autres charges externes (hors amortissements, résultat financier et impôt).
+	measure 'EBITDA réel' = CALCULATE ( SUM ( 'Finance'[Montant_kEUR] ), 'Finance'[Poste] IN { "Chiffre d'affaires", "Achats consommés", "Charges de personnel", "Autres charges externes" }, 'Finance'[Scenario] = "Réel" ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'EBITDA budget' = CALCULATE ( SUM ( 'Finance'[Montant_kEUR] ), 'Finance'[Poste] IN { "Chiffre d'affaires", "Achats consommés", "Charges de personnel", "Autres charges externes" }, 'Finance'[Scenario] = "Budget" ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Résultat net' = CALCULATE ( SUM ( 'Finance'[Montant_kEUR] ), 'Finance'[Scenario] = "Réel" ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Résultat net budget' = CALCULATE ( SUM ( 'Finance'[Montant_kEUR] ), 'Finance'[Scenario] = "Budget" ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Montant poste (k€)' = CALCULATE ( SUM ( 'Finance'[Montant_kEUR] ), 'Finance'[Scenario] = "Réel" )
+		formatString: #,0
+		displayFolder: 1. Finance
+
+	measure 'Marge EBITDA' = DIVIDE ( [EBITDA réel], [CA réel] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Cible marge groupe' = 0.15
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'CA YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [CA réel],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'CA YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [CA réel],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'EBITDA YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [EBITDA réel],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'EBITDA YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [EBITDA réel],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Résultat net YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Résultat net],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Résultat net YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Résultat net],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'CA budget YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [CA budget],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'CA budget YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [CA budget],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'EBITDA budget YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [EBITDA budget],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'EBITDA budget YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [EBITDA budget],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Variation CA YTD %' = DIVIDE ( [CA YTD] - [CA YTD N-1], [CA YTD N-1] )
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Variation EBITDA YTD %' = DIVIDE ( [EBITDA YTD] - [EBITDA YTD N-1], [EBITDA YTD N-1] )
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Variation résultat net YTD %' = DIVIDE ( [Résultat net YTD] - [Résultat net YTD N-1], [Résultat net YTD N-1] )
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Marge EBITDA YTD' = DIVIDE ( [EBITDA YTD], [CA YTD] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Marge EBITDA YTD N-1' = DIVIDE ( [EBITDA YTD N-1], [CA YTD N-1] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Écart marge vs N-1 (pb)' = ( [Marge EBITDA YTD] - [Marge EBITDA YTD N-1] ) * 10000
+		formatString: +0" pb";-0" pb";0" pb"
+		displayFolder: 1. Finance
+
+	measure 'Écart CA YTD vs budget %' = DIVIDE ( [CA YTD] - [CA budget YTD], [CA budget YTD] )
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Écart EBITDA YTD vs budget' = [EBITDA YTD] - [EBITDA budget YTD]
+		formatString: +#,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Objectif marge' = SELECTEDVALUE ( 'Filiales'[ObjectifMargeEBITDA] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 1. Finance
+
+	measure 'Écart marge vs objectif (pb)' =
+			VAR _o = [Objectif marge]
+			RETURN IF ( NOT ISBLANK ( _o ) && NOT ISBLANK ( [Marge EBITDA YTD] ), ( [Marge EBITDA YTD] - _o ) * 10000 )
+		formatString: +0" pb";-0" pb";0" pb"
+		displayFolder: 1. Finance
+
+	measure 'Statut marge' =
+			VAR _m = [Marge EBITDA YTD]
+			VAR _o = [Objectif marge]
+			RETURN
+			    IF (
+			        ISBLANK ( _m ) || ISBLANK ( _o ),
+			        BLANK (),
+			        IF ( _m >= _o, "✔ Objectif atteint", IF ( _m >= _o - 0.01, "▲ Proche", "✖ Sous l'objectif" ) )
+			    )
+		displayFolder: 1. Finance
+
+	measure 'Rang CA' = IF ( ISINSCOPE ( 'Filiales'[NomCourt] ), RANKX ( ALLSELECTED ( 'Filiales'[NomCourt] ), [CA YTD], , DESC ) )
+		formatString: 0
+		displayFolder: 1. Finance
+
+	measure 'CA mensuel (année réf.)' =
+			VAR _a = [Année de référence]
+			RETURN CALCULATE ( [CA réel], 'Calendrier'[Annee] = _a )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'CA mensuel N-1' =
+			VAR _a = [Année de référence]
+			RETURN CALCULATE ( [CA réel], 'Calendrier'[Annee] = _a - 1 )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'CA budget mensuel (année réf.)' =
+			VAR _a = [Année de référence]
+			RETURN CALCULATE ( [CA budget], 'Calendrier'[Annee] = _a )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 1. Finance
+
+	measure 'Var. CA YTD (texte)' =
+			VAR _v = [Variation CA YTD %]
+			RETURN IF ( NOT ISBLANK ( _v ), FORMAT ( _v, "+0.0 %;-0.0 %;0.0 %" ) & " vs N-1" )
+		displayFolder: 1. Finance
+
+	measure 'Var. EBITDA YTD (texte)' =
+			VAR _v = [Variation EBITDA YTD %]
+			RETURN IF ( NOT ISBLANK ( _v ), FORMAT ( _v, "+0.0 %;-0.0 %;0.0 %" ) & " vs N-1" )
+		displayFolder: 1. Finance
+
+	measure 'Var. marge (texte)' =
+			VAR _v = [Écart marge vs N-1 (pb)]
+			RETURN IF ( NOT ISBLANK ( [Marge EBITDA YTD] ), FORMAT ( _v, "+0;-0;0" ) & " pb vs N-1" )
+		displayFolder: 1. Finance
+
+	measure 'Var. résultat net YTD (texte)' =
+			VAR _v = [Variation résultat net YTD %]
+			RETURN IF ( NOT ISBLANK ( _v ), FORMAT ( _v, "+0.0 %;-0.0 %;0.0 %" ) & " vs N-1" )
+		displayFolder: 1. Finance
+
+	measure 'Écart budget (texte)' =
+			VAR _v = [Écart CA YTD vs budget %]
+			RETURN IF ( NOT ISBLANK ( _v ), FORMAT ( _v, "+0.0 %;-0.0 %;0.0 %" ) & " vs budget" )
+		displayFolder: 1. Finance
+
+	measure 'Objectif marge (texte)' =
+			VAR _o = [Objectif marge]
+			RETURN IF ( NOT ISBLANK ( _o ), "objectif " & FORMAT ( _o, "0.0 %" ) )
+		displayFolder: 1. Finance
+
+	measure 'Couleur variation CA' = IF ( [Variation CA YTD %] >= 0, "#16A34A", "#DC2626" )
+		displayFolder: 1. Finance
+
+	measure 'Couleur variation EBITDA' = IF ( [Variation EBITDA YTD %] >= 0, "#16A34A", "#DC2626" )
+		displayFolder: 1. Finance
+
+	measure 'Couleur variation marge' = IF ( [Écart marge vs N-1 (pb)] >= 0, "#16A34A", "#DC2626" )
+		displayFolder: 1. Finance
+
+	measure 'Couleur variation RN' = IF ( [Variation résultat net YTD %] >= 0, "#16A34A", "#DC2626" )
+		displayFolder: 1. Finance
+
+	measure 'Couleur écart budget' = IF ( [Écart CA YTD vs budget %] >= 0, "#16A34A", "#DC2626" )
+		displayFolder: 1. Finance
+
+	measure 'Couleur écart EBITDA budget' = IF ( [Écart EBITDA YTD vs budget] >= 0, "#16A34A", "#DC2626" )
+		displayFolder: 1. Finance
+
+	measure 'Couleur objectif marge' =
+			VAR _o = [Objectif marge]
+			RETURN IF ( ISBLANK ( _o ), "#6B7280", IF ( [Marge EBITDA YTD] >= _o, "#16A34A", "#DC2626" ) )
+		displayFolder: 1. Finance
+
+	/// CA net de remises, converti au taux budget de l'année.
+	measure 'CA net (ventes)' = SUM ( 'Ventes'[CA_Net_EUR] )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	measure 'CA brut (ventes)' = SUM ( 'Ventes'[CA_Brut_EUR] )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	measure Remises = SUM ( 'Ventes'[Remise_EUR] )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	measure 'Coût des ventes' = SUM ( 'Ventes'[Cout_EUR] )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	measure 'Marge brute' = [CA net (ventes)] - [Coût des ventes]
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	measure 'Taux de marge brute' = DIVIDE ( [Marge brute], [CA net (ventes)] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 2. Ventes
+
+	measure 'Quantités vendues' = SUM ( 'Ventes'[Quantite] )
+		formatString: #,0
+		displayFolder: 2. Ventes
+
+	measure 'CA net (ventes) YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [CA net (ventes)],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	measure 'Part e-commerce YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Part e-commerce],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 2. Ventes
+
+	measure 'Effet de change YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Effet de change],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: +#,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	measure 'Part e-commerce' = DIVIDE ( CALCULATE ( [CA net (ventes)], 'Ventes'[Canal] = "E-commerce" ), [CA net (ventes)] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 2. Ventes
+
+	/// CA net reconverti au taux de change réel moyen du mois (BCE).
+	measure 'CA au taux BCE' = SUM ( 'Ventes'[CA_Net_EUR_BCE] )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	/// Écart entre la conversion au taux BCE réel et la conversion au taux budget.
+	measure 'Effet de change' =
+			VAR _bce = [CA au taux BCE]
+			RETURN IF ( NOT ISBLANK ( _bce ), _bce - [CA net (ventes)] )
+		formatString: +#,0" €";-#,0" €";0" €"
+		displayFolder: 2. Ventes
+
+	/// Mesure semi-additive : dernière photo d'effectif disponible dans la période (et non la somme des mois).
+	measure 'Effectif fin de période' =
+			VAR _ref = [Date de référence]
+			VAR _dernier = CALCULATE ( MAX ( 'RH'[Date] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] <= _ref )
+			RETURN CALCULATE ( SUM ( 'RH'[Effectif] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] = _dernier )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Effectif fin de période N-1' =
+			VAR _ref = EDATE ( [Date de référence], -12 )
+			VAR _dernier = CALCULATE ( MAX ( 'RH'[Date] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] <= _ref )
+			RETURN CALCULATE ( SUM ( 'RH'[Effectif] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] = _dernier )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'CDI fin de période' =
+			VAR _ref = [Date de référence]
+			VAR _dernier = CALCULATE ( MAX ( 'RH'[Date] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] <= _ref )
+			RETURN CALCULATE ( SUM ( 'RH'[CDI] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] = _dernier )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Intérim ETP fin de période' =
+			VAR _ref = [Date de référence]
+			VAR _dernier = CALCULATE ( MAX ( 'RH'[Date] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] <= _ref )
+			RETURN CALCULATE ( SUM ( 'RH'[Interim_ETP] ), REMOVEFILTERS ( 'Calendrier' ), 'RH'[Date] = _dernier )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Part de CDI' = DIVIDE ( [CDI fin de période], [Effectif fin de période] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 3. RH
+
+	measure 'Variation effectif %' = DIVIDE ( [Effectif fin de période] - [Effectif fin de période N-1], [Effectif fin de période N-1] )
+		formatString: +0.0 %;-0.0 %;0.0 %
+		displayFolder: 3. RH
+
+	measure 'Var. effectif (texte)' =
+			VAR _v = [Variation effectif %]
+			RETURN IF ( NOT ISBLANK ( _v ), FORMAT ( _v, "+0.0 %;-0.0 %;0.0 %" ) & " vs N-1" )
+		displayFolder: 3. RH
+
+	measure Entrées = SUM ( 'RH'[Entrees] )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure Sorties = SUM ( 'RH'[Sorties] )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Entrées YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Entrées],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Sorties YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Sorties],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Effectif moyen YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            AVERAGEX ( VALUES ( 'RH'[Date] ), CALCULATE ( SUM ( 'RH'[Effectif] ) ) ),
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Turnover annualisé' =
+			VAR _mois = MONTH ( [Date de référence] )
+			RETURN DIVIDE ( [Sorties YTD], [Effectif moyen YTD] ) * DIVIDE ( 12, _mois )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 3. RH
+
+	measure 'Absences YTD (jours)' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            SUM ( 'RH'[Absences_Jours] ),
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 3. RH
+
+	measure 'Absentéisme (j/salarié/an)' =
+			VAR _mois = MONTH ( [Date de référence] )
+			RETURN DIVIDE ( [Absences YTD (jours)], [Effectif moyen YTD] ) * DIVIDE ( 12, _mois )
+		formatString: #,0.0
+		displayFolder: 3. RH
+
+	/// À NE PAS utiliser : additionne des photos mensuelles (344 309 au lieu de 43 214 sur janv.-août 2026).
+	measure 'Somme naïve des effectifs (piège)' = SUM ( 'RH'[Effectif] )
+		formatString: #,0
+		displayFolder: 7. Contrôles qualité
+
+	measure 'Stock fin de période' =
+			VAR _ref = [Date de référence]
+			VAR _dernier = CALCULATE ( MAX ( 'Stocks'[DateArrete] ), REMOVEFILTERS ( 'Calendrier' ), 'Stocks'[DateArrete] <= _ref )
+			RETURN CALCULATE ( SUM ( 'Stocks'[ValeurStock_kEUR] ), REMOVEFILTERS ( 'Calendrier' ), 'Stocks'[DateArrete] = _dernier ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 3. RH
+
+	/// Applique la règle d'agrégation du référentiel KPI (somme, moyenne ou dernière valeur non vide).
+	measure 'Valeur KPI' =
+			VAR _agg = SELECTEDVALUE ( 'KPI_Referentiel'[Agregation] )
+			VAR _derniere = MAX ( 'KPI_Metiers'[DateMois] )
+			RETURN
+			    SWITCH (
+			        _agg,
+			        "Somme", SUM ( 'KPI_Metiers'[Valeur] ),
+			        "Moyenne", AVERAGE ( 'KPI_Metiers'[Valeur] ),
+			        "Dernière valeur", CALCULATE ( SUM ( 'KPI_Metiers'[Valeur] ), 'KPI_Metiers'[DateMois] = _derniere )
+			    )
+		formatString: #,0.####
+		displayFolder: 4. KPI métier
+
+	measure 'Valeur KPI YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Valeur KPI],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0.####
+		displayFolder: 4. KPI métier
+
+	measure 'Valeur KPI YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Valeur KPI],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0.####
+		displayFolder: 4. KPI métier
+
+	measure 'KPI YTD (texte)' =
+			VAR _v = [Valeur KPI YTD]
+			VAR _u = SELECTEDVALUE ( 'KPI_Referentiel'[Unite] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _v ),
+			        IF ( _u = "%", FORMAT ( _v, "0.0 %" ), FORMAT ( _v, IF ( ABS ( _v ) < 100, "#,0.0", "#,0" ) ) & " " & _u )
+			    )
+		displayFolder: 4. KPI métier
+
+	measure 'KPI N-1 (texte)' =
+			VAR _v = [Valeur KPI YTD N-1]
+			VAR _u = SELECTEDVALUE ( 'KPI_Referentiel'[Unite] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _v ),
+			        IF ( _u = "%", FORMAT ( _v, "0.0 %" ), FORMAT ( _v, IF ( ABS ( _v ) < 100, "#,0.0", "#,0" ) ) & " " & _u )
+			    )
+		displayFolder: 4. KPI métier
+
+	measure 'Évolution KPI (texte)' =
+			VAR _v = [Valeur KPI YTD]
+			VAR _n1 = [Valeur KPI YTD N-1]
+			VAR _u = SELECTEDVALUE ( 'KPI_Referentiel'[Unite] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _v ) && NOT ISBLANK ( _n1 ),
+			        IF ( _u = "%", FORMAT ( ( _v - _n1 ) * 100, "+0.0;-0.0;0.0" ) & " pts", FORMAT ( DIVIDE ( _v - _n1, _n1 ), "+0.0 %;-0.0 %;0.0 %" ) )
+			    )
+		displayFolder: 4. KPI métier
+
+	measure 'Tendance favorable KPI' =
+			VAR _v = [Valeur KPI YTD]
+			VAR _n1 = [Valeur KPI YTD N-1]
+			VAR _sens = SELECTEDVALUE ( 'KPI_Referentiel'[SensFavorable] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _v ) && NOT ISBLANK ( _n1 ),
+			        IF ( ( _v >= _n1 ) = ( _sens = "Hausse" ), "#16A34A", "#DC2626" )
+			    )
+		displayFolder: 4. KPI métier
+
+	measure 'Tickets ouverts' = COUNTROWS ( 'Tickets' )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	measure 'Tickets ouverts YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Tickets ouverts],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	measure 'Tickets ouverts YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Tickets ouverts],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	/// Compte par date de résolution grâce à la relation inactive.
+	measure 'Tickets résolus' = CALCULATE ( COUNTROWS ( 'Tickets' ), USERELATIONSHIP ( 'Tickets'[DateResolution], 'Calendrier'[Date] ) )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	measure 'Tickets en cours' = CALCULATE ( COUNTROWS ( 'Tickets' ), ISBLANK ( 'Tickets'[DateResolution] ) )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	/// Part des tickets résolus dans le délai d'engagement (les tickets encore ouverts sont exclus).
+	measure 'Taux SLA' =
+			DIVIDE (
+			    CALCULATE ( COUNTROWS ( 'Tickets' ), 'Tickets'[DansSLA] = 1 ),
+			    CALCULATE ( COUNTROWS ( 'Tickets' ), NOT ISBLANK ( 'Tickets'[DansSLA] ) )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 5. DSI
+
+	measure 'Taux SLA YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Taux SLA],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 5. DSI
+
+	measure 'Taux SLA YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Taux SLA],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 5. DSI
+
+	measure 'Var. SLA (texte)' =
+			VAR _v = ( [Taux SLA YTD] - [Taux SLA YTD N-1] ) * 100
+			RETURN IF ( NOT ISBLANK ( [Taux SLA YTD] ), FORMAT ( _v, "+0.0;-0.0;0.0" ) & " pts vs N-1 · cible 80 %" )
+		displayFolder: 5. DSI
+
+	measure 'Cible SLA' = 0.8
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 5. DSI
+
+	measure 'Délai médian (h)' = MEDIAN ( 'Tickets'[DelaiHeures] )
+		formatString: #,0.0" h"
+		displayFolder: 5. DSI
+
+	measure 'Délai P90 (h)' = PERCENTILE.INC ( 'Tickets'[DelaiHeures], 0.9 )
+		formatString: #,0.0" h"
+		displayFolder: 5. DSI
+
+	measure 'Délai médian P1 YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            CALCULATE ( [Délai médian (h)], 'Tickets'[Priorite] = "P1 - Critique" ),
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0.0" h"
+		displayFolder: 5. DSI
+
+	measure 'Satisfaction moyenne' = AVERAGE ( 'Tickets'[Satisfaction] )
+		formatString: 0.00" / 5"
+		displayFolder: 5. DSI
+
+	measure 'Satisfaction YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Satisfaction moyenne],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: 0.00" / 5"
+		displayFolder: 5. DSI
+
+	measure 'Taux de réponse satisfaction' = DIVIDE ( COUNT ( 'Tickets'[Satisfaction] ), CALCULATE ( COUNTROWS ( 'Tickets' ), 'Tickets'[Statut] = "Clôturé" ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 5. DSI
+
+	measure 'Collaborateurs actifs' = CALCULATE ( COUNTROWS ( 'DSI_Collaborateurs' ), 'DSI_Collaborateurs'[EstActif] = TRUE () )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	measure 'Taille équipe élargie' =
+			VAR _m = SELECTEDVALUE ( 'DSI_Collaborateurs'[Matricule] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _m ),
+			        COUNTROWS (
+			            FILTER (
+			                ALL ( 'DSI_Collaborateurs' ),
+			                PATHCONTAINS ( 'DSI_Collaborateurs'[Chemin], _m ) && 'DSI_Collaborateurs'[EstActif]
+			            )
+			        ) - 1
+			    )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	measure 'Budget IT' = SUM ( 'Budget_IT'[Budget_kEUR] ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 5. DSI
+
+	measure 'Réel IT' = SUM ( 'Budget_IT'[Reel_kEUR] ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 5. DSI
+
+	measure 'Réel IT YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Réel IT],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 5. DSI
+
+	measure 'Budget IT annuel' =
+			VAR _a = YEAR ( [Date de référence] )
+			RETURN CALCULATE ( [Budget IT], REMOVEFILTERS ( 'Calendrier' ), 'Calendrier'[Annee] = _a )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 5. DSI
+
+	measure 'Budget IT consommé' = DIVIDE ( [Réel IT YTD], [Budget IT annuel] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 5. DSI
+
+	measure 'Budget IT (texte)' = IF ( NOT ISBLANK ( [Budget IT annuel] ), FORMAT ( [Réel IT YTD] / 1000000, "#,0.0" ) & " M€ / " & FORMAT ( [Budget IT annuel] / 1000000, "#,0.0" ) & " M€" )
+		displayFolder: 5. DSI
+
+	measure 'Projets en rouge' = CALCULATE ( COUNTROWS ( 'Projets_DSI' ), 'Projets_DSI'[Meteo] = "Rouge" )
+		formatString: #,0
+		displayFolder: 5. DSI
+
+	measure 'Budget portefeuille projets' = SUM ( 'Projets_DSI'[Budget_kEUR] ) * 1000
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 5. DSI
+
+	measure 'CA e-commerce livré' = CALCULATE ( SUM ( 'Transactions'[MontantEUR] ), 'Transactions'[Statut] = "Livrée" )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 6. E-commerce
+
+	measure 'Nombre de transactions' = COUNTROWS ( 'Transactions' )
+		formatString: #,0
+		displayFolder: 6. E-commerce
+
+	measure 'Panier moyen' = DIVIDE ( [CA e-commerce livré], CALCULATE ( COUNTROWS ( 'Transactions' ), 'Transactions'[Statut] = "Livrée" ) )
+		formatString: #,0" €"
+		displayFolder: 6. E-commerce
+
+	measure 'Taux d''annulation' = DIVIDE ( CALCULATE ( COUNTROWS ( 'Transactions' ), 'Transactions'[Statut] <> "Livrée" ), [Nombre de transactions] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 6. E-commerce
+
+	measure 'Clients uniques' = DISTINCTCOUNT ( 'Transactions'[IdClient] )
+		formatString: #,0
+		displayFolder: 6. E-commerce
+
+	measure 'CA e-commerce livré YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [CA e-commerce livré],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 6. E-commerce
+
+	measure 'CA e-commerce livré YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [CA e-commerce livré],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0" €";-#,0" €";0" €"
+		displayFolder: 6. E-commerce
+
+	measure 'Transactions YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Nombre de transactions],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 6. E-commerce
+
+	measure 'Transactions YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Nombre de transactions],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 6. E-commerce
+
+	measure 'Panier moyen YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Panier moyen],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0" €"
+		displayFolder: 6. E-commerce
+
+	measure 'Panier moyen YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Panier moyen],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0" €"
+		displayFolder: 6. E-commerce
+
+	measure 'Taux d''annulation YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Taux d'annulation],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 6. E-commerce
+
+	measure 'Taux d''annulation YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Taux d'annulation],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 6. E-commerce
+
+	measure 'Clients uniques YTD' =
+			VAR _ref = [Date de référence]
+			VAR _debut = DATE ( YEAR ( _ref ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Clients uniques],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _ref )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 6. E-commerce
+
+	measure 'Clients uniques YTD N-1' =
+			VAR _ref = [Date de référence]
+			VAR _refN1 = EDATE ( _ref, -12 )
+			VAR _debut = DATE ( YEAR ( _refN1 ), 1, 1 )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( _ref ),
+			        CALCULATE (
+			            [Clients uniques],
+			            REMOVEFILTERS ( 'Calendrier' ),
+			            FILTER ( ALL ( 'Calendrier'[Date] ), 'Calendrier'[Date] >= _debut && 'Calendrier'[Date] <= _refN1 )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 6. E-commerce
+
+	measure 'Var. e-commerce (texte)' =
+			VAR _v = DIVIDE ( [CA e-commerce livré YTD] - [CA e-commerce livré YTD N-1], [CA e-commerce livré YTD N-1] )
+			RETURN IF ( NOT ISBLANK ( _v ), FORMAT ( _v, "+0.0 %;-0.0 %;0.0 %" ) & " vs N-1" )
+		displayFolder: 6. E-commerce
+
+	/// Doit être quasi nul (quelques euros d'arrondi) : c'est le test du nettoyage des ventes.
+	measure 'Écart ventes vs comptabilité' = [CA net (ventes)] - [CA réel]
+		formatString: #,0" €"
+		displayFolder: 7. Contrôles qualité
+
+	measure 'Lignes de ventes' = COUNTROWS ( 'Ventes' )
+		formatString: #,0
+		displayFolder: 7. Contrôles qualité
+
+	measure 'Lignes avec pays non renseigné' = CALCULATE ( COUNTROWS ( 'Ventes' ), 'Ventes'[CodePays] = "ND" )
+		formatString: #,0
+		displayFolder: 7. Contrôles qualité
+
+	measure 'Lignes avec quantité inconnue' = CALCULATE ( COUNTROWS ( 'Ventes' ), ISBLANK ( 'Ventes'[Quantite] ) )
+		formatString: #,0
+		displayFolder: 7. Contrôles qualité
+
+	measure 'Lignes de retour' = CALCULATE ( COUNTROWS ( 'Ventes' ), 'Ventes'[TypeLigne] = "Retour" )
+		formatString: #,0
+		displayFolder: 7. Contrôles qualité
+
+	measure 'CA YTD (M€)' = DIVIDE ( [CA YTD], 1000000 )
+		formatString: #,0" M€";-#,0" M€";0" M€"
+		displayFolder: 8. Affichage (M€)
+
+	measure 'EBITDA YTD (M€)' = DIVIDE ( [EBITDA YTD], 1000000 )
+		formatString: #,0" M€";-#,0" M€";0" M€"
+		displayFolder: 8. Affichage (M€)
+
+	measure 'Résultat net YTD (M€)' = DIVIDE ( [Résultat net YTD], 1000000 )
+		formatString: #,0" M€";-#,0" M€";0" M€"
+		displayFolder: 8. Affichage (M€)
+
+	measure 'CA réel (M€)' = DIVIDE ( [CA réel], 1000000 )
+		formatString: #,0" M€";-#,0" M€";0" M€"
+		displayFolder: 8. Affichage (M€)
+
+	measure 'CA net (ventes) (M€)' = DIVIDE ( [CA net (ventes)], 1000000 )
+		formatString: #,0" M€";-#,0" M€";0" M€"
+		displayFolder: 8. Affichage (M€)
+
+	measure 'Écart EBITDA YTD vs budget (M€)' = DIVIDE ( [Écart EBITDA YTD vs budget], 1000000 )
+		formatString: +#,0" M€";-#,0" M€";0" M€"
+		displayFolder: 8. Affichage (M€)
+
+	column Masque
+		isHidden
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Masque]
+
+	partition _Mesures = calculated
+		mode: import
+		source = ROW ( "Masque", 0 )
+

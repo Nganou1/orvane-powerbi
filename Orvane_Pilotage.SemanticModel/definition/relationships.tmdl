@@ -1,0 +1,115 @@
+relationship c4792972-140c-57bc-acec-c975971b752f
+	fromColumn: Ventes.CodeFiliale
+	toColumn: Filiales.CodeFiliale
+
+relationship fea52921-e085-5886-ae5f-b3f0678152d4
+	fromColumn: Finance.CodeFiliale
+	toColumn: Filiales.CodeFiliale
+
+relationship 34f16722-8bc2-59c7-97b1-df17baed0e35
+	fromColumn: RH.CodeFiliale
+	toColumn: Filiales.CodeFiliale
+
+relationship 5dac0187-4cb6-5589-8519-54a814e79f27
+	fromColumn: KPI_Metiers.CodeFiliale
+	toColumn: Filiales.CodeFiliale
+
+relationship 61d27561-5120-559b-9668-712afdb14311
+	fromColumn: Tickets.CodeFilialeDemandeur
+	toColumn: Filiales.CodeFiliale
+
+relationship 0c53bccb-a7f4-5737-8808-0687153c8174
+	fromColumn: Transactions.CodeFiliale
+	toColumn: Filiales.CodeFiliale
+
+relationship 7af0d483-8386-59be-ba1b-26dbcf89017c
+	fromColumn: Projets_DSI.FilialeSponsor
+	toColumn: Filiales.CodeFiliale
+
+relationship def1e169-5e2b-51a8-83c4-8f2ef9ae18c9
+	fromColumn: Entrepots.CodeFiliale
+	toColumn: Filiales.CodeFiliale
+
+relationship 1ccf79d3-87a6-5835-946c-fb162a2ef9c1
+	fromColumn: CAC40.CodeFilialeBenchmark
+	toColumn: Filiales.CodeFiliale
+
+relationship 73e26535-dc2e-56fe-8ffa-72a3161522a6
+	crossFilteringBehavior: bothDirections
+	securityFilteringBehavior: bothDirections
+	fromColumn: Securite_RLS.CodeFiliale
+	toColumn: Filiales.CodeFiliale
+
+relationship 05633940-17db-5dfb-b30a-c3a167880586
+	fromColumn: Ventes.Date
+	toColumn: Calendrier.Date
+
+relationship 27f64d26-0282-5506-85c8-6a37a46ef289
+	fromColumn: Finance.Date
+	toColumn: Calendrier.Date
+
+relationship 27ba67a2-3d51-558c-8ae1-a4b02897718c
+	fromColumn: RH.Date
+	toColumn: Calendrier.Date
+
+relationship fe5d497c-19c5-5423-bf1b-f521e1afa330
+	fromColumn: KPI_Metiers.DateMois
+	toColumn: Calendrier.Date
+
+relationship 564bb144-d133-5762-9da1-c77d7c74e6b6
+	fromColumn: Stocks.DateArrete
+	toColumn: Calendrier.Date
+
+relationship 5b72b929-d181-5956-a174-ffb943f17f20
+	fromColumn: Tickets.DateOuverture
+	toColumn: Calendrier.Date
+
+relationship 4299c548-135b-536b-9306-3778b0b0b433
+	fromColumn: Transactions.Date
+	toColumn: Calendrier.Date
+
+relationship 5ddd3560-fe81-5e9c-ab10-4b3c04c5665f
+	fromColumn: Budget_IT.Date
+	toColumn: Calendrier.Date
+
+relationship e9782ee0-fda0-5f09-a641-fc2c67713a99
+	fromColumn: TauxBCE.DateMois
+	toColumn: Calendrier.Date
+
+relationship e73b312f-a4a3-5d1b-9990-34804e4aa3d3
+	isActive: false
+	fromColumn: Tickets.DateResolution
+	toColumn: Calendrier.Date
+
+relationship 2dec7451-8680-5c0f-ba07-466646847a3c
+	fromColumn: Ventes.CodePays
+	toColumn: Pays.CodePays
+
+relationship 7a40f9da-cd93-5180-9cf8-755c0cfbcc6c
+	fromColumn: Transactions.CodePays
+	toColumn: Pays.CodePays
+
+relationship 4d72b55f-450a-58c9-885b-bad7798c3904
+	fromColumn: Ventes.CodeProduit
+	toColumn: Produits.CodeProduit
+
+relationship 57be02bf-77cd-5926-bd98-4ef0e249e36e
+	fromColumn: Transactions.CodeProduit
+	toColumn: Produits.CodeProduit
+
+relationship 3d4cba99-bf2b-5326-a64a-e77b00059c5d
+	fromColumn: KPI_Metiers.CodeKPI
+	toColumn: KPI_Referentiel.CodeKPI
+
+relationship 39fc7a9a-24a8-5cc2-a766-af819888e60a
+	fromColumn: Stocks.CodeEntrepot
+	toColumn: Entrepots.CodeEntrepot
+
+relationship 090d86e8-283c-5f11-91dc-8c21eb38f5f8
+	fromColumn: Tickets.MatriculeTechnicien
+	toColumn: DSI_Collaborateurs.Matricule
+
+relationship aa64de5f-b897-5777-b425-0d49fdced112
+	fromColumn: Competences_DSI.Matricule
+	toColumn: DSI_Collaborateurs.Matricule
+

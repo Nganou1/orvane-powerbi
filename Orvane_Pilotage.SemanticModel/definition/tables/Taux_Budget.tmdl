@@ -1,0 +1,34 @@
+table Taux_Budget
+	isHidden
+
+	column Annee
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Annee
+
+	column Devise
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Devise
+
+	column Taux_1EUR
+		dataType: double
+		formatString: 0.0000
+		summarizeBy: none
+		sourceColumn: Taux_1EUR
+
+	partition Taux_Budget = m
+		mode: import
+		source =
+				let
+				    Classeur = Excel.Workbook(File.Contents(pRacine & "\03_Finance\Finance_Filiales.xlsx"), null, true),
+				    Feuille = Classeur{[Item = "Taux_Budget", Kind = "Sheet"]}[Data],
+				    Entetes = Table.PromoteHeaders(Feuille, [PromoteAllScalars = true]),
+				    Colonnes = Table.SelectColumns(Entetes, {"Annee", "Devise", "Taux_1EUR"}),
+				    Lignes = Table.SelectRows(Colonnes, each [Annee] <> null),
+				    Final = Table.TransformColumnTypes(Lignes, {{"Annee", Int64.Type}, {"Devise", type text}, {"Taux_1EUR", type number}})
+				in
+				    Final
+
+	annotation PBI_ResultType = Table
+
