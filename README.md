@@ -1,3 +1,14 @@
+<p align="center"><img src="docs/banner.png" alt="Groupe Orvane · reporting Power BI" width="100%"></p>
+
+<p align="center">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-0B1A4A?style=flat-square&logo=powerbi&logoColor=white">
+  <img alt="DAX" src="https://img.shields.io/badge/DAX-0B1A4A?style=flat-square">
+  <img alt="Power Query" src="https://img.shields.io/badge/Power%20Query-0B1A4A?style=flat-square">
+  <img alt="PBIP / TMDL" src="https://img.shields.io/badge/PBIP%20/%20TMDL-0B1A4A?style=flat-square">
+  <img alt="RLS" src="https://img.shields.io/badge/RLS-0B1A4A?style=flat-square">
+  <img alt="Données simulées" src="https://img.shields.io/badge/Donn%C3%A9es%20simul%C3%A9es-0B1A4A?style=flat-square">
+</p>
+
 # Groupe Orvane · reporting Power BI d'un groupe multisectoriel
 
 **Franck Nankeng** · Chef de projet SI, Data & IA · [LinkedIn](https://www.linkedin.com/in/franck-nankeng-51b43b297/)
@@ -8,7 +19,9 @@
 Le Groupe Orvane compte onze filiales, une par secteur du CAC 40, chacune comparée à ses vrais concurrents cotés.
 Le rapport couvre toute la chaîne Power BI : sources hétérogènes, nettoyage, modélisation, DAX, visualisation et diffusion sécurisée.
 
-![Vue consolidée du groupe](docs/orvane-accueil.webp)
+<p align="center"><img src="docs/apercu.gif" alt="Aperçu animé des pages du rapport" width="88%"></p>
+<p align="center"><sub>Aperçu animé des pages du rapport (maquettes de conception)</sub></p>
+
 
 ## Ce que contient le rapport
 
@@ -21,8 +34,14 @@ Le rapport couvre toute la chaîne Power BI : sources hétérogènes, nettoyage,
 | **Sécurité** | Sécurité au niveau des lignes : rôle Direction Groupe et rôle Filiale dynamique (`USERPRINCIPALNAME`), prêts pour Power BI Service |
 | **Pages** | Accueil groupe, performance financière, page filiale avec extraction, RH, DSI, e-commerce, contrôles, info-bulle |
 
-| Performance financière | Filiale Luxe face au CAC 40 |
+### Les pages du rapport
+
+<sub>Maquettes de conception des pages, réalisées avant la construction du rapport.</sub>
+
+| Vue consolidée du groupe | E-commerce |
 |---|---|
+| ![Vue consolidée du groupe](docs/orvane-accueil.webp) | ![E-commerce](docs/orvane-ecommerce.webp) |
+| **Performance financière** | **Filiale Luxe face au CAC 40** |
 | ![Performance financière](docs/orvane-finance.webp) | ![Filiale Luxe](docs/orvane-filiale-luxe.webp) |
 | **Ressources humaines** | **Pilotage de la DSI** |
 | ![RH](docs/orvane-rh.webp) | ![DSI](docs/orvane-dsi.webp) |
@@ -49,3 +68,13 @@ Les sources optionnelles (script Python, page web, BigQuery en DirectQuery) ne s
 *English — Fictitious multi-sector group with eleven subsidiaries benchmarked against real CAC 40 peers. Varied sources (CSV folder,
 wide Excel, nested JSON, PDF, REST APIs), fourteen data quality traps fixed in Power Query, a 24-table star schema with 143 DAX measures, anomaly detection and
 dynamic row-level security. Shipped both as a `.pbix` and as a Git-friendly Power BI Project (TMDL + JSON).*
+
+---
+
+### Autres projets
+
+| [**Horizon_Contrat**](https://github.com/Nganou1/horizon-contrat-excel) | [**Process mining achats**](https://github.com/Nganou1/process-mining-achats) | [**Projets IA & ML**](https://github.com/Nganou1/projets-ia) |
+|---|---|---|
+| Excel expert · Power Pivot · VBA | Python · PM4Py · audit SI | Python · machine learning · deep learning |
+
+[Tous mes dépôts](https://github.com/Nganou1?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/franck-nankeng-51b43b297/)
