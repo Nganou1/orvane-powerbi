@@ -73,8 +73,8 @@ dynamic row-level security. Shipped both as a `.pbix` and as a Git-friendly Powe
 
 ### Autres projets
 
-| [**Horizon_Contrat**](https://github.com/Nganou1/horizon-contrat-excel) | [**Process mining achats**](https://github.com/Nganou1/process-mining-achats) | [**Projets IA & ML**](https://github.com/Nganou1/projets-ia) |
-|---|---|---|
-| Excel expert · Power Pivot · VBA | Python · PM4Py · audit SI | Python · machine learning · deep learning |
+| [**Horizon_Contrat**](https://github.com/Nganou1/horizon-contrat-excel) | [**Process mining achats**](https://github.com/Nganou1/process-mining-achats) | [**Projets IA & ML**](https://github.com/Nganou1/projets-ia) | [**Estimateur immobilier**](https://github.com/Nganou1/estimateur-immobilier) |
+|---|---|---|---|
+| Excel expert · Power Pivot · VBA | Python · PM4Py · audit SI | Python · machine learning · deep learning | Python · scikit-learn · Streamlit |
 
 [Tous mes dépôts](https://github.com/Nganou1?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/franck-nankeng-51b43b297/)
